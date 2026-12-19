@@ -132,10 +132,14 @@ volumes). `duality_sumrules.npz` — parton f-sum-rule saturation.
 **Synthesis-error study.**
 `synthladder_{exact,stoc_pi*,clifford}.npz` — 101-qubit ridge vs rotation-
 grid spacing, exact → stochastic-snapped (3 seeds) → Clifford endpoint.
+`synthladder_roun_pi{128,64,32}_s0.npz` — the same ladder with deterministic
+rounding to the nearest grid angle (the deterministic values quoted in the
+paper's rotation-synthesis appendix).
 `synthesis_pilot_ns8*.npz` — 17-qubit pilot (snapping + true gridsynth).
 `error_budget.npz`, `sysscan_*.npz` — one-knob MPS/Trotter systematics.
 Producers: `scripts/synthesis_ladder_ns50.py`, `clifford_endpoint_ns50.py`,
-`synthesis_pilot_ns8.py`, `error_budget.py`, `lenore_batch.py`.
+`synthesis_pilot_ns8.py`, `error_budget.py`, `lenore_batch.py`. The
+one-column appendix figure is `scripts/synthesis_merged_1col.py`.
 
 **State preparation.**
 `wp10reg_params_k*.npz`, `wpCGKA_params_k1.26_L3.npz` — trained wavepacket
@@ -144,7 +148,10 @@ block parameters. `cgkA_vacuum_thetas.npz` — CGK-A vacuum angles.
 **Hardware.**
 `hw/job_tier1_*.npz` — tier-1 preparation certificates executed on
 `ibm_marrakesh` and `ibm_fez` (Heron r2, 101 qubits): Gauss-law witnesses,
-charge profile, ⟨H⟩, parity, total charge.
+charge profile, ⟨H⟩, parity, total charge. The certificate figure in the
+paper is `scripts/hw_figure_restnorm.py` (energy normalized by the
+rest-packet value, which is the state both runs prepared); the single-panel
+structure-factor figure is `scripts/hw_sq_figure_panel_a.py`.
 
 ## csv/
 
@@ -153,3 +160,6 @@ comments): vacuum & wavepacket W⁰⁰ grids, σ(ω), meson dispersion, 6-volume
 and odd-channel phase shifts, factorization collapse, duality sum rules,
 prediction tables, and the synthesis ladder. Regenerate with
 `PYTHONPATH=. python scripts/export_tables.py`.
+`synthesis_ladder_ns50_with_deterministic.csv` adds the deterministic-rounding
+runs and the later stochastic seeds to the ladder
+(`scripts/export_synthesis_ladder_with_deterministic.py`).

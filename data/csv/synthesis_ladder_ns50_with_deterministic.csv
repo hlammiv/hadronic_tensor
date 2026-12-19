@@ -1,0 +1,33 @@
+# m0=0.7,g2=1.1,eta=1.3; 101-qubit synthesis ladder, all runs: exact, stochastic and deterministic rounding, Clifford endpoint
+# source: data/synthladder_*.npz (scripts/synthesis_ladder_ns50.py, clifford_endpoint_ns50.py); written by scripts/export_synthesis_ladder_with_deterministic.py
+# exact <H> = -49.4260, ridge peak 0.4334; ridge_rms_err = RMS(W-W0)/peak on W^00(q0,q1=pi/2)
+# chi: bond-dimension cap of the run (blank = uncapped, truncation threshold only)
+delta,mode,seed,chi,H_oncircuit,ridge_rms_err,file
+0,exact,0,,-49.4260,0.0000,synthladder_exact.npz
+pi/128,deterministic,0,,-49.4110,0.0313,synthladder_roun_pi128_s0.npz
+pi/128,stochastic,0,,-49.4073,0.0248,synthladder_stoc_pi128.npz
+pi/128,stochastic,2,,-49.4097,0.0173,synthladder_stoc_pi128_s2.npz
+pi/128,stochastic,3,,-49.4082,0.0139,synthladder_stoc_pi128_s3.npz
+pi/64,deterministic,0,,-49.3401,0.0421,synthladder_roun_pi64_s0.npz
+pi/64,stochastic,0,,-49.3336,0.0358,synthladder_stoc_pi64.npz
+pi/64,stochastic,2,,-49.3226,0.0568,synthladder_stoc_pi64_s2.npz
+pi/64,stochastic,3,,-49.3227,0.0418,synthladder_stoc_pi64_s3.npz
+pi/32,deterministic,0,,-49.2832,0.0682,synthladder_roun_pi32_s0.npz
+pi/32,stochastic,0,,-49.0419,0.1365,synthladder_stoc_pi32.npz
+pi/32,stochastic,2,,-49.0842,0.0681,synthladder_stoc_pi32_s2.npz
+pi/32,stochastic,3,,-49.1325,0.0726,synthladder_stoc_pi32_s3.npz
+pi/16,deterministic,0,256,-46.9213,0.1322,synthladder_roun_pi16_s0_chi256.npz
+pi/16,stochastic,0,,-47.7741,0.1727,synthladder_stoc_pi16.npz
+pi/16,stochastic,2,,-48.1503,0.0719,synthladder_stoc_pi16_s2.npz
+pi/16,stochastic,3,,-48.1372,0.1767,synthladder_stoc_pi16_s3.npz
+pi/8,deterministic,0,128,-44.2446,0.4661,synthladder_roun_pi8_s0_chi128.npz
+pi/8,deterministic,0,256,-44.2446,0.4661,synthladder_roun_pi8_s0_chi256.npz
+pi/8,stochastic,1,128,-43.4581,0.1486,synthladder_stoc_pi8_s1_chi128.npz
+pi/8,stochastic,1,256,-43.4581,0.1495,synthladder_stoc_pi8_s1_chi256.npz
+pi/8,stochastic,1,64,-43.4581,0.1489,synthladder_stoc_pi8_s1_chi64.npz
+pi/4,deterministic,0,128,-39.5468,0.2676,synthladder_roun_pi4_s0_chi128.npz
+pi/4,deterministic,0,256,-39.5468,0.2676,synthladder_roun_pi4_s0_chi256.npz
+pi/4,stochastic,1,128,-34.6525,0.3647,synthladder_stoc_pi4_s1_chi128.npz
+pi/4,stochastic,1,256,-34.6525,0.3647,synthladder_stoc_pi4_s1_chi256.npz
+pi/4,stochastic,1,64,-34.6525,0.3431,synthladder_stoc_pi4_s1_chi64.npz
+pi/2,clifford,0,,-40.0000,0.5667,synthladder_clifford.npz
