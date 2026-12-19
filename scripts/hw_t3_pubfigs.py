@@ -235,8 +235,10 @@ pm3 = b3.pcolormesh(w["q0"], w["q1"], Oh.T, cmap=OI_DIV, vmin=-OVMAX,
                     vmax=OVMAX, shading="nearest")
 b3.set_aspect("equal")
 b3.set_xlabel(r"$q^0$"); b3.set_ylabel(r"$q^1$")
-b3.text(0.04, 0.95, r"$A = 0.85 \pm 0.34$", transform=b3.transAxes,
-        fontsize=7.5, va="top")
+# the amplitude stored with the tensor (htensor/asymmetry.py), never typed in
+_A = (float(w["A_hat"]), float(w["A_err"]), float(w["A_sys"]))
+b3.text(0.04, 0.95, rf"$A = {_A[0]:.2f} \pm {_A[1]:.2f} \pm {_A[2]:.2f}$",
+        transform=b3.transAxes, fontsize=7.5, va="top")
 b4 = figB.add_subplot(gsB[1, 1])
 pm4 = b4.pcolormesh(w["q0"], w["q1"], Or.T, cmap=OI_DIV, vmin=-OVMAX,
                     vmax=OVMAX, shading="nearest")
