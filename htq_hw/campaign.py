@@ -158,7 +158,7 @@ def manifest(times=DEFAULT_TIMES, j1_mirrors: bool = False, dither: bool = False
              dt_half_times=DT_HALF_TIMES, families=PHYSICS_FAMILIES, readouts=READOUTS,
              mirror_readouts=None, dither_refs=None, stretch_times=(), card: str = "",
              preset: str = "", plain: bool = False, im_only: bool = False,
-             quarter_times=()) -> list[PubSpec]:
+             quarter_times=(), mirror_families=None) -> list[PubSpec]:
     """Ordered pub specs (see module docstring).  Default: 12 x 12 + 9 = 153.
     ``families``/``readouts`` restrict the physics pubs (e.g. j0 x Z only);
     ``stretch_times`` adds slices flagged stretch (their own groups, ordered
@@ -186,7 +186,8 @@ def manifest(times=DEFAULT_TIMES, j1_mirrors: bool = False, dither: bool = False
     half was already measured; the analysis writes them as ordinary slices."""
     fams = list(families) + (["j0d"] if dither else [])
     ref_fams = list(families) + (["j0d"] if (dither if dither_refs is None else dither_refs) else [])
-    mirror_fams = ["j0"] + (["j1p1"] if j1_mirrors else [])
+    mirror_fams = (list(mirror_families) if mirror_families is not None
+                   else ["j0"] + (["j1p1"] if j1_mirrors else []))
     mirror_readouts = list(readouts if mirror_readouts is None else mirror_readouts)
     ancs = ["Y"] if im_only else ["X"] + (["Y"] if im else [])
     slices = [(float(t), int(round(t / DT)), DT, False) for t in times]
@@ -236,7 +237,7 @@ STRETCH_TIMES = (6.5, 7.0, 7.5, 8.0)
 PRESET_NAMES = ("relA-core", "prod-bridge", "vac-w00", "qpdf-scan", "gauss-midcircuit",
                 "prod-im", "relA-im", "prod-quarter", "relA-quarter", "mirror-diag",
                 "kingston-vac20-x10", "kingston-vac20-x11", "kingston-vac50",
-                "kingston-vac20m-x10", "kingston-vac20m-x11")
+                "kingston-vac20m-x10", "kingston-vac20m-x11", "kingston-j1vac20", "kingston-j1vac50")
 MIRROR_DIAG_TIMES = (2.0, 4.0, 6.0)
 QUARTER_TIMES = tuple(round(0.25 + 0.5 * k, 2) for k in range(12))     # 0.25 .. 5.75
 
@@ -318,6 +319,14 @@ def preset_specs(name: str) -> list[PubSpec]:
         card = "kgv_vac_ns20_" + name.rsplit("-", 1)[1]
         return manifest(times=(0.5, 1.0, 2.0), families=("j0",), readouts=("Z",),
                         dither=False, dither_refs=False, card=card, preset=name, plain=True)
+    if name in ("kingston-j1vac20", "kingston-j1vac50"):
+        # vacuum J1J1 pilot (2026-12-20, offline): both J1 terms x both XY settings at
+        # t = 0.5 .. 3, mirrors carrying the J1 insertion only (j1_own_mirror cards; a
+        # j0 mirror has zero J1 anchor in the vacuum), no plain pubs (id_a = 0 for J1)
+        card = {"kingston-j1vac20": "kgv_j1_ns20_x11", "kingston-j1vac50": "kgv_j1_ns50_x25"}[name]
+        return manifest(times=(0.5, 1.0, 1.5, 2.0, 2.5, 3.0), families=("j1p1", "j1p2"),
+                        readouts=("XYA", "XYB"), mirror_families=("j1p1",), dither=False,
+                        dither_refs=False, card=card, preset=name, plain=False)
     if name == "kingston-vac50":
         # the N_s = 50 vacuum at the times of the July ibm_kingston packet slices (t = 0.5, 1, 2),
         # insertion at site 24, real part, with mirrors and the plain one-point pubs
@@ -486,7 +495,11 @@ def _build_card_pubs(be, lat, card, emb, specs, basis, seed, cache_dir, log, str
             body_hash = ""
             layout = fl
         else:
-            b = cb["j0"] if s.mirror else cb[s.family]
+            # j1_own_mirror (vacuum J1 cards, opt-in): a j1 mirror carries its own
+            # J1 insertion, since the j0 insertion gives the J1 probe a zero anchor
+            # in the vacuum (<X J1_b> = 0 at t = 0 on every bond)
+            own = s.mirror and s.family.startswith("j1") and card.get("j1_own_mirror") and s.family in cb
+            b = cb[s.family] if own else (cb["j0"] if s.mirror else cb[s.family])
             if s.n_steps == 0 and not s.tail:
                 body, layout, body_hash = b.base, b.base_layout, ""
             else:
@@ -1049,8 +1062,7 @@ def _batch_ctx(mode, use_batch: bool, log=None):
 def _pub_arrays(job, meta: dict) -> tuple[dict, list]:
     """One job's result -> ({pub name: uint8 (shots, n_clbits)}, [(name, problem)])."""
     if isinstance(job, str):
-        from qiskit_ibm_runtime import QiskitRuntimeService
-        job = QiskitRuntimeService().job(job)
+        job = T.runtime_service().job(job)
     res = job.result()
     n_logical = int(meta["n_logical"])
     out, problems = {}, []

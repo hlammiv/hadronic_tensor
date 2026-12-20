@@ -1,0 +1,53 @@
+{
+ "name": "kgv_j1_ns20_x11",
+ "description": "Kingston N_s = 20 vacuum J1J1 card (2026-12-20, offline draft): kgv_vac_ns20_x11 (same angles, insertion bond 11, odd so no ring anchor shift) with j1_own_mirror, since the j0 mirror gives the J1 probe a zero anchor in the vacuum.",
+ "couplings": {
+  "m0": 0.7,
+  "g2": 1.1,
+  "eta": 1.3
+ },
+ "dt": 0.5,
+ "ns": 20,
+ "center": 11,
+ "link_ref": "+",
+ "state": "vacuum",
+ "vacuum": {
+  "n_layers": 2,
+  "trained_ns": 6,
+  "link_ref": "+",
+  "thetas": [
+   3.0897527902991624,
+   -3.7420555311088712,
+   -0.7853974132908735,
+   1.5707944652359562,
+   -0.4610680861148842,
+   0.19418095540900795,
+   0.7853894286017091,
+   3.14161051037728
+  ],
+  "layer_order": [
+   "even_hop",
+   "odd_hop",
+   "mass",
+   "gauge"
+  ],
+  "fidelity": 0.9999765939712296,
+  "source": "data/vac_prod.npz"
+ },
+ "block": {
+  "n_layers": 0,
+  "offsets": [],
+  "kinds": [
+   "cur",
+   "hop",
+   "site",
+   "link"
+  ],
+  "vec": [],
+  "k0": 0.0,
+  "sigma_x": 0.0,
+  "fidelity": 1.0,
+  "source": "none (vacuum state)"
+ },
+ "j1_own_mirror": true
+}

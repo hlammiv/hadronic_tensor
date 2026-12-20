@@ -727,9 +727,10 @@ def rehearse(be, lat: Lattice, card, emb: T.Embedding, specs, shots: dict, ideal
         qc = pubs[s.name]
         # mirrors share the j0 bundle, except the plain family, whose mirror is
         # its own insertion-free circuit
-        fam = s.family if s.family == "plain" else ("j0" if s.mirror else s.family)
         cname = s.card or (default_card["name"] if default_card else "")
         card_s = cards[cname]
+        own = s.mirror and s.family.startswith("j1") and card_s.get("j1_own_mirror")
+        fam = s.family if (s.family == "plain" or own) else ("j0" if s.mirror else s.family)
         if s.preset == "gauss-midcircuit":
             # no bundle: the pub is prep + J0 gadget + Trotter steps with
             # mid-circuit syndrome rounds on a spare-qubit ancilla.  Large

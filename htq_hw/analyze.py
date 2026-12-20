@@ -726,8 +726,26 @@ def prep_blind_fill(kap, kerr, job: JobBits, t: float, family: str, dt: float, a
     return kap, kerr, bonds, anchor.job_id
 
 
+def _own_mirror(job: "JobBits", t: float, kanc: str, dt: float, settings=("XYA", "XYB")) -> bool:
+    """True when the job calibrates J1 with mirrors carrying the J1 insertion
+    (vacuum cards with ``j1_own_mirror``): j1p1 mirrors present, j0 mirrors absent.
+    Every earlier preset ships j0 mirrors, so this never fires for them."""
+    return t > 0 and all(job.has(pub_name("j1p1", t, True, r, kanc, dt))
+                         and not job.has(pub_name("j0", t, True, r, kanc, dt)) for r in settings)
+
+
+def _own_kappa(m: dict, term_vals, ideal_own: "IdealGrid", center: int, ns: int, term: int):
+    """One kappa per Pauli term from the insertion bond of an own-insertion
+    mirror (the only bond with an O(1) anchor), applied to every bond."""
+    anchor = ideal_own.sx_ideal0("J1", term)[center]
+    k = m["xT"][center] / anchor
+    ke = m["xTe"][center] / abs(anchor) if "xTe" in m else m["xT_err"][center] / abs(anchor)
+    return np.full(ns, k), np.full(ns, abs(ke / k))
+
+
 def _calib_J1(job: JobBits, family: str, t: float, ideal_j0: IdealGrid, anc: str = "X",
-              dt: float = DT, center: int | None = None, log=None, anchor_jobs=None) -> dict | None:
+              dt: float = DT, center: int | None = None, log=None, anchor_jobs=None,
+              ideal_own: IdealGrid | None = None) -> dict | None:
     """One job, one family, J1 probes (XYA + XYB readouts): calibrated
     <X J1_b> = (eta/4)(xT1/kappa1 - xT2/kappa2), raw one-point <J1_b>.
     With `center`, the insertion-adjacent bonds get the prep-blind fill."""
@@ -740,15 +758,22 @@ def _calib_J1(job: JobBits, family: str, t: float, ideal_j0: IdealGrid, anc: str
         # kappa comes from the X mirror even for a Y slice: the ideal
         # imaginary signal at t = 0 is identically zero (kappa_for_basis).
         kanc = "X" if anc == "Y" else anc
-        mnames = [job.mirror_name(t, r, kanc, family, dt) for r in ("XYA", "XYB")]
+        own = ideal_own is not None and center is not None and _own_mirror(job, t, kanc, dt)
+        mnames = [pub_name("j1p1", t, True, r, kanc, dt) if own else job.mirror_name(t, r, kanc, family, dt)
+                  for r in ("XYA", "XYB")]
         if any(mn is None for mn in mnames):
             return None
         mA, mB = (job.est(n, r) for n, r in zip(mnames, ("XYA", "XYB")))
         m1, m2 = term_split(mA, mB)
     else:
+        own = False
         m1, m2, mnames = p1, p2, names
     fill, anchor = [], None
-    if t > 0:
+    if own:
+        ns_ = lat_ns(job)
+        kap1, kerr1 = _own_kappa(m1, None, ideal_own, center, ns_, 1)
+        kap2, kerr2 = _own_kappa(m2, None, ideal_own, center, ns_, 2)
+    elif t > 0:
         i1, i2 = ideal_j0.sx_ideal0("J1", 1), ideal_j0.sx_ideal0("J1", 2)
         kap1, kerr1 = kappa_from_mirror(m1["xT"], m1["xTe"], i1)
         kap2, kerr2 = kappa_from_mirror(m2["xT"], m2["xTe"], i2)
@@ -913,7 +938,8 @@ def component_slice(comp: str, t: float, jobs: list[JobBits], ideals: dict, lat:
         for fam in fams:
             r = (_calib_J0(job, fam, t, ideals[fam], ideal_j0, center, anc, wing, dt,
                            surrogate=surrogate, log=log) if probe == "J0"
-                 else _calib_J1(job, fam, t, ideal_j0, anc, dt, center, log, jobs))
+                 else _calib_J1(job, fam, t, ideal_j0, anc, dt, center, log, jobs,
+                                ideal_own=ideals.get("j1p1")))
             if r is None:
                 parts = []
                 break

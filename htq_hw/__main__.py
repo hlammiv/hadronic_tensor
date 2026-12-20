@@ -394,8 +394,8 @@ def cmd_submit(args):
             raise SystemExit(
                 f"--real spends the allocation: confirm the device with --confirm {be.name} "
                 f"(you passed {args.confirm!r})")
-        from qiskit_ibm_runtime import QiskitRuntimeService
-        service = QiskitRuntimeService()
+        service = T.runtime_service()
+        print(f"IBM account: {T.ACCOUNT or 'default'}")
         n_shots = sum(shots[n] for j in jobs for n in j)
         print(f"REAL submission to {stamp['name']} ({stamp['num_qubits']}q): {len(jobs)} jobs, "
               f"{n_shots} shots")
@@ -708,6 +708,9 @@ def main(argv=None):
     ap.add_argument("--max-2q-error", type=float, default=None, metavar="P",
                     help="drop couplers where a two-qubit gate of the run's basis (rzz and CZ for "
                          "--basis rzz) exceeds P or has no calibration, e.g. 0.01")
+    ap.add_argument("--account", default=None, metavar="NAME",
+                    help="saved IBM account name in ~/.qiskit/qiskit-ibm.json for every IBM call "
+                         "(backend, submit, fetch); default: the default saved account")
     ap.add_argument("--min-t2", type=float, default=None, metavar="US",
                     help="reject candidate layouts whose Hadamard-test core (the insertion site, its two "
                          "neighbours, their links and the ancilla) has a qubit with calibrated T2 below "
@@ -939,6 +942,7 @@ def main(argv=None):
                     help="ship on a level=fast record: no check, no rehearsal")
     bd.set_defaults(fn=cmd_bundle)
     args = ap.parse_args(argv)
+    T.ACCOUNT = args.account
     bad = check_versions()
     if bad:
         log("WARNING: this environment does not match htq_hw/requirements.txt: " + "; ".join(bad)

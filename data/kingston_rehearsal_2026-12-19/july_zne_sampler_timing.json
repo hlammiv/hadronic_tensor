@@ -1,0 +1,13 @@
+{
+ "job_id": "d9d71gkinv1c73aolcf0",
+ "backend": "ibm_kingston",
+ "fetched": "2026-12-19 (read-only metrics query)",
+ "program": "SamplerV2",
+ "options": {"default_shots": 50000, "twirling": {"enable_gates": true, "enable_measure": true}, "dynamical_decoupling": {"enable": true, "sequence_type": "XY4"}},
+ "pubs": [{"cz": 1024, "depth2q": 149}, {"cz": 3072, "depth2q": 447}, {"cz": 5120, "depth2q": 745}],
+ "num_randomizations_per_pub": 32,
+ "execution_span": {"start": "2026-07-17 18:15:39", "stop": "2026-07-17 18:16:30", "shots": 150048},
+ "quantum_seconds": 52,
+ "per_shot_ms": 0.347,
+ "note": "same Sampler options as htq_hw submit; mean circuit depth (447 2q layers) deeper than the kingston-vac presets"
+}

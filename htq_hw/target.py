@@ -53,6 +53,17 @@ FAKES = {"boston": "FakeBoston", "kingston": "FakeKingston", "fez": "FakeFez",
          "torino": "FakeTorino", "nighthawk": "FakeNighthawk", "miami": "FakeMiami"}
 
 
+
+# saved account name (~/.qiskit/qiskit-ibm.json) for every IBM call; None = the
+# default account.  Set by the CLI's global --account.
+ACCOUNT = None
+
+
+def runtime_service():
+    from qiskit_ibm_runtime import QiskitRuntimeService
+    return QiskitRuntimeService(name=ACCOUNT) if ACCOUNT else QiskitRuntimeService()
+
+
 def _log(msg, log=None):
     if log:
         log(msg)
@@ -103,8 +114,7 @@ def resolve_backend(spec: str, fractional: bool = False, allow_standin: bool = T
         be = _resolve_real_or_standin("ibm_phoenix", "fake:nighthawk", fractional,
                                       allow_standin=allow_standin)
     else:
-        from qiskit_ibm_runtime import QiskitRuntimeService
-        be = QiskitRuntimeService().backend(spec, use_fractional_gates=fractional)
+        be = runtime_service().backend(spec, use_fractional_gates=fractional)
     if fractional and "rzz" not in be.operation_names:
         if is_real_backend(be):
             # substituting a simulator here is how a "real" run silently stops
@@ -129,8 +139,7 @@ def _resolve_real_or_standin(real_name: str, standin_spec: str, fractional: bool
     the underlying error is raised instead, so a --real run fails in seconds
     rather than silently simulating."""
     try:
-        from qiskit_ibm_runtime import QiskitRuntimeService
-        return QiskitRuntimeService().backend(real_name, use_fractional_gates=fractional)
+        return runtime_service().backend(real_name, use_fractional_gates=fractional)
     except Exception as e:  # no account, instance cannot see it, offline
         if not allow_standin:
             raise BackendSafetyError(
@@ -1905,6 +1914,65 @@ class Bundle:
 HOP_FORM_FOR_BASIS = {"cz": "xy2cx", "rzz": "rxxryy"}
 
 
+def ring_j1_base(be, lat: Lattice, card: dict, emb: Embedding, kind: str, opt_level: int = 3,
+                 seed: int = SEED, cache_dir=None, log=None, basis: str = "cz"):
+    """J1 base on the ring with the SAME prep and final layout as the J0 base.
+    Transpiling prep + J1 gadget whole lets SABRE route the prep differently
+    from J0's, so the shared Trotter block and the j0 mirror would no longer
+    fit (the 2026-12-20 sim_vac_ns6 failure).  Here the J0 ISA base is reused:
+    its single CZ(anc, a) is removed and the J1 gadget (basis change, CX fold
+    of the a, l, b parity onto a along physical edges, CZ(anc, a), unfold) is
+    appended routing-free on J0's final layout.  -> (isa, final_layout, s)."""
+    base0 = C.base_circuit(lat, card, "J0", center=emb.center, accumulate="ring")
+    isa0, fl, s0 = transpile_isa(base0, be, emb.initial_layout, opt_level, seed, cache_dir, log,
+                                 f"base[J0,{basis}]")
+    a, b, l = lat.bond_qubits(emb.center)
+    anc_p, a_p, b_p, l_p = fl[lat.ancilla], fl[a], fl[b], fl[l]
+    hits = [i for i, inst in enumerate(isa0.data) if inst.operation.num_qubits == 2
+            and anc_p in {isa0.find_bit(q).index for q in inst.qubits}]
+    if len(hits) != 1:
+        raise AssertionError(f"ring_j1_base: expected one 2q gate on the ancilla, found {len(hits)}")
+    on = {isa0.find_bit(q).index for q in isa0.data[hits[0]].qubits}
+    if on != {anc_p, a_p}:
+        raise AssertionError(f"ring_j1_base: ancilla gate acts on {sorted(on)}, not (anc, a) = {anc_p, a_p}")
+    stripped = isa0.copy()
+    del stripped.data[hits[0]]
+    edges = {tuple(sorted(e)) for e in be.coupling_map.get_edges()}
+    adj = lambda x, y: tuple(sorted((x, y))) in edges
+    if adj(a_p, l_p) and adj(l_p, b_p):
+        path = [(b_p, l_p), (l_p, a_p)]
+    elif adj(a_p, b_p) and adj(b_p, l_p):
+        path = [(l_p, b_p), (b_p, a_p)]
+    elif adj(a_p, l_p) and adj(a_p, b_p):
+        path = [(l_p, a_p), (b_p, a_p)]
+    else:
+        raise AssertionError(f"ring_j1_base: bond qubits {a_p, l_p, b_p} are not a connected triple")
+    pa, pl, pb = C.J1_PAULIS[kind]
+    ops = {a_p: pa, l_p: pl, b_p: pb}
+    g = QuantumCircuit(be.num_qubits)
+    for q, p in ops.items():
+        for gate in C._BASIS_IN[p]:
+            getattr(g, gate)(q)
+    for c, t in path:
+        g.cx(c, t)
+    g.cz(anc_p, a_p)
+    for c, t in reversed(path):
+        g.cx(c, t)
+    for q, p in ops.items():
+        for gate in C._BASIS_OUT[p]:
+            getattr(g, gate)(q)
+    gi, gfl, s1 = transpile_isa(g, be, list(range(be.num_qubits)), 1, seed, cache_dir, log,
+                                f"ring-j1-gadget[{kind},{basis}]", routing="none")
+    if list(gfl) != list(range(be.num_qubits)):
+        raise AssertionError("ring_j1_base: gadget transpile moved qubits")
+    gi_flat = QuantumCircuit(stripped.num_qubits)
+    for inst in gi.data:
+        gi_flat.append(inst.operation, [gi.find_bit(q).index for q in inst.qubits])
+    out = stripped.compose(gi_flat, qubits=list(range(stripped.num_qubits)))
+    _log(f"base[{kind},{basis}] ring-j1: J0 prep reused, fold path {path}, {count_2q(out)} 2q", log)
+    return out, list(fl), s0 + s1
+
+
 def transpile_bundle(be, lat: Lattice, card: dict, emb: Embedding, steps=(1,),
                      basis: str = "cz", kind: str = "J0", seed: int = SEED,
                      cache_dir=None, opt_level: int = 3, log=None,
@@ -1922,10 +1990,13 @@ def transpile_bundle(be, lat: Lattice, card: dict, emb: Embedding, steps=(1,),
         be = fractional_twin(be)
     hop_form = hop_form or HOP_FORM_FOR_BASIS[basis]
     accumulate = "ladder" if emb.kind == "ladder" else "ring"
-    base = C.base_circuit(lat, card, kind, center=emb.center, accumulate=accumulate,
-                          gadget_center=gadget_center)
-    isa_base, fl, s_base = transpile_isa(base, be, emb.initial_layout, opt_level, seed,
-                                         cache_dir, log, f"base[{kind},{basis}]")
+    if emb.kind == "ring" and kind in C.J1_PAULIS and gadget_center is None:
+        isa_base, fl, s_base = ring_j1_base(be, lat, card, emb, kind, opt_level, seed, cache_dir, log, basis)
+    else:
+        base = C.base_circuit(lat, card, kind, center=emb.center, accumulate=accumulate,
+                              gadget_center=gadget_center)
+        isa_base, fl, s_base = transpile_isa(base, be, emb.initial_layout, opt_level, seed,
+                                             cache_dir, log, f"base[{kind},{basis}]")
     t = Parameter("t")
     step = C.trotter_block(lat, 1, t, *C.card_couplings(card), n_wires=lat.n_wires, form=hop_form)
     isa_step, step_fl, s_step = transpile_isa(step, be, fl, opt_level, seed, cache_dir,
