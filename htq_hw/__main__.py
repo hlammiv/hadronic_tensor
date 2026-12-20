@@ -145,6 +145,16 @@ def _items(value) -> list:
     return [str(x).strip() for x in value if str(x).strip()]
 
 
+def _anchor_shift(args) -> int:
+    """Ring ancilla anchor shift from the card (``ring_anchor_shift``), only when
+    the card's own lattice size is the one being run; 0 otherwise."""
+    try:
+        card = C.load_card(args.card)
+    except Exception:
+        return 0
+    return int(card.get("ring_anchor_shift", 0)) if card.get("ns") == args.ns else 0
+
+
 def _excluded_qubits(args) -> tuple:
     return tuple(int(q) for q in _items(getattr(args, "exclude_qubits", None)))
 
@@ -222,7 +232,8 @@ def _setup(args, basis=None, require_real=False):
             f"{len(greport['dropped_edges'])} coupler(s): {greport['reasons']}")
     emb = T.choose_embedding(be, args.ns, center, mode=args.mode, log=log, gauss_sites=gauss_sites,
                              graph=graph, allow_transpiler=getattr(args, "allow_transpiler", False),
-                             basis=run_basis, min_core_t2_us=_core_t2(args), packet=_packet(args))
+                             basis=run_basis, min_core_t2_us=_core_t2(args), packet=_packet(args),
+                             anchor_shift=_anchor_shift(args))
     if emb.info.get("core_t2_us"):
         log(f"Hadamard-test core T2: {T._core_summary(emb.info['core_t2_us'])}")
     if emb.info.get("packet"):

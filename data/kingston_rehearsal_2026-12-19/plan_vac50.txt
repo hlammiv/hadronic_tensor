@@ -1,0 +1,31 @@
+[   1.1s] operational graph: 0 qubit(s) and 7 edge(s) excluded (169/176 edges live)
+[   1.1s] embedding avoids 0 qubit(s) and 7 coupler(s): {'e(83, 96)': 'cz error 1 (uncalibrated)', 'e(96, 103)': 'cz error 1 (uncalibrated)', 'e(112, 113)': 'cz error 1 (uncalibrated)', 'e(120, 121)': 'cz error 1 (uncalibrated)', 'e(130, 131)': 'cz error 1 (uncalibrated)', 'e(145, 146)': 'cz error 1 (uncalibrated)', 'e(146, 147)': 'cz error 1 (uncalibrated)'}
+[   1.2s] embedding ring: site 24 -> q58, ancilla -> q50, 101 edges (score 2.83, 64 candidates)
+[   1.2s] Hadamard-test core T2: centre q58 151 us, ancilla q50 406 us, core min 59 us
+14 pubs: 2 t=0 references, 6 physics + 6 mirrors over 3 slices t = 0.5..2.0
+[   1.2s] base[J0,cz]: cache hit c76397a470e0645cc0d2a5b5
+[   1.2s] step[cz,xy2cx]: cache hit 69ef9de220d9d0ec01d6aefc
+[   1.2s] block1[cz,xy2cx]: cache hit 69ef9de220d9d0ec01d6aefc
+[   1.4s] block2[cz,xy2cx]: cache hit 461d7172277ca10ed034ebe6
+[   1.6s] block4[cz,xy2cx]: cache hit 55c4a1ed33c7f49b34b2de94
+[   1.8s] base[plain,cz]: cache hit ebff117dec89267dcee762f7
+[   1.8s] step[cz,xy2cx]: cache hit 69ef9de220d9d0ec01d6aefc
+[   1.8s] block1[cz,xy2cx]: cache hit 69ef9de220d9d0ec01d6aefc
+[   2.0s] block2[cz,xy2cx]: cache hit 461d7172277ca10ed034ebe6
+[   2.1s] block4[cz,xy2cx]: cache hit 55c4a1ed33c7f49b34b2de94
+    t    dt card                       2q  kappa phys pubs shots/phys mirrors shots/mir     slice
+----------------------------------------------------------------------------------------------------
+ 0.00  0.50 kgv_vac_ns50_x24          576    nan         2      60000       0         0     75000
+ 0.50  0.50 kgv_vac_ns50_x24         1126    nan         2      60000       2     60000    165000
+ 1.00  0.50 kgv_vac_ns50_x24         1576    nan         2      60000       2     60000    165000
+ 2.00  0.50 kgv_vac_ns50_x24         2476    nan         2      60000       2     60000    165000
+----------------------------------------------------------------------------------------------------
+split at 650 us/shot: committed 6.2 min, stretch 0.0 min, contingency 0.8 min
+total 570000 shots (budget 646153): 2.4 min at 250 us, 0.63 h at 4 ms (Nighthawk); mirror floor 30000
+preset             card                     part       pubs      shots  min@rep
+kingston-vac50     kgv_vac_ns50_x24         committed    14     570000      6.2
+committed 6.2 min, stretch 0.0 min (at 650 us per shot)
+3 jobs: sizes [2, 8, 4]
+   ['kingston-vac50.kgv_vac_ns50_x24:j0_t0.0_Z', 'kingston-vac50.kgv_vac_ns50_x24:plain_t0.0_Z']
+   ['kingston-vac50.kgv_vac_ns50_x24:j0_t0.5_Z', 'kingston-vac50.kgv_vac_ns50_x24:j0_m0.5_Z', 'kingston-vac50.kgv_vac_ns50_x24:plain_t0.5_Z', 'kingston-vac50.kgv_vac_ns50_x24:plain_m0.5_Z', 'kingston-vac50.kgv_vac_ns50_x24:j0_t1.0_Z', 'kingston-vac50.kgv_vac_ns50_x24:j0_m1.0_Z', 'kingston-vac50.kgv_vac_ns50_x24:plain_t1.0_Z', 'kingston-vac50.kgv_vac_ns50_x24:plain_m1.0_Z']
+   ['kingston-vac50.kgv_vac_ns50_x24:j0_t2.0_Z', 'kingston-vac50.kgv_vac_ns50_x24:j0_m2.0_Z', 'kingston-vac50.kgv_vac_ns50_x24:plain_t2.0_Z', 'kingston-vac50.kgv_vac_ns50_x24:plain_m2.0_Z']

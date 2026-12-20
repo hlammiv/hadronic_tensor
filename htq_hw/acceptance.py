@@ -281,6 +281,14 @@ def run(target: str, presets, ns: int = 50, basis: str = "cz", level: str = "fas
     cards = CP.load_cards(specs, None)
     from . import CENTER as _CENTER
     center = _CENTER if ns == 50 else ns // 2 - 1
+    # the preset cards' own insertion site and ring anchor shift, when every card is at this
+    # lattice size and they agree (the kingston-vac cards insert at site 10 of 20 and need
+    # ring_anchor_shift -1); otherwise the historical default above, with no shift
+    own = {(c.get("center"), int(c.get("ring_anchor_shift", 0))) for c in cards.values()
+           if c and c.get("ns") == ns and c.get("center") is not None}
+    anchor_shift = 0
+    if len(own) == 1 and all(c and c.get("ns") == ns for c in cards.values()):
+        center, anchor_shift = own.pop()
     gauss_sites = None
     if any("gauss" in p for p in presets):
         from .gauss import gauss_ancilla_sites
@@ -294,7 +302,8 @@ def run(target: str, presets, ns: int = 50, basis: str = "cz", level: str = "fas
                                              max_2q_error=max_2q_error)
         emb = T.choose_embedding(be, ns, center, mode=mode, log=log, gauss_sites=gauss_sites,
                                  graph=graph, allow_transpiler=False, basis=basis,
-                                 min_core_t2_us=min_core_t2_us, packet=packet)
+                                 min_core_t2_us=min_core_t2_us, packet=packet,
+                                 anchor_shift=anchor_shift)
         red = emb.info.get("redundancy", 1)
         used = set(emb.layout or ())
         if used & set(exclude_qubits):

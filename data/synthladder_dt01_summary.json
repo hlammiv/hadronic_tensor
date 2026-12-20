@@ -1,0 +1,29 @@
+{
+ "baseline_partial": false,
+ "baseline_tmax": 6.0,
+ "H_exact": -49.43728477914785,
+ "points": {
+  "gs_eps1e-2": {
+   "partial": false,
+   "tmax_used": 6.0,
+   "ridge_rms_over_peak": 0.02096502850754515,
+   "dH": 0.011999038725470257,
+   "max_abs_dcorr": 0.0199414841810968
+  },
+  "gs_eps1e-3": {
+   "partial": false,
+   "tmax_used": 6.0,
+   "ridge_rms_over_peak": 0.0036746013326749696,
+   "dH": 0.00015742493317105755,
+   "max_abs_dcorr": 0.004124654770533615
+  },
+  "trunc1e-10_exact": {
+   "partial": false,
+   "tmax_used": 6.0,
+   "ridge_rms_over_peak": 2.946661030043202e-05,
+   "dH": 0.0,
+   "max_abs_dcorr": 0.00013830520511677564
+  }
+ },
+ "baseline_vs_production_max_abs_dcorr": 0.001699744335698573
+}

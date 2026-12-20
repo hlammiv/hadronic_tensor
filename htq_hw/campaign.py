@@ -234,7 +234,9 @@ VAC_CARDS = {"prod": "prod_vac_ns50", "relA": "relA_vac_ns50"}
 QPDF_MS = (1, 2, 3, 4, 5)          # z = +-2m, |z| <= 10
 STRETCH_TIMES = (6.5, 7.0, 7.5, 8.0)
 PRESET_NAMES = ("relA-core", "prod-bridge", "vac-w00", "qpdf-scan", "gauss-midcircuit",
-                "prod-im", "relA-im", "prod-quarter", "relA-quarter", "mirror-diag")
+                "prod-im", "relA-im", "prod-quarter", "relA-quarter", "mirror-diag",
+                "kingston-vac20-x10", "kingston-vac20-x11", "kingston-vac50",
+                "kingston-vac20m-x10", "kingston-vac20m-x11")
 MIRROR_DIAG_TIMES = (2.0, 4.0, 6.0)
 QUARTER_TIMES = tuple(round(0.25 + 0.5 * k, 2) for k in range(12))     # 0.25 .. 5.75
 
@@ -302,6 +304,25 @@ def preset_specs(name: str) -> list[PubSpec]:
     if name == "gauss-midcircuit":
         from .gauss import gauss_specs
         return gauss_specs(name)
+    if name in ("kingston-vac20-x10", "kingston-vac20-x11"):
+        # one-account ibm_kingston plan (plan-kingston-10min_2026-12-18.md): the N_s = 20 vacuum,
+        # J0 x Z at N_t = 0..4 (t <= 2), ancilla X (real part), depth-matched mirrors and the plain
+        # one-point pubs.  One preset per insertion parity, since each needs its own ancilla:
+        # plan each with --ns 20 --card kgv_vac_ns20_x10 (or _x11).
+        card = "kgv_vac_ns20_" + name.rsplit("-", 1)[1]
+        return manifest(times=(0.5, 1.0, 1.5, 2.0), families=("j0",), readouts=("Z",),
+                        dither=False, dither_refs=False, card=card, preset=name, plain=True)
+    if name in ("kingston-vac20m-x10", "kingston-vac20m-x11"):
+        # the sub-10-minute version (plan-kingston-vac20-htq_hw_2026-12-19.md): as kingston-vac20-*
+        # but at the times of kingston-vac50 (t = 0.5, 1, 2), so N_s = 20 and 50 match point by point
+        card = "kgv_vac_ns20_" + name.rsplit("-", 1)[1]
+        return manifest(times=(0.5, 1.0, 2.0), families=("j0",), readouts=("Z",),
+                        dither=False, dither_refs=False, card=card, preset=name, plain=True)
+    if name == "kingston-vac50":
+        # the N_s = 50 vacuum at the times of the July ibm_kingston packet slices (t = 0.5, 1, 2),
+        # insertion at site 24, real part, with mirrors and the plain one-point pubs
+        return manifest(times=(0.5, 1.0, 2.0), families=("j0",), readouts=("Z",), dither=False,
+                        dither_refs=False, card="kgv_vac_ns50_x24", preset=name, plain=True)
     if name == "mirror-diag":
         # the smallest test of the mirror itself: j0 x Z physics and its mirror
         # at three depths plus the t = 0 reference on the production card, 7

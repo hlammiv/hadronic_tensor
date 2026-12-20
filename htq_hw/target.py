@@ -774,31 +774,33 @@ def grid_cycle(g: Graph, ns: int, center: int = CENTER, coords=None,
     return _ring_embeddings_from_cycle(g, cyc, ns, center, "grid", max_embeddings)
 
 
-def _ring_embeddings_from_cycle(g, cyc, ns, center, kind, max_embeddings):
-    """All rotations/directions placing logical 2*center on a cycle vertex
-    with a free (non-cycle) neighbour for the ancilla."""
+def _ring_embeddings_from_cycle(g, cyc, ns, center, kind, max_embeddings, anchor_shift: int = 0):
+    """All rotations/directions placing logical 2*center (+ anchor_shift) on a
+    cycle vertex with a free (non-cycle) neighbour for the ancilla."""
     L, in_cyc, out = 2 * ns, set(cyc), []
     for k, v in enumerate(cyc):
         free = [w for w in g.neighbors(v) if w not in in_cyc]
         if not free:
             continue
         for direction in (1, -1):
-            layout = [cyc[(k + direction * (i - 2 * center)) % L] for i in range(L)]
+            layout = [cyc[(k + direction * (i - 2 * center - anchor_shift)) % L] for i in range(L)]
             layout.append(free[0])
-            out.append(Embedding(kind, ns, center, layout,
-                                 info={"cycle": list(cyc), "direction": direction}))
+            info = {"cycle": list(cyc), "direction": direction}
+            if anchor_shift:
+                info["anchor_shift"] = int(anchor_shift)
+            out.append(Embedding(kind, ns, center, layout, info=info))
             if len(out) >= max_embeddings:
                 return out
     return out
 
 
 def ring_embeddings(g: Graph, ns: int, center: int = CENTER, max_cycles: int = 4,
-                    max_embeddings: int = 64) -> list["Embedding"]:
+                    max_embeddings: int = 64, anchor_shift: int = 0) -> list["Embedding"]:
     """Heavy-hex ring embeddings from up to ``max_cycles`` 2Ns-cycles."""
     out = []
     for cyc in heavyhex_cycles(g, 2 * ns, max_cycles=max_cycles):
         out += _ring_embeddings_from_cycle(g, cyc, ns, center, "ring",
-                                           max_embeddings - len(out))
+                                           max_embeddings - len(out), anchor_shift)
         if len(out) >= max_embeddings:
             break
     return out
@@ -1228,7 +1230,10 @@ class Embedding:
             edges += [(2 * n + 1, (2 * n + 2) % L) for n in range(self.ns)]
         else:
             edges = [(i, (i + 1) % L) for i in range(L)]
-        edges.append((anc, 2 * self.center))
+        # anchor_shift (ring only, opt-in per card): the ancilla neighbours wire
+        # 2*center + shift at the start, which is where an even site sits after
+        # the ring-accumulated preparation, so the insertion CZ needs no SWAP
+        edges.append((anc, 2 * self.center + int(self.info.get("anchor_shift", 0))))
         edges.extend((2 * int(site), int(wire))
                      for site, wire in self.info.get("gauss_ancillas", {}).items())
         return edges
@@ -1580,7 +1585,8 @@ def choose_embedding(be, ns: int, center: int = CENTER, mode: str = "auto",
                      allow_transpiler: bool = False, graph=None, beam: int = 64,
                      time_budget_s: float = 600.0, seed: int = SEED,
                      max_expansions: int = MAX_EXPANSIONS, basis=None,
-                     min_core_t2_us=None, packet: PacketPolicy | None = None) -> Embedding:
+                     min_core_t2_us=None, packet: PacketPolicy | None = None,
+                     anchor_shift: int = 0) -> Embedding:
     """mode: auto | ring | ladder | grid | transpiler.  auto = ladder on a
     square lattice (grid cycle if the ladder does not fit), ring on heavy-hex.
     Ties broken by score_embedding.
@@ -1643,7 +1649,7 @@ def choose_embedding(be, ns: int, center: int = CENTER, mode: str = "auto",
     if not cands and mode in ("auto", "grid") and grid:
         cands = grid_cycle(g, ns, center, coords=grid)
     if not cands and (mode == "ring" or (mode == "auto" and not grid)):
-        cands = ring_embeddings(g, ns, center, max_cycles=max_cycles)
+        cands = ring_embeddings(g, ns, center, max_cycles=max_cycles, anchor_shift=anchor_shift)
     if not cands:
         diag = {"ns": ns, "center": center, "live_qubits": sum(1 for a in g.adj if a),
                 "edges": g.n_edges, "needed_qubits": 2 * ns + 1 + len(gauss_sites or []),

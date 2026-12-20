@@ -1,0 +1,24 @@
+[   0.9s] operational graph: 0 qubit(s) and 7 edge(s) excluded (169/176 edges live)
+[   0.9s] embedding avoids 0 qubit(s) and 7 coupler(s): {'e(83, 96)': 'cz error 1 (uncalibrated)', 'e(96, 103)': 'cz error 1 (uncalibrated)', 'e(112, 113)': 'cz error 1 (uncalibrated)', 'e(120, 121)': 'cz error 1 (uncalibrated)', 'e(130, 131)': 'cz error 1 (uncalibrated)', 'e(145, 146)': 'cz error 1 (uncalibrated)', 'e(146, 147)': 'cz error 1 (uncalibrated)'}
+[   0.9s] embedding ring: site 24 -> q58, ancilla -> q50, 101 edges (score 2.83, 64 candidates)
+[   0.9s] Hadamard-test core T2: centre q58 151 us, ancilla q50 406 us, core min 59 us
+[   0.9s] --- card kgv_vac_ns50_x24: families ['j0']
+[   1.0s] prep MPS from /home/hlamm/.cache/htq_hw/prep_kgv_vac_ns50_x24_ns50_c24_cap512_tr1e-10_foldroute_v0.1.0.pkl  <H> = -52.225438
+[   1.0s] base[J0,cz]: cache hit c76397a470e0645cc0d2a5b5
+[   1.0s] step[cz,xy2cx]: cache hit 69ef9de220d9d0ec01d6aefc
+[   1.1s] block2[cz,xy2cx]: cache hit 461d7172277ca10ed034ebe6
+[   1.2s] block4[cz,xy2cx]: cache hit 55c4a1ed33c7f49b34b2de94
+[   4.6s] [j0 base(t=0)] vs ideal t=0.0: max |diff| 8.29e-06 (XB_21), 452 observables; J0(Z) 8.3e-06 (XB_21), T1(XYA/XYB) 8.9e-07 (XT1_29), T2(XYA/XYB) 8.8e-07 (XT2_28), anc 4.0e-07 (X)
+[  13.8s] [j0 physics t=1.0] vs ideal t=1.0: max |diff| 5.44e-05 (YT1_21), 452 observables; J0(Z) 1.7e-05 (XB_21), T1(XYA/XYB) 5.4e-05 (YT1_21), T2(XYA/XYB) 5.0e-05 (YT2_21), anc 9.1e-08 (X)
+[  18.2s] [j0 mirror t=1.0] vs ideal t=0.0: max |diff| 7.71e-06 (XB_23), 452 observables; J0(Z) 7.7e-06 (XB_23), T1(XYA/XYB) 1.6e-06 (YT1_23), T2(XYA/XYB) 1.4e-06 (YT2_23), anc 8.5e-07 (X)
+[  34.5s] [j0 physics t=2.0] vs ideal t=2.0: max |diff| 4.91e-05 (YT1_21), 452 observables; J0(Z) 1.7e-05 (YB_28), T1(XYA/XYB) 4.9e-05 (YT1_21), T2(XYA/XYB) 4.8e-05 (YT2_21), anc 1.1e-07 (X)
+[  39.2s] [j0 mirror t=2.0] vs ideal t=0.0: max |diff| 9.14e-06 (XB_23), 452 observables; J0(Z) 9.1e-06 (XB_23), T1(XYA/XYB) 2.0e-06 (YT1_23), T2(XYA/XYB) 1.9e-06 (YT2_23), anc 1.7e-06 (X)
+[  39.2s] check PASSED: 5 circuits, worst |diff| 5.44e-05 < 0.005
+
+per-family / per-readout worst |diff| (38s):
+  j0 base(t=0)           J0(Z): 8.29e-06  T1(XYA/XYB): 8.90e-07  T2(XYA/XYB): 8.81e-07  anc: 3.98e-07
+  j0 physics t=1.0       J0(Z): 1.74e-05  T1(XYA/XYB): 5.44e-05  T2(XYA/XYB): 4.98e-05  anc: 9.09e-08
+  j0 mirror t=1.0        J0(Z): 7.71e-06  T1(XYA/XYB): 1.55e-06  T2(XYA/XYB): 1.45e-06  anc: 8.47e-07
+  j0 physics t=2.0       J0(Z): 1.66e-05  T1(XYA/XYB): 4.91e-05  T2(XYA/XYB): 4.82e-05  anc: 1.12e-07
+  j0 mirror t=2.0        J0(Z): 9.14e-06  T1(XYA/XYB): 1.99e-06  T2(XYA/XYB): 1.93e-06  anc: 1.66e-06
+worst |diff| 5.44e-05 over 5 circuits
