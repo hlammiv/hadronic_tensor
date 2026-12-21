@@ -47,4 +47,6 @@ paper/annotations/
 # raw per-shot hardware bits and vendor drops (hundreds of MB, public repo)
 ibm_data/
 data/hw/runs/*/*/raw/
+# per-shot bits behind the paper vacuum figures (21 MB) are published
+!data/hw/runs/kingston/2026-12-20/raw/
 files_for_hank_*.zip

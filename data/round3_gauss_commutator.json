@@ -1,0 +1,511 @@
+{
+ "part1_1p1D_Z2": {
+  "ns": 6,
+  "operator_commutators": {
+   "G_J0": 0.0,
+   "G_J1": 0.0,
+   "G_each_J1_pauli_string": 0.0
+  },
+  "product_basis_matterZ_linkX": {
+   "offdiag_G": 4.163336342344337e-17,
+   "offdiag_J0": 4.163336342344337e-17,
+   "offdiag_J1": 0.6499999999999988
+  },
+  "qubitwise_readout_of_one_J1_string": {
+   "bond": 2,
+   "string_diagonal": 1.5612511283791264e-17,
+   "other_string_diagonal": 0.9999999999999998,
+   "gauss_checks_lost": [
+    2,
+    3
+   ]
+  },
+  "prerotation_CZ_then_sqrt_iSWAP": {
+   "sign_+1": {
+    "bonds": [
+     0,
+     2,
+     4
+    ],
+    "offdiag_J1_on_rotated_bonds": 1.6653345369377348e-16,
+    "offdiag_all_G": 5.746271514173174e-17,
+    "J1_minus_pm_eta_over_4_times_Za_minus_Zb": 4.218847493575595e-15,
+    "J1_eigenvalues": [
+     -0.65,
+     0.0,
+     0.65
+    ],
+    "G_images_are_pm1_diagonal": true
+   },
+   "sign_-1": {
+    "bonds": [
+     0,
+     2,
+     4
+    ],
+    "offdiag_J1_on_rotated_bonds": 1.6653345369377348e-16,
+    "offdiag_all_G": 5.746271514173174e-17,
+    "J1_minus_pm_eta_over_4_times_Za_minus_Zb": 4.218847493575595e-15,
+    "J1_eigenvalues": [
+     -0.65,
+     0.0,
+     0.65
+    ],
+    "G_images_are_pm1_diagonal": true
+   }
+  },
+  "prerotation_odd_bonds_with_seam": {
+   "bonds": [
+    1,
+    3,
+    5
+   ],
+   "offdiag_J1": 1.6653345369377348e-16,
+   "offdiag_all_G": 5.746271514173174e-17
+  }
+ },
+ "part2_2p1D_ZN_JW_snake": {
+  "N": 4,
+  "lattice": "3x2 open",
+  "dim": 1048576,
+  "dim_phys": 320,
+  "jw_order": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "links": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  ],
+  "jw_string_length": {
+   "(0, 0)->(1, 0)": 0,
+   "(1, 0)->(2, 0)": 0,
+   "(0, 1)->(1, 1)": 0,
+   "(1, 1)->(2, 1)": 0,
+   "(0, 0)->(0, 1)": 4,
+   "(1, 0)->(1, 1)": 2,
+   "(2, 0)->(2, 1)": 0
+  },
+  "operator_commutators": {
+   "G_J_bond": 0.0,
+   "G_hop": 0.0
+  },
+  "electric_occupation_basis": {
+   "G_diagonal": true,
+   "J0_diagonal": true,
+   "offdiag_J_bond_min_over_links": 1.0
+  },
+  "prerotation_unitarity": 6.938893903907228e-17,
+  "prerotation_vertical_links": {
+   "links": [
+    "(0, 0)->(0, 1)",
+    "(1, 0)->(1, 1)",
+    "(2, 0)->(2, 1)"
+   ],
+   "offdiag_J_all_three": 2.220446049250313e-16,
+   "offdiag_all_G": 6.938893903907228e-17,
+   "offdiag_J0_on_untouched_sites": 0.0,
+   "J_eigenvalues": [
+    -1.0,
+    0.0,
+    1.0
+   ],
+   "J_equals_string_parity_times_Za_minus_Zb_over_2": 1.1102230246251565e-16
+  },
+  "prerotation_horizontal_links": {
+   "links": [
+    "(0, 0)->(1, 0)",
+    "(0, 1)->(1, 1)"
+   ],
+   "offdiag_J": 2.220446049250313e-16,
+   "offdiag_all_G": 0.0
+  },
+  "nested_pair_inside_string": {
+   "links": [
+    "(0, 0)->(0, 1)",
+    "(1, 0)->(2, 0)"
+   ],
+   "offdiag_J": 2.220446049250313e-16,
+   "offdiag_all_G": 0.0
+  },
+  "pair_sharing_a_site": {
+   "links": [
+    "(1, 0)->(1, 1)",
+    "(0, 0)->(1, 0)"
+   ],
+   "note": "the two links share site (1,0): not simultaneously rotatable",
+   "offdiag_J": 0.5
+  }
+ },
+ "part3_2p1D_Z2_Verstraete_Cirac": {
+  "n_qubits": 19,
+  "jw_order_of_modes": "c_0 d_0 c_1 d_1 ... along the snake",
+  "links": [
+   [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  ],
+  "hops": {
+   "(0, 0)->(1, 0)": {
+    "plain_JW_support": [
+     0,
+     1,
+     2,
+     12
+    ],
+    "plain_JW_weight": 4,
+    "current_commutes_with_all_G": true,
+    "hop_commutes_with_all_stabilizers": true
+   },
+   "(1, 0)->(2, 0)": {
+    "plain_JW_support": [
+     2,
+     3,
+     4,
+     13
+    ],
+    "plain_JW_weight": 4,
+    "current_commutes_with_all_G": true,
+    "hop_commutes_with_all_stabilizers": true
+   },
+   "(0, 1)->(1, 1)": {
+    "plain_JW_support": [
+     8,
+     9,
+     10,
+     14
+    ],
+    "plain_JW_weight": 4,
+    "current_commutes_with_all_G": true,
+    "hop_commutes_with_all_stabilizers": true
+   },
+   "(1, 1)->(2, 1)": {
+    "plain_JW_support": [
+     6,
+     7,
+     8,
+     15
+    ],
+    "plain_JW_weight": 4,
+    "current_commutes_with_all_G": true,
+    "hop_commutes_with_all_stabilizers": true
+   },
+   "(0, 0)->(0, 1)": {
+    "plain_JW_support": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     16
+    ],
+    "plain_JW_weight": 12,
+    "encoded_support": [
+     0,
+     1,
+     10,
+     11,
+     16
+    ],
+    "encoded_weight": 5,
+    "encoded_support_is_local": true,
+    "encoded_hop_commutes_with_all_stabilizers": true,
+    "encoded_current_commutes_with_all_stabilizers": true,
+    "encoded_current_commutes_with_all_G": true,
+    "encoded_current_paulis_on_aux": {
+     "11": [
+      "Y"
+     ],
+     "1": [
+      "X"
+     ]
+    }
+   },
+   "(1, 0)->(1, 1)": {
+    "plain_JW_support": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     17
+    ],
+    "plain_JW_weight": 8,
+    "encoded_support": [
+     2,
+     3,
+     8,
+     9,
+     17
+    ],
+    "encoded_weight": 5,
+    "encoded_support_is_local": true,
+    "encoded_hop_commutes_with_all_stabilizers": true,
+    "encoded_current_commutes_with_all_stabilizers": true,
+    "encoded_current_commutes_with_all_G": true,
+    "encoded_current_paulis_on_aux": {
+     "9": [
+      "Y"
+     ],
+     "3": [
+      "X"
+     ]
+    }
+   },
+   "(2, 0)->(2, 1)": {
+    "plain_JW_support": [
+     4,
+     5,
+     6,
+     18
+    ],
+    "plain_JW_weight": 4,
+    "encoded_support": [
+     4,
+     5,
+     6,
+     7,
+     18
+    ],
+    "encoded_weight": 5,
+    "encoded_support_is_local": true,
+    "encoded_hop_commutes_with_all_stabilizers": true,
+    "encoded_current_commutes_with_all_stabilizers": true,
+    "encoded_current_commutes_with_all_G": true,
+    "encoded_current_paulis_on_aux": {
+     "7": [
+      "Y"
+     ],
+     "5": [
+      "X"
+     ]
+    }
+   }
+  },
+  "stabilizers": {
+   "(0, 0)->(0, 1)": {
+    "pauli": "IIIIIIIYZZZZZZZZZYI",
+    "coeff": "(1+0j)",
+    "commutes_with_all_G": true,
+    "commutes_with_all_n": true,
+    "contains_non_Z_on": [
+     1,
+     11
+    ]
+   },
+   "(1, 0)->(1, 1)": {
+    "pauli": "IIIIIIIIIYZZZZZYIII",
+    "coeff": "(1+0j)",
+    "commutes_with_all_G": true,
+    "commutes_with_all_n": true,
+    "contains_non_Z_on": [
+     3,
+     9
+    ]
+   },
+   "(2, 0)->(2, 1)": {
+    "pauli": "IIIIIIIIIIIYZYIIIII",
+    "coeff": "(1+0j)",
+    "commutes_with_all_G": true,
+    "commutes_with_all_n": true,
+    "contains_non_Z_on": [
+     5,
+     7
+    ]
+   }
+  },
+  "stabilizers_mutually_commute": true,
+  "stabilizer_group_qubitwise_measurable": false,
+  "stabilizer_group_conflicting_qubits": {
+   "9": [
+    "X",
+    "Y",
+    "Z"
+   ],
+   "7": [
+    "X",
+    "Y",
+    "Z"
+   ],
+   "5": [
+    "X",
+    "Y",
+    "Z"
+   ],
+   "3": [
+    "X",
+    "Y",
+    "Z"
+   ]
+  },
+  "generators_readable_alongside_Gauss_greedy": [
+   "(0, 0)->(0, 1)"
+  ],
+  "G_and_J0_are_Z_type_on_matter_X_type_on_links": true
+ }
+}

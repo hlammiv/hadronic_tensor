@@ -1,0 +1,6915 @@
+{
+ "n_files": 528,
+ "n_without_writer": 114,
+ "files": {
+  "data/2p_bits_g0_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_2param.py:135"
+   ],
+   "readers": [
+    "scripts/hw_sq_figure.py:57"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/2p_bits_g1_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_2param.py:135"
+   ],
+   "readers": [
+    "scripts/hw_sq_figure.py:57"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/2p_bits_g2_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_2param.py:135"
+   ],
+   "readers": [
+    "scripts/hw_sq_figure.py:57"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/README.md": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/check_raw_pubs.py",
+    "scripts/export_tables.py",
+    "scripts/hw_cal_assemble.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/cgkA_vacuum_thetas.npz": {
+   "writers": [
+    "scripts/lenore_batch.py:95",
+    "scripts/train_cgkA_packets.py:37"
+   ],
+   "readers": [
+    "scripts/bench_mps_threads.py:39",
+    "scripts/qpdf_h0_addendum.py:18",
+    "scripts/stageB_collision_cgkA.py:43",
+    "scripts/stageB_collision_density.py:73",
+    "scripts/stageB_hop1pt_seq.py:53",
+    "scripts/stageB_quench_cgkA.py:44",
+    "scripts/stageB_quench_seq.py:65"
+   ],
+   "other": [],
+   "mentions": [
+    "htensor/stateprep.py"
+   ]
+  },
+  "data/cgk_postdiction_fig.pdf": {
+   "writers": [
+    "scripts/cgk_postdiction_figure.py:87"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/postdictions_figure.py"
+   ]
+  },
+  "data/cgk_spectrum_compare.npz": {
+   "writers": [
+    "scripts/cgk_spectrum_compare.py:127"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:52",
+    "scripts/postdictions_figure.py:79",
+    "scripts/round3_chai_delays.py:104",
+    "scripts/rt_wvac_fig10.py:10",
+    "scripts/rt_wvac_ridge.py:52"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/round2_delays.py"
+   ]
+  },
+  "data/cgkel_phase.pdf": {
+   "writers": [
+    "scripts/cgkel_phase_figure.py:113"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round2_delays.py",
+    "scripts/round2_ere_figures.py",
+    "scripts/round2_fixfigs.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/chai_dwell_diagnostics.pdf": {
+   "writers": [
+    "scripts/chai_dwell_time.py:240"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round2_delays.py"
+   ]
+  },
+  "data/chai_dwell_diagnostics.png": {
+   "writers": [
+    "scripts/chai_dwell_time.py:241"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round2_delays.py"
+   ]
+  },
+  "data/coupling_scan.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_prep.py:435"
+   ],
+   "other": [
+    "scripts/coupling_scan.py:906"
+   ],
+   "mentions": [
+    "scripts/round2_resonance.py",
+    "scripts/round2_spectrum_bands.py",
+    "scripts/round3_two_body.py"
+   ]
+  },
+  "data/coupling_scan.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/coupling_scan.py:908"
+   ],
+   "mentions": [
+    "scripts/round2_prep.py",
+    "scripts/round2_resonance.py",
+    "scripts/round2_spectrum_bands.py",
+    "scripts/round3_two_body.py"
+   ]
+  },
+  "data/csv/coupling_scan.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/coupling_scan.py:907"
+   ],
+   "mentions": [
+    "scripts/round2_prep.py",
+    "scripts/round2_resonance.py",
+    "scripts/round2_spectrum_bands.py",
+    "scripts/round3_two_body.py"
+   ]
+  },
+  "data/csv/coupling_scan_refine.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/csv/duality_sumrules.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:210"
+   ],
+   "mentions": [
+    "scripts/duality.py",
+    "scripts/round2_sumrules.py"
+   ]
+  },
+  "data/csv/factorization_cgkA.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:197"
+   ],
+   "mentions": [
+    "scripts/factorization.py",
+    "scripts/moving_frame_luscher.py",
+    "scripts/round2_collision.py",
+    "scripts/round2_resonance.py",
+    "scripts/round2_verify_numbers.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/round3_resonance_tower.py"
+   ]
+  },
+  "data/csv/meson_dispersion_ed.csv": {
+   "writers": [
+    "scripts/export_tables.py:136"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/csv/phase_shifts_6vol.csv": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_verify_skeptic.py:90"
+   ],
+   "other": [
+    "scripts/export_tables.py:173"
+   ],
+   "mentions": [
+    "scripts/phase_shift_figure.py",
+    "scripts/phase_shifts_v2.py",
+    "scripts/round2_ere.py",
+    "scripts/round2_verify_numbers.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/rt_levels_luscher.py",
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/csv/phase_shifts_ed.csv": {
+   "writers": [
+    "scripts/export_tables.py:115"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/phase_shifts.py"
+   ]
+  },
+  "data/csv/predict_cgkel.csv": {
+   "writers": [
+    "scripts/predict_tables.py:136"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/csv/predict_cgkinA.csv": {
+   "writers": [
+    "scripts/predict_tables.py:136"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/csv/predict_cgkinB.csv": {
+   "writers": [
+    "scripts/predict_tables.py:136"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/csv/predict_dhk.csv": {
+   "writers": [
+    "scripts/predict_tables.py:136"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/csv/sigma_vac_ns50.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:86"
+   ],
+   "mentions": [
+    "scripts/kubo_conductivity.py",
+    "scripts/round2_sumrules.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/csv/synthesis_ladder_ns50.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:252"
+   ],
+   "mentions": [
+    "scripts/synthesis_ladder_ns50.py"
+   ]
+  },
+  "data/csv/synthesis_pilot_ns8.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:151"
+   ],
+   "mentions": [
+    "scripts/synthesis_merged.py",
+    "scripts/synthesis_pilot_ns8.py",
+    "scripts/synthesis_pilot_plot.py"
+   ]
+  },
+  "data/csv/two_channel_odd.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:187"
+   ],
+   "mentions": []
+  },
+  "data/csv/w00_vac_ns50_W.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:63"
+   ],
+   "mentions": []
+  },
+  "data/csv/w_meson_ns50_k0.00_W.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:66"
+   ],
+   "mentions": []
+  },
+  "data/csv/w_meson_ns50_k1.26_W.csv": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/export_tables.py:72"
+   ],
+   "mentions": []
+  },
+  "data/deep_levels_cgkel_ns10.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round2_verify_skeptic.py:507",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkel_ns12.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round2_verify_skeptic.py:507",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkel_ns14.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round2_verify_skeptic.py:507",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkel_ns16.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round2_verify_skeptic.py:507",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkel_ns18.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round2_verify_skeptic.py:507",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkel_ns20.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:374",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round2_verify_skeptic.py:507",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:401",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkel_ns8.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round2_verify_skeptic.py:507",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_couplings.py:14"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinA_ns10.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/moving_frame_luscher.py:119",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_collision.py:395",
+    "scripts/round2_delays.py:49",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:74",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1120",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinA_ns12.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/moving_frame_luscher.py:119",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_collision.py:395",
+    "scripts/round2_delays.py:49",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:74",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1120",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinA_ns14.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/moving_frame_luscher.py:119",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_collision.py:395",
+    "scripts/round2_delays.py:49",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:74",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1120",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinA_ns16.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/moving_frame_luscher.py:119",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_collision.py:395",
+    "scripts/round2_delays.py:49",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:74",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1120",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinA_ns18.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/moving_frame_luscher.py:119",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_collision.py:395",
+    "scripts/round2_delays.py:49",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:74",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1120",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinA_ns20.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/factorization.py:45",
+    "scripts/moving_frame_luscher.py:98",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_collision.py:87",
+    "scripts/round2_delays.py:49",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:574",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:401",
+    "scripts/round3_resonance_tower.py:1120",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/train_cgkA_packets.py:104"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinA_ns8.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/moving_frame_luscher.py:119",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_collision.py:395",
+    "scripts/round2_delays.py:49",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:74",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1120",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_couplings.py:14"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinB_ns10.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinB_ns12.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinB_ns14.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinB_ns16.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinB_ns18.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinB_ns20.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:401",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_cgkinB_ns8.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/cgk_postdiction_figure.py:27",
+    "scripts/cgk_spectrum_compare.py:72",
+    "scripts/postdictions_figure.py:30",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_couplings.py:14"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_dhk_ns10.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/dhk_derived_model.py:41",
+    "scripts/dhk_hyp_disp.py:79",
+    "scripts/dhk_hyp_r2-hnorm.py:113",
+    "scripts/dhk_hyp_r2-stagk.py:74",
+    "scripts/dhk_hyp_spectral-map.py:64",
+    "scripts/dhk_postdiction_figure.py:32",
+    "scripts/postdictions_figure.py:58",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_ridge.py:95"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_dhk_ns12.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/dhk_derived_model.py:41",
+    "scripts/dhk_hyp_disp.py:79",
+    "scripts/dhk_hyp_r2-hnorm.py:113",
+    "scripts/dhk_hyp_r2-stagk.py:74",
+    "scripts/dhk_hyp_spectral-map.py:64",
+    "scripts/dhk_postdiction_figure.py:32",
+    "scripts/postdictions_figure.py:58",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_ridge.py:95"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_dhk_ns14.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/dhk_derived_model.py:41",
+    "scripts/dhk_hyp_disp.py:79",
+    "scripts/dhk_hyp_r2-hnorm.py:113",
+    "scripts/dhk_hyp_r2-stagk.py:74",
+    "scripts/dhk_hyp_spectral-map.py:64",
+    "scripts/dhk_postdiction_figure.py:32",
+    "scripts/postdictions_figure.py:58",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_ridge.py:95"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_dhk_ns16.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/dhk_derived_model.py:41",
+    "scripts/dhk_hyp_disp.py:79",
+    "scripts/dhk_hyp_r2-hnorm.py:113",
+    "scripts/dhk_hyp_r2-stagk.py:74",
+    "scripts/dhk_hyp_spectral-map.py:64",
+    "scripts/dhk_postdiction_figure.py:32",
+    "scripts/postdictions_figure.py:58",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_ridge.py:95"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_dhk_ns18.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/dhk_derived_model.py:41",
+    "scripts/dhk_hyp_disp.py:79",
+    "scripts/dhk_hyp_r2-hnorm.py:113",
+    "scripts/dhk_hyp_r2-stagk.py:74",
+    "scripts/dhk_hyp_spectral-map.py:64",
+    "scripts/dhk_postdiction_figure.py:32",
+    "scripts/postdictions_figure.py:58",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_ridge.py:95"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_dhk_ns20.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/dhk_derived_model.py:41",
+    "scripts/dhk_hyp_disp.py:79",
+    "scripts/dhk_hyp_r2-hnorm.py:113",
+    "scripts/dhk_hyp_r2-stagk.py:74",
+    "scripts/dhk_hyp_spectral-map.py:64",
+    "scripts/dhk_overlay.py:38",
+    "scripts/dhk_postdiction_figure.py:32",
+    "scripts/postdictions_figure.py:58",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:401",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_ridge.py:95"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_dhk_ns8.npz": {
+   "writers": [
+    "scripts/deep_levels_gf.py:110",
+    "scripts/predict_tables.py:78"
+   ],
+   "readers": [
+    "scripts/dhk_derived_model.py:41",
+    "scripts/dhk_hyp_disp.py:79",
+    "scripts/dhk_hyp_r2-hnorm.py:113",
+    "scripts/dhk_hyp_r2-stagk.py:74",
+    "scripts/dhk_hyp_spectral-map.py:64",
+    "scripts/dhk_postdiction_figure.py:32",
+    "scripts/postdictions_figure.py:58",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_chai_delays.py:68",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_wvac_couplings.py:14",
+    "scripts/rt_wvac_ridge.py:95"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_ns10.npz": {
+   "writers": [
+    "scripts/deep_levels.py:42",
+    "scripts/deep_levels_gf.py:110"
+   ],
+   "readers": [
+    "scripts/coupling_scan.py:858",
+    "scripts/phase_shifts_v2.py:37",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_prep.py:93",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:158",
+    "scripts/round2_verify_skeptic.py:99",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_stateprep_theory.py:643",
+    "scripts/round3_symmetries.py:653",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_levels_luscher.py:148",
+    "scripts/rt_levels_ns12.py:135",
+    "scripts/rt_levels_ns16.py:169",
+    "scripts/rt_levels_ns20.py:225",
+    "scripts/rt_levels_verify.py:106",
+    "scripts/rt_packet_levels_ns12.py:221",
+    "scripts/two_channel.py:60"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_ns12.npz": {
+   "writers": [
+    "scripts/deep_levels.py:42",
+    "scripts/deep_levels_gf.py:110"
+   ],
+   "readers": [
+    "scripts/coupling_scan.py:858",
+    "scripts/phase_shifts_v2.py:37",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_prep.py:93",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:158",
+    "scripts/round2_verify_skeptic.py:99",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_stateprep_theory.py:643",
+    "scripts/round3_symmetries.py:653",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_levels_luscher.py:148",
+    "scripts/rt_levels_ns12.py:135",
+    "scripts/rt_levels_ns16.py:169",
+    "scripts/rt_levels_ns20.py:225",
+    "scripts/rt_levels_verify.py:106",
+    "scripts/rt_packet_levels_ns12.py:221",
+    "scripts/two_channel.py:60"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_ns14.npz": {
+   "writers": [
+    "scripts/deep_levels.py:42",
+    "scripts/deep_levels_gf.py:110"
+   ],
+   "readers": [
+    "scripts/coupling_scan.py:858",
+    "scripts/phase_shifts_v2.py:37",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_prep.py:93",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:158",
+    "scripts/round2_verify_skeptic.py:99",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_stateprep_theory.py:643",
+    "scripts/round3_symmetries.py:653",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_levels_luscher.py:148",
+    "scripts/rt_levels_ns12.py:135",
+    "scripts/rt_levels_ns16.py:169",
+    "scripts/rt_levels_ns20.py:225",
+    "scripts/rt_levels_verify.py:106",
+    "scripts/rt_packet_levels_ns12.py:221",
+    "scripts/two_channel.py:60"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_ns16.npz": {
+   "writers": [
+    "scripts/deep_levels.py:42",
+    "scripts/deep_levels_gf.py:110"
+   ],
+   "readers": [
+    "scripts/coupling_scan.py:858",
+    "scripts/phase_shifts_v2.py:37",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_prep.py:93",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:158",
+    "scripts/round2_verify_skeptic.py:99",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_stateprep_theory.py:643",
+    "scripts/round3_symmetries.py:653",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_levels_luscher.py:148",
+    "scripts/rt_levels_ns12.py:135",
+    "scripts/rt_levels_ns16.py:169",
+    "scripts/rt_levels_ns20.py:225",
+    "scripts/rt_levels_verify.py:106",
+    "scripts/rt_packet_levels_ns12.py:221",
+    "scripts/two_channel.py:60"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_ns18.npz": {
+   "writers": [
+    "scripts/deep_levels.py:42",
+    "scripts/deep_levels_gf.py:110"
+   ],
+   "readers": [
+    "scripts/coupling_scan.py:858",
+    "scripts/phase_shifts_v2.py:37",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_prep.py:93",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:158",
+    "scripts/round2_verify_skeptic.py:99",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_stateprep_theory.py:643",
+    "scripts/round3_symmetries.py:653",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_levels_luscher.py:148",
+    "scripts/rt_levels_ns12.py:135",
+    "scripts/rt_levels_ns16.py:169",
+    "scripts/rt_levels_ns20.py:225",
+    "scripts/rt_levels_verify.py:106",
+    "scripts/rt_packet_levels_ns12.py:221",
+    "scripts/two_channel.py:60"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/deep_levels_ns20.npz": {
+   "writers": [
+    "scripts/deep_levels.py:42",
+    "scripts/deep_levels_gf.py:110"
+   ],
+   "readers": [
+    "scripts/coupling_scan.py:858",
+    "scripts/phase_shifts_v2.py:37",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_prep.py:93",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:158",
+    "scripts/round2_verify_skeptic.py:99",
+    "scripts/round3_code_hygiene.py:401",
+    "scripts/round3_stateprep_theory.py:643",
+    "scripts/round3_symmetries.py:653",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_levels_luscher.py:65",
+    "scripts/rt_levels_ns12.py:135",
+    "scripts/rt_levels_ns16.py:169",
+    "scripts/rt_levels_ns20.py:225",
+    "scripts/rt_levels_verify.py:106",
+    "scripts/rt_packet_levels_ns12.py:221",
+    "scripts/two_channel.py:32"
+   ],
+   "other": [],
+   "mentions": [
+    "htensor/mps_train.py"
+   ]
+  },
+  "data/deep_levels_ns8.npz": {
+   "writers": [
+    "scripts/deep_levels.py:42",
+    "scripts/deep_levels_gf.py:110"
+   ],
+   "readers": [
+    "scripts/coupling_scan.py:858",
+    "scripts/phase_shifts_v2.py:37",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_prep.py:93",
+    "scripts/round2_spectrum_bands.py:52",
+    "scripts/round2_verify_numbers.py:158",
+    "scripts/round2_verify_skeptic.py:99",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_stateprep_theory.py:643",
+    "scripts/round3_symmetries.py:653",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_two_body.py:465",
+    "scripts/rt_levels_luscher.py:148",
+    "scripts/rt_levels_ns12.py:135",
+    "scripts/rt_levels_ns16.py:169",
+    "scripts/rt_levels_ns20.py:225",
+    "scripts/rt_levels_verify.py:106",
+    "scripts/rt_packet_levels_ns12.py:221",
+    "scripts/two_channel.py:60"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_Rt_NP13.npz": {
+   "writers": [
+    "scripts/dhk_postdiction.py:87"
+   ],
+   "readers": [
+    "scripts/dhk_derived_model.py:83",
+    "scripts/dhk_diagnose.py:81",
+    "scripts/dhk_overlay.py:72",
+    "scripts/dhk_reproduced.py:51"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_Rt_NP5.npz": {
+   "writers": [
+    "scripts/dhk_postdiction.py:71"
+   ],
+   "readers": [
+    "scripts/dhk_diagnose.py:51"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_Rt_true.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/dhk_derived_model.py:72",
+    "scripts/dhk_postdiction_figure.py:57",
+    "scripts/postdictions_figure.py:80",
+    "scripts/rt_wvac_fig10.py:10",
+    "scripts/rt_wvac_ridge.py:77"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_derived.pdf": {
+   "writers": [
+    "scripts/dhk_derived_model.py:99"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_derived_model.npz": {
+   "writers": [
+    "scripts/dhk_derived_model.py:100"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_diagnose.pdf": {
+   "writers": [
+    "scripts/dhk_diagnose.py:94"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/dhk_hyp_proj.py"
+   ]
+  },
+  "data/dhk_hyp_disp.npz": {
+   "writers": [
+    "scripts/dhk_hyp_disp.py:188"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_echo.npz": {
+   "writers": [
+    "scripts/dhk_hyp_echo.py:175"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_echo_ns12.npz": {
+   "writers": [
+    "scripts/dhk_hyp_echo.py:175"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_proj.npz": {
+   "writers": [
+    "scripts/dhk_hyp_proj.py:162"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_r2-hnorm.npz": {
+   "writers": [
+    "scripts/dhk_hyp_r2-hnorm.py:204"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_r2-sep-extrap.npz": {
+   "writers": [
+    "scripts/dhk_hyp_r2-sep-extrap.py:218"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_r2-stagk.npz": {
+   "writers": [
+    "scripts/dhk_hyp_r2-stagk.py:214"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_r2-subband.npz": {
+   "writers": [
+    "scripts/dhk_hyp_r2-subband.py:261"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_sigma.npz": {
+   "writers": [
+    "scripts/dhk_hyp_sigma.py:106"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_spectral-map.npz": {
+   "writers": [
+    "scripts/dhk_hyp_spectral-map.py:246"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_hyp_survival.npz": {
+   "writers": [
+    "scripts/dhk_hyp_survival.py:127"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_overlay.pdf": {
+   "writers": [
+    "scripts/dhk_overlay.py:91"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/dhk_postdiction_fig.pdf": {
+   "writers": [
+    "scripts/dhk_postdiction_figure.py:105"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/postdictions_figure.py"
+   ]
+  },
+  "data/dhk_reproduced.pdf": {
+   "writers": [
+    "scripts/dhk_reproduced.py:102"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/duality_saturation.pdf": {
+   "writers": [
+    "scripts/duality.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/duality_sumrules.npz": {
+   "writers": [
+    "scripts/duality.py:102"
+   ],
+   "readers": [
+    "scripts/export_tables.py:209"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/round2_sumrules.py"
+   ]
+  },
+  "data/error_budget.npz": {
+   "writers": [
+    "scripts/error_budget.py:44"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_lit_bounds.py",
+    "scripts/round3_trotter_budget.py"
+   ]
+  },
+  "data/fact_raw_ns10.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:548",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1245",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/fact_raw_ns12.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:548",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1245",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/fact_raw_ns14.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:548",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1245",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/fact_raw_ns16.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:548",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1245",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/fact_raw_ns18.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:548",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1245",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/fact_raw_ns20.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:548",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:401",
+    "scripts/round3_resonance_tower.py:1245",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/fact_raw_ns22.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:548",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1245",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/fact_raw_ns24.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:523",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:644",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/fact_raw_ns8.npz": {
+   "writers": [
+    "scripts/fact_raw_volume.py:34",
+    "scripts/factorization.py:74"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_resonance.py:548",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_resonance_tower.py:1245",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/factorization_cgkA.npz": {
+   "writers": [
+    "scripts/factorization.py:267"
+   ],
+   "readers": [
+    "scripts/export_tables.py:196",
+    "scripts/moving_frame_luscher.py:224",
+    "scripts/round2_collision.py:96",
+    "scripts/round2_resonance.py:64",
+    "scripts/round2_verify_numbers.py:478",
+    "scripts/round3_code_hygiene.py:622",
+    "scripts/round3_resonance_tower.py:1157"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/factorization_cgkA.pdf": {
+   "writers": [
+    "scripts/factorization.py:253"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/export_tables.py",
+    "scripts/moving_frame_luscher.py",
+    "scripts/round2_collision.py",
+    "scripts/round2_resonance.py",
+    "scripts/round2_verify_numbers.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/round3_resonance_tower.py"
+   ]
+  },
+  "data/hop1pt_ns104_chi256.npz": {
+   "writers": [
+    "scripts/stageB_hop1pt_seq.py:31"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hop1pt_ns40_chi256.npz": {
+   "writers": [
+    "scripts/stageB_hop1pt_seq.py:31"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hop1pt_ns60_chi256.npz": {
+   "writers": [
+    "scripts/stageB_hop1pt_seq.py:31"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/README.md": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/check_raw_pubs.py",
+    "scripts/export_tables.py",
+    "scripts/hw_cal_assemble.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw/acceptance_lenore_fakenighthawk.json": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/gate_audit.json": {
+   "writers": [
+    "scripts/hw_gate_audit.py:111"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_transpile_fingerprint.py"
+   ]
+  },
+  "data/hw/job_tier1_d96106otcv6s73dj7ka0.json": {
+   "writers": [
+    "scripts/ibm_hardware.py:312"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier1_d9610mqf47jc73a51pr0.json": {
+   "writers": [
+    "scripts/ibm_hardware.py:312"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/hw_figure.py"
+   ]
+  },
+  "data/hw/job_tier1_d9610mqf47jc73a51pr0.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/hw_figure.py:16"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier1_d96f12l2su3c739gsg0g.json": {
+   "writers": [
+    "scripts/ibm_hardware.py:312"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/hw_figure.py",
+    "scripts/hw_sigma_term.py"
+   ]
+  },
+  "data/hw/job_tier1_d96f12l2su3c739gsg0g.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/hw_sigma_term.py:28"
+   ],
+   "other": [
+    "scripts/hw_figure.py:17"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3a_POOLED.npz": {
+   "writers": [
+    "scripts/losch_t3_pool.py:106"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/vacuum_transfer.py:152"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3a_d9d3emkinv1c73aoguc0.json": {
+   "writers": [
+    "scripts/ibm_hardware.py:312"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:41"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/hw_t3_combined_fig.py"
+   ]
+  },
+  "data/hw/job_tier3a_d9d3emkinv1c73aoguc0.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_combined_fig.py:14",
+    "scripts/losch_t3_pool.py:98"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3a_d9d84gsinv1c73aomlqg.json": {
+   "writers": [
+    "scripts/ibm_hardware.py:312"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3b_POOLED.npz": {
+   "writers": [
+    "scripts/losch_t3_pool.py:107"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/vacuum_transfer.py:153"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3b_d9d45acinv1c73aohsj0.json": {
+   "writers": [
+    "scripts/ibm_hardware.py:312"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/hw_t3_combined_fig.py",
+    "scripts/losch_t3_pool.py"
+   ]
+  },
+  "data/hw/job_tier3b_d9d45acinv1c73aohsj0.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_combined_fig.py:15",
+    "scripts/losch_t3_pool.py:99"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3d_BFIX.npz": {
+   "writers": [
+    "scripts/losch_t3_pool.py:109"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_pubfigs.py:26"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3d_d9d518sjeosc73fh2prg.json": {
+   "writers": [
+    "scripts/ibm_hardware.py:312"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/hw_t3_combined_fig.py",
+    "scripts/losch_t3_pool.py"
+   ]
+  },
+  "data/hw/job_tier3d_d9d518sjeosc73fh2prg.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_combined_fig.py:16",
+    "scripts/losch_t3_pool.py:101"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3e_T15.npz": {
+   "writers": [
+    "scripts/losch_t3_pool.py:108"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/job_tier3f_T20RZZ.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_figure.py:21",
+    "scripts/hw_w00_coarse.py:41",
+    "scripts/losch_t3_pool.py:113",
+    "scripts/reanalysis_hwonly_corr.py:43",
+    "scripts/vacuum_transfer.py:155"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3g_T30RZZ.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_figure.py:22",
+    "scripts/hw_w00_coarse.py:42",
+    "scripts/losch_t3_pool.py:114",
+    "scripts/reanalysis_hwonly_corr.py:44",
+    "scripts/vacuum_transfer.py:156"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3h_T15RZZ.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_figure.py:20",
+    "scripts/hw_w00_coarse.py:40",
+    "scripts/losch_t3_pool.py:112",
+    "scripts/reanalysis_hwonly_corr.py:42",
+    "scripts/vacuum_transfer.py:154"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3i_T10RZZ.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_figure.py:19",
+    "scripts/hw_t3_pubfigs.py:25",
+    "scripts/hw_w00_coarse.py:39",
+    "scripts/losch_t3_pool.py:111",
+    "scripts/reanalysis_hwonly_corr.py:41"
+   ],
+   "mentions": []
+  },
+  "data/hw/job_tier3j_T05RZZ.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/losch_t3_pool.py:282"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/job_tier3k_T05MERGED.npz": {
+   "writers": [
+    "scripts/losch_t3_pool.py:302"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/hw_t3_figure.py:18",
+    "scripts/hw_t3_pubfigs.py:24",
+    "scripts/hw_w00_coarse.py:38",
+    "scripts/reanalysis_hwonly_corr.py:40"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9lsndnbupns73e7uobg.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:70",
+    "scripts/vacuum_transfer.py:95"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9not7csfqic73ara4m0.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:71",
+    "scripts/vacuum_transfer.py:96"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9npki460llc73cacsig.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:72"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9nq7as60llc73cadh2g.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:73"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9nqeq8qs0bc73e3od9g.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9nqt4mij12s73fu7f00.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/vacuum_transfer.py:93"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9nqtfeij12s73fu7fbg.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:75",
+    "scripts/vacuum_transfer.py:94"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9nra4ssfqic73arckc0.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:76"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_bits_d9nrg0mij12s73fu81fg.npz": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:319"
+   ],
+   "readers": [
+    "scripts/losch_t3_pool.py:77"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_harvest_pooled.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/hw_figure.py:42",
+    "scripts/hw_sigma_term.py:36"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_pass1.json": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:171"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_pass10.json": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:171"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_pass1_harvest.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/losch_pass2.json": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:171"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_pass3.json": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:171"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_pass5.json": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:171"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_pass7.json": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:171"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_pass8.json": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:171"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_pass9.json": {
+   "writers": [
+    "scripts/ibm_loschmidt_run.py:171"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/losch_pf_pooled.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/primitive/README.md": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/check_raw_pubs.py",
+    "scripts/export_tables.py",
+    "scripts/hw_cal_assemble.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw/primitive/estimator_d9610mqf47jc73a51pr0.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/primitive/estimator_d96f12l2su3c739gsg0g.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/primitive/estimator_d9d3emkinv1c73aoguc0.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/primitive/estimator_d9d45acinv1c73aohsj0.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/primitive/estimator_d9d518sjeosc73fh2prg.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/primitive/estimator_d9d84gsinv1c73aomlqg.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/primitive/sampler_d9d71gkinv1c73aolcf0.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/sq_bits_kingston.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/hw_cloud_figure.py:28",
+    "scripts/hw_t3_pubfigs.py:33",
+    "scripts/hw_w00_coarse.py:55",
+    "scripts/reanalysis_hwonly_corr.py:54"
+   ],
+   "other": [
+    "tests/test_postselect.py:12"
+   ],
+   "mentions": []
+  },
+  "data/hw/sq_job_d974uo2f47jc73a6ahig.json": {
+   "writers": [
+    "scripts/hw_sq_submit.py:214"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/vaccert_fez_matched.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/hw_sigma_term.py:31"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw/zne_job_d9d71gkinv1c73aolcf0.json": {
+   "writers": [
+    "scripts/hw_fold_zne.py:185"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/hw/zne_t0_k1.26.npz": {
+   "writers": [
+    "scripts/hw_fold_zne.py:242"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_prod_ns50_j0_k1.26_s0.75.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/wing_surrogate.py"
+   ]
+  },
+  "data/hw_cal_prod_ns50_j0_k1.26_s0.75_noise1.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_prod_ns50_j0_k1.26_s0.75_t8.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [
+    "scripts/wing_surrogate.py:145"
+   ],
+   "mentions": []
+  },
+  "data/hw_cal_prod_ns50_j0_vac.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [
+    "scripts/wing_surrogate.py:146"
+   ],
+   "mentions": []
+  },
+  "data/hw_cal_prod_ns50_j0d_k1.26_s0.75_t8.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_prod_ns50_j1p1_k1.26_s0.75.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_prod_ns50_j1p2_k1.26_s0.75.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_relA_ns50_j0_k1.26_s0.75.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_relA_ns50_j0_vac.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_relA_ns50_j0d_k1.26_s0.75.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75_cap1024.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_cal_relA_ns50_j1p2_k1.26_s0.75.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_certificates.pdf": {
+   "writers": [
+    "scripts/hw_figure.py:83"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw_cloud.pdf": {
+   "writers": [
+    "scripts/hw_cloud_figure.py:85",
+    "scripts/hw_t3_pubfigs.py:197"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "htensor/postselect.py",
+    "tests/test_postselect.py"
+   ]
+  },
+  "data/hw_cloud.png": {
+   "writers": [
+    "scripts/hw_cloud_figure.py:86",
+    "scripts/hw_t3_pubfigs.py:198"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "htensor/postselect.py",
+    "tests/test_postselect.py"
+   ]
+  },
+  "data/hw_sigma_term.pdf": {
+   "writers": [
+    "scripts/hw_sigma_term.py:127"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw_sigma_term.png": {
+   "writers": [
+    "scripts/hw_sigma_term.py:128"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw_t3_combined.pdf": {
+   "writers": [
+    "scripts/hw_t3_combined_fig.py:96",
+    "scripts/hw_t3_pubfigs.py:178"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_combined.png": {
+   "writers": [
+    "scripts/hw_t3_combined_fig.py:97",
+    "scripts/hw_t3_pubfigs.py:179"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_dryrun_k1.26.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:300"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_figA.pdf": {
+   "writers": [
+    "scripts/hw_t3_pubfigs.py:191"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_figA.png": {
+   "writers": [
+    "scripts/hw_t3_pubfigs.py:192"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_figB.pdf": {
+   "writers": [
+    "scripts/hw_t3_pubfigs.py:244"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw_t3_figB.png": {
+   "writers": [
+    "scripts/hw_t3_pubfigs.py:246"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw_t3_gtilde.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_ideal50_k1.26.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:193"
+   ],
+   "readers": [
+    "scripts/hw_t3_combined_fig.py:17",
+    "scripts/hw_t3_figure.py:23",
+    "scripts/hw_t3_pubfigs.py:27",
+    "scripts/ibm_hardware.py:345",
+    "scripts/losch_t3_pool.py:45",
+    "scripts/vacuum_transfer.py:41"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_ideal50_k1.26.npz.bak_t2grid": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/losch_t3_pool.py",
+    "scripts/vacuum_transfer.py"
+   ]
+  },
+  "data/hw_t3_ideal50_k1.26_3rows.npz.bak": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_idealVAC50_k1.26.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:193"
+   ],
+   "readers": [
+    "scripts/vacuum_transfer.py:42"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_ideal_k1.26.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:193"
+   ],
+   "readers": [
+    "scripts/ibm_hardware.py:474"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_parta.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_parta.png": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_t3_slices.pdf": {
+   "writers": [
+    "scripts/hw_t3_figure.py:76"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw_t3_slices.png": {
+   "writers": [
+    "scripts/hw_t3_figure.py:77"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hw_w00_coarse_t0.pdf": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_coarse_t0.png": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_coarse_t1.npz": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_coarse_t1.pdf": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_coarse_t1.png": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_coarse_t2.npz": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [
+    "scripts/hw_t3_combined_fig.py:19"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_coarse_t2.pdf": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/hw_t3_combined_fig.py"
+   ]
+  },
+  "data/hw_w00_coarse_t2.png": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/hw_t3_combined_fig.py"
+   ]
+  },
+  "data/hw_w00_coarse_t3.npz": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [
+    "scripts/hw_t3_pubfigs.py:29"
+   ],
+   "other": [
+    "scripts/boost_asymmetry.py:20"
+   ],
+   "mentions": [
+    "htensor/asymmetry.py"
+   ]
+  },
+  "data/hw_w00_coarse_t3.pdf": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "htensor/asymmetry.py",
+    "scripts/boost_asymmetry.py",
+    "scripts/hw_t3_pubfigs.py"
+   ]
+  },
+  "data/hw_w00_coarse_t3.png": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "htensor/asymmetry.py",
+    "scripts/boost_asymmetry.py",
+    "scripts/hw_t3_pubfigs.py"
+   ]
+  },
+  "data/hw_w00_coarse_t3_x2.npz": {
+   "writers": [
+    "scripts/hw_w00_coarse.py:223"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_odd.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_odd.png": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w00_residual.png": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w_tensor_rehearsal.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hw_w_tensor_rehearsal.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsf_figure.pdf": {
+   "writers": [
+    "scripts/hw_structure_factor.py:149"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/hwsf_ideal_ns16_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_2param.py:143",
+    "scripts/hw_sq_calib.py:184",
+    "scripts/hw_sq_submit.py:230",
+    "scripts/hw_structure_factor.py:167"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsf_ideal_ns50_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_2param.py:143",
+    "scripts/hw_sq_calib.py:184",
+    "scripts/hw_sq_submit.py:230",
+    "scripts/hw_structure_factor.py:167"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsf_noisy_ns16_k1.26.npz": {
+   "writers": [
+    "scripts/hw_structure_factor.py:184"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsf_noisy_ns50_k1.26.npz": {
+   "writers": [
+    "scripts/hw_structure_factor.py:184"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_2param_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_2param.py:173"
+   ],
+   "readers": [
+    "scripts/hw_sq_figure.py:24"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_HARDWARE_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_submit.py:239"
+   ],
+   "readers": [
+    "scripts/hw_sq_2param.py:145",
+    "scripts/hw_sq_figure.py:23"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_acc_w0_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_submit.py:176"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_calib_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_calib.py:194"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_calib_s0_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_calib.py:175"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_calib_s1_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_calib.py:175"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_calib_s2_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_calib.py:175"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_calib_s3_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_calib.py:175"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_calib_s4_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_calib.py:175"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_calib_s6_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_calib.py:175"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_figure.pdf": {
+   "writers": [
+    "scripts/hw_sq_figure.py:130"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/hwsq_simval_k1.26.npz": {
+   "writers": [
+    "scripts/hw_sq_submit.py:259"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/kappa16_summary.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/kappa_prod_j0.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/ladder_analysis.npz": {
+   "writers": [
+    "scripts/ladder_analysis.py:62"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/clifford_endpoint_ns50.py"
+   ]
+  },
+  "data/ladder_figure.pdf": {
+   "writers": [
+    "scripts/ladder_figure.py:98"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/losch_ideal.npz": {
+   "writers": [
+    "scripts/loschmidt_dryrun.py:144"
+   ],
+   "readers": [
+    "scripts/losch2_analyze.py:21"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/moving_frame_delta.npz": {
+   "writers": [
+    "scripts/moving_frame_luscher.py:443"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/phase_shift_collapse.pdf": {
+   "writers": [
+    "scripts/phase_shift_figure.py:77"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round2_ere_figures.py",
+    "scripts/round2_fixfigs.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/rt_levels_luscher.py"
+   ]
+  },
+  "data/phase_shifts_6vol.npz": {
+   "writers": [
+    "scripts/phase_shifts_v2.py:69",
+    "scripts/round2_ere.py:158"
+   ],
+   "readers": [
+    "scripts/export_tables.py:172",
+    "scripts/phase_shift_figure.py:13",
+    "scripts/round2_verify_numbers.py:267",
+    "scripts/round3_code_hygiene.py:478",
+    "scripts/rt_levels_luscher.py:73",
+    "scripts/rt_levels_verify.py:369"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/round2_verify_skeptic.py"
+   ]
+  },
+  "data/phase_shifts_ed.npz": {
+   "writers": [
+    "scripts/phase_shifts.py:86"
+   ],
+   "readers": [
+    "scripts/export_tables.py:98"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/postdictions_fig.pdf": {
+   "writers": [
+    "scripts/postdictions_figure.py:124"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/rt_wvac_fig10.py",
+    "scripts/rt_wvac_ridge.py"
+   ]
+  },
+  "data/predict_CGK_el_ns10.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/predict_CGK_el_ns8.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/predict_CGK_inA_ns10.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/predict_CGK_inA_ns8.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/predict_CGK_inB_ns10.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/predict_CGK_inB_ns8.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/predict_DHK_ns10.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/predict_DHK_ns8.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/predict_tables.npz": {
+   "writers": [
+    "scripts/predict_tables.py:141"
+   ],
+   "readers": [
+    "scripts/cgkel_phase_figure.py:18",
+    "scripts/chai_elastic_delay.py:103",
+    "scripts/dhk_overlay.py:40",
+    "scripts/round2_ere.py:381",
+    "scripts/round2_verify_numbers.py:331",
+    "scripts/round3_code_hygiene.py:548"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/round2_spectrum_bands.py"
+   ]
+  },
+  "data/projection_prod_ladder.npz": {
+   "writers": [
+    "scripts/project_campaign.py:200"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/projection_prod_ladder.pdf": {
+   "writers": [
+    "scripts/project_campaign.py:200"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/projection_relA_ladder.npz": {
+   "writers": [
+    "scripts/project_campaign.py:200"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/projection_relA_ladder.pdf": {
+   "writers": [
+    "scripts/project_campaign.py:200"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_card_refs.npz": {
+   "writers": [
+    "htq_hw/acceptance.py:159",
+    "htq_hw/tests/test_analyze.py:243",
+    "scripts/qpdf_card_refs.py:128"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/__main__.py:601"
+   ],
+   "mentions": [
+    "htq_hw/analyze.py",
+    "htq_hw/tests/test_presets.py"
+   ]
+  },
+  "data/qpdf_card_refs_m10_s10.npz": {
+   "writers": [
+    "scripts/qpdf_card_refs.py:128"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_card_refs_m10_s5.npz": {
+   "writers": [
+    "scripts/qpdf_card_refs.py:128"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_h0_cgkel.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_h0_cgkinA.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_h0_cgkinB.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_h0_dhk.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_width_scan.pdf": {
+   "writers": [
+    "scripts/qpdf_card_refs.py:127"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_width_scan_m10_s10.pdf": {
+   "writers": [
+    "scripts/qpdf_card_refs.py:127"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/qpdf_width_scan_m10_s5.pdf": {
+   "writers": [
+    "scripts/qpdf_card_refs.py:127"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/quasipdf_cgkA_ns30_k1.26.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quasipdf_cgkB_ns30_k1.26.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quasipdf_cgkel_ns30_k1.26.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quasipdf_dhk_ns30_k1.26.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quasipdf_matching.npz": {
+   "writers": [
+    "scripts/quasipdf_matching.py:149"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/coupling_scan.py"
+   ]
+  },
+  "data/quasipdf_matching.pdf": {
+   "writers": [
+    "scripts/quasipdf_matching.py:148"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/coupling_scan.py"
+   ]
+  },
+  "data/quasipdf_ns50_k1.26.npz": {
+   "writers": [
+    "scripts/quasipdf_ns50.py:71"
+   ],
+   "readers": [
+    "scripts/quasipdf_analysis.py:22",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quasipdf_x.npz": {
+   "writers": [
+    "scripts/quasipdf_analysis.py:77"
+   ],
+   "readers": [
+    "scripts/quasipdf_matching.py:102"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/coupling_scan.py"
+   ]
+  },
+  "data/quasipdf_x.pdf": {
+   "writers": [
+    "scripts/quasipdf_analysis.py:76"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/coupling_scan.py",
+    "scripts/quasipdf_matching.py"
+   ]
+  },
+  "data/quench_SE_curves.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/factorization.py:234",
+    "scripts/round2_resonance.py:554",
+    "scripts/round3_resonance_tower.py:1258"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns104_SE.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns104_chi256_term0.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns104_chi256_term1.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns12_chi64_term0.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns12_chi64_term1.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns30_chi256_term0.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns30_chi256_term1.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns40_SE.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns40_chi256_term0.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns40_chi256_term1.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns60_SE.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns60_chi256_term0.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/quench_seq_ns60_chi256_term1.npz": {
+   "writers": [
+    "scripts/stageB_quench_seq.py:120"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/reanalysis_hwonly_corr.json": {
+   "writers": [
+    "scripts/reanalysis_hwonly_corr.py:213"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296",
+    "scripts/round2_hwonly_corr_rerun.py:12"
+   ],
+   "mentions": []
+  },
+  "data/reanalysis_seam_cost.json": {
+   "writers": [
+    "scripts/reanalysis_seam_cost.py:214"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/reanalysis_seam_layout.py",
+    "scripts/round2_seam_bulk.py",
+    "scripts/round3_transpile_fingerprint.py"
+   ]
+  },
+  "data/reanalysis_seam_layout.json": {
+   "writers": [
+    "scripts/reanalysis_seam_layout.py:95"
+   ],
+   "readers": [
+    "scripts/round2_seam_bulk.py:79"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/ridge_model_ns10.npz": {
+   "writers": [
+    "scripts/ridge_model.py:131"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:298",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/ridge_overlay_cache.npz": {
+   "writers": [
+    "scripts/final_ridge_overlay.py:39"
+   ],
+   "readers": [
+    "scripts/round3_code_hygiene.py:293"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/round2_collision.json": {
+   "writers": [
+    "scripts/round2_collision.py:40"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round2_resonance.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/stageB_collision_cgkA.py",
+    "scripts/stageB_collision_density.py",
+    "scripts/stageB_ctrl_delay.py",
+    "scripts/stageB_delay_extract.py",
+    "scripts/stageB_delay_ns40.py"
+   ]
+  },
+  "data/round2_delays.json": {
+   "writers": [
+    "scripts/round2_delays.py:329"
+   ],
+   "readers": [
+    "scripts/round2_fixfigs.py:40",
+    "scripts/round3_chai_delays.py:868",
+    "scripts/round3_code_hygiene.py:855"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_ere.json": {
+   "writers": [
+    "scripts/round2_ere.py:528"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round2_delays.py",
+    "scripts/round2_ere_figures.py",
+    "scripts/round2_fixfigs.py",
+    "scripts/round2_ptan.py",
+    "scripts/round2_rtlevels.py",
+    "scripts/round2_verify_skeptic.py",
+    "scripts/round3_chai_delays.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/round3_ere_analytic.py",
+    "scripts/round3_tmax_bound.py"
+   ]
+  },
+  "data/round2_ere.npz": {
+   "writers": [
+    "scripts/round2_ere.py:512"
+   ],
+   "readers": [
+    "scripts/round2_delays.py:222",
+    "scripts/round2_ere_figures.py:26",
+    "scripts/round2_fixfigs.py:38",
+    "scripts/round2_ptan.py:35",
+    "scripts/round2_rtlevels.py:40",
+    "scripts/round3_chai_delays.py:839",
+    "scripts/round3_code_hygiene.py:480",
+    "scripts/round3_ere_analytic.py:52"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/round2_verify_skeptic.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/round3_tmax_bound.py"
+   ]
+  },
+  "data/round2_ere_cgkel_phase.pdf": {
+   "writers": [
+    "scripts/round2_ere_figures.py:189"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round2_ere_phase_shift_collapse.pdf": {
+   "writers": [
+    "scripts/round2_ere_figures.py:118"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round2_fixfigs_cgkel_phase.pdf": {
+   "writers": [
+    "scripts/round2_fixfigs.py:206"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round2_fixfigs_phase_shift_collapse.pdf": {
+   "writers": [
+    "scripts/round2_fixfigs.py:134"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round2_hwonly_corr.json": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296",
+    "scripts/round2_hwonly_corr_rerun.py:12"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_mstar.json": {
+   "writers": [
+    "scripts/round2_mstar.py:675"
+   ],
+   "readers": [
+    "scripts/round2_ptan.py:57",
+    "scripts/round2_verify_skeptic.py:434",
+    "scripts/round3_ere_analytic.py:87",
+    "scripts/round3_ere_xcheck.py:456"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/round3_mstar_levinson.py",
+    "scripts/round3_resonance_tower.py",
+    "scripts/round3_symmetries.py",
+    "scripts/round3_two_body.py"
+   ]
+  },
+  "data/round2_mstar.npz": {
+   "writers": [
+    "scripts/round2_mstar.py:676"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round2_ptan.py",
+    "scripts/round2_verify_skeptic.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/round3_ere_analytic.py",
+    "scripts/round3_ere_xcheck.py",
+    "scripts/round3_mstar_levinson.py",
+    "scripts/round3_resonance_tower.py",
+    "scripts/round3_symmetries.py",
+    "scripts/round3_two_body.py"
+   ]
+  },
+  "data/round2_prep.json": {
+   "writers": [
+    "scripts/round2_prep.py:41"
+   ],
+   "readers": [
+    "scripts/round3_code_hygiene.py:890"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "htensor/stateprep.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_ptan.json": {
+   "writers": [
+    "scripts/round2_ptan.py:156"
+   ],
+   "readers": [
+    "scripts/round2_fixfigs.py:39"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_resonance.json": {
+   "writers": [
+    "scripts/round2_resonance.py:688"
+   ],
+   "readers": [
+    "scripts/round2_delays.py:46",
+    "scripts/round3_chai_delays.py:884",
+    "scripts/round3_code_hygiene.py:688",
+    "scripts/round3_resonance_tower.py:674"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/stageB_collision_cgkA.py"
+   ]
+  },
+  "data/round2_resonance.npz": {
+   "writers": [
+    "scripts/round2_resonance.py:690"
+   ],
+   "readers": [
+    "scripts/round2_delays.py:136",
+    "scripts/round3_chai_delays.py:921",
+    "scripts/round3_code_hygiene.py:706",
+    "scripts/round3_resonance_tower.py:439"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/stageB_collision_cgkA.py"
+   ]
+  },
+  "data/round2_resonance.pdf": {
+   "writers": [
+    "scripts/round2_resonance.py:766"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round2_delays.py",
+    "scripts/round3_chai_delays.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/round3_resonance_tower.py",
+    "scripts/stageB_collision_cgkA.py"
+   ]
+  },
+  "data/round2_rtlevels.json": {
+   "writers": [
+    "scripts/round2_rtlevels.py:199"
+   ],
+   "readers": [
+    "scripts/round3_code_hygiene.py:517"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_rtlevels.pdf": {
+   "writers": [
+    "scripts/round2_rtlevels.py:183"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_seam_bulk.json": {
+   "writers": [
+    "scripts/round2_seam_bulk.py:156"
+   ],
+   "readers": [
+    "scripts/round3_transpile_fingerprint.py:115"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_spectrum_bands.json": {
+   "writers": [
+    "scripts/round2_spectrum_bands.py:213"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_sumrules.json": {
+   "writers": [
+    "scripts/round2_sumrules.py:163"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round2_verify_numbers.json": {
+   "writers": [
+    "scripts/round2_verify_numbers.py:569"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round2_verify_skeptic.json": {
+   "writers": [
+    "scripts/round2_verify_skeptic.py:546"
+   ],
+   "readers": [
+    "scripts/round3_ere_analytic.py:88"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_chai_delays.json": {
+   "writers": [
+    "scripts/round3_chai_delays.py:55"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_chai_delays.npz": {
+   "writers": [
+    "scripts/round3_chai_delays.py:56"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round3_code_hygiene.json": {
+   "writers": [
+    "scripts/round3_code_hygiene.py:45"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/round3_code_hygiene_provenance.json": {
+   "writers": [
+    "scripts/round3_code_hygiene_provenance.py:200"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_ere_analytic.json": {
+   "writers": [
+    "scripts/round3_ere_analytic.py:1358"
+   ],
+   "readers": [
+    "scripts/round3_ere_analytic_fig.py:32"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_ere_xcheck.py"
+   ]
+  },
+  "data/round3_ere_analytic.npz": {
+   "writers": [
+    "scripts/round3_ere_analytic.py:1359"
+   ],
+   "readers": [
+    "scripts/round3_ere_analytic_fig.py:31",
+    "scripts/round3_ere_xcheck.py:344"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/round3_ere_analytic.pdf": {
+   "writers": [
+    "scripts/round3_ere_analytic_fig.py:154"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_ere_analytic.py",
+    "scripts/round3_ere_xcheck.py"
+   ]
+  },
+  "data/round3_ere_xcheck.json": {
+   "writers": [
+    "scripts/round3_ere_xcheck.py:48"
+   ],
+   "readers": [
+    "scripts/round3_ere_analytic_fig.py:33"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_factorization_cgkA.pdf": {
+   "writers": [
+    "scripts/round3_resonance_tower.py:1275"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round3_gauss_commutator.json": {
+   "writers": [
+    "scripts/round3_gauss_commutator.py:455"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_lit_bounds.json": {
+   "writers": [
+    "scripts/round3_lit_bounds.py:46"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_lit_bounds_duality.py"
+   ]
+  },
+  "data/round3_lit_bounds_duality.json": {
+   "writers": [
+    "scripts/round3_lit_bounds_duality.py:109"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_mstar_levinson.json": {
+   "writers": [
+    "scripts/round3_mstar_levinson.py:1058"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_mstar_levinson.npz": {
+   "writers": [
+    "scripts/round3_mstar_levinson.py:1059"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round3_resonance_tower.json": {
+   "writers": [
+    "scripts/round3_resonance_tower.py:1143"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_resonance_tower.npz": {
+   "writers": [
+    "scripts/round3_resonance_tower.py:75"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round3_stateprep_theory.json": {
+   "writers": [
+    "scripts/round3_stateprep_theory.py:59"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_stateprep_theory.npz": {
+   "writers": [
+    "scripts/round3_stateprep_theory.py:60"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/round3_symmetries.json": {
+   "writers": [
+    "scripts/round3_symmetries.py:965"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_tmax_bound.json": {
+   "writers": [
+    "scripts/round3_tmax_bound.py:264"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_transpile_fingerprint.json": {
+   "writers": [
+    "scripts/round3_transpile_fingerprint.py:150"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_trotter_budget.json": {
+   "writers": [
+    "scripts/round3_trotter_budget.py:284"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/round3_two_body.json": {
+   "writers": [
+    "scripts/round3_two_body.py:720"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_resonance_tower.py"
+   ]
+  },
+  "data/round3_two_body.npz": {
+   "writers": [
+    "scripts/round3_two_body.py:722"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_resonance_tower.py"
+   ]
+  },
+  "data/round3_two_body.pdf": {
+   "writers": [
+    "scripts/round3_two_body.py:739"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_resonance_tower.py"
+   ]
+  },
+  "data/rt_levels_luscher.json": {
+   "writers": [
+    "scripts/rt_levels_luscher.py:315"
+   ],
+   "readers": [
+    "scripts/round2_rtlevels.py:75",
+    "scripts/round3_code_hygiene.py:516",
+    "scripts/rt_levels_verify.py:370"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/rt_levels_luscher.npz": {
+   "writers": [
+    "scripts/rt_levels_luscher.py:304"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round2_rtlevels.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/rt_levels_luscher.pdf": {
+   "writers": [
+    "scripts/rt_levels_luscher.py:300"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round2_rtlevels.py",
+    "scripts/round3_code_hygiene.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/rt_levels_ns12.json": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:285",
+    "scripts/rt_levels_ns20.py:281"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/rt_levels_ns12.npz": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:284",
+    "scripts/rt_levels_ns20.py:273"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/rt_levels_luscher.py:126",
+    "scripts/rt_levels_verify.py:154"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_levels_ns12.pdf": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:318",
+    "scripts/rt_levels_ns20.py:311"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/rt_levels_ns16.json": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:285",
+    "scripts/rt_levels_ns20.py:281"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/rt_levels_ns16.py",
+    "scripts/rt_levels_verify.py",
+    "scripts/rt_packet_levels_ns12.py"
+   ]
+  },
+  "data/rt_levels_ns16.npz": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:284",
+    "scripts/rt_levels_ns20.py:273"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/rt_levels_luscher.py:126",
+    "scripts/rt_levels_verify.py:274"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/rt_levels_ns16.py",
+    "scripts/rt_packet_levels_ns12.py"
+   ]
+  },
+  "data/rt_levels_ns16.pdf": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:318",
+    "scripts/rt_levels_ns20.py:311"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/rt_levels_ns16.py",
+    "scripts/rt_levels_verify.py",
+    "scripts/rt_packet_levels_ns12.py"
+   ]
+  },
+  "data/rt_levels_ns20.json": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:285",
+    "scripts/rt_levels_ns20.py:281"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/rt_levels_ns20.npz": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:284",
+    "scripts/rt_levels_ns20.py:273"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:401",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/rt_levels_luscher.py:126",
+    "scripts/rt_levels_verify.py:274"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_levels_ns20.pdf": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:318",
+    "scripts/rt_levels_ns20.py:311"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/rt_levels_ns20_T80.json": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:285",
+    "scripts/rt_levels_ns20.py:281"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/rt_levels_ns20_T80.npz": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:284",
+    "scripts/rt_levels_ns20.py:273"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/rt_levels_luscher.py:126",
+    "scripts/rt_levels_verify.py:274"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_levels_ns20_T80.pdf": {
+   "writers": [
+    "scripts/rt_levels_ns12.py:318",
+    "scripts/rt_levels_ns20.py:311"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/rt_levels_verify.py"
+   ]
+  },
+  "data/rt_levels_report.md": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/rt_levels_luscher.py"
+   ]
+  },
+  "data/rt_levels_verify_luscher.json": {
+   "writers": [
+    "scripts/rt_levels_verify.py:422"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/rt_levels_verify_ns12.json": {
+   "writers": [
+    "scripts/rt_levels_verify.py:226"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/rt_levels_verify_ns16.json": {
+   "writers": [
+    "scripts/rt_levels_verify.py:306"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/rt_levels_verify_ns16.npz": {
+   "writers": [
+    "scripts/rt_levels_verify.py:302"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_levels_verify_ns20.json": {
+   "writers": [
+    "scripts/rt_levels_verify.py:306"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/rt_levels_verify_ns20.npz": {
+   "writers": [
+    "scripts/rt_levels_verify.py:302"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:401",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_levels_verify_stored.json": {
+   "writers": [
+    "scripts/rt_levels_verify.py:358"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/rt_packet_levels.pdf": {
+   "writers": [
+    "scripts/rt_packet_levels_ns12.py:528"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/rt_packet_levels_ns16.py"
+   ]
+  },
+  "data/rt_packet_levels_ns12.json": {
+   "writers": [
+    "scripts/rt_packet_levels_ns12.py:176"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/rt_packet_levels_ns16.py"
+   ]
+  },
+  "data/rt_packet_levels_ns12.npz": {
+   "writers": [
+    "scripts/rt_packet_levels_ns12.py:176"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/rt_packet_levels_ns16.py"
+   ]
+  },
+  "data/rt_packet_levels_ns16.json": {
+   "writers": [
+    "scripts/rt_packet_levels_ns12.py:176"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/rt_packet_levels_ns16.py"
+   ]
+  },
+  "data/rt_packet_levels_ns16.npz": {
+   "writers": [
+    "scripts/rt_packet_levels_ns12.py:176"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/rt_packet_levels_ns16.py"
+   ]
+  },
+  "data/rt_packet_levels_report.md": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_cgkel_ns30.npz": {
+   "writers": [
+    "scripts/rt_wvac_couplings.py:17"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_cgkel_ns30_T20.npz": {
+   "writers": [
+    "scripts/rt_wvac_couplings.py:17"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_cgkinA_ns30.npz": {
+   "writers": [
+    "scripts/rt_wvac_couplings.py:17"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/rt_wvac_fig10.py"
+   ]
+  },
+  "data/rt_wvac_cgkinA_ns30_T12_chi256.npz": {
+   "writers": [
+    "scripts/rt_wvac_couplings.py:17"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_cgkinB_ns30.npz": {
+   "writers": [
+    "scripts/rt_wvac_couplings.py:17"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_cgkinB_ns30_T12_chi256.npz": {
+   "writers": [
+    "scripts/rt_wvac_couplings.py:17"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_dhk_ns26.npz": {
+   "writers": [
+    "scripts/rt_wvac_couplings.py:17"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_dhk_ns26_T20.npz": {
+   "writers": [
+    "scripts/rt_wvac_couplings.py:17"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_fig10_candidate.pdf": {
+   "writers": [
+    "scripts/rt_wvac_fig10.py:42"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/rt_wvac_ridge.json": {
+   "writers": [
+    "scripts/rt_wvac_ridge.py:107"
+   ],
+   "readers": [],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": [
+    "scripts/rt_wvac_fig10.py"
+   ]
+  },
+  "data/rt_wvac_ridge_fullx.json": {
+   "writers": [
+    "scripts/rt_wvac_ridge.py:107"
+   ],
+   "readers": [
+    "scripts/rt_wvac_fig10.py:9"
+   ],
+   "other": [
+    "htq_hw/target.py:1296"
+   ],
+   "mentions": []
+  },
+  "data/sigma_vac_ns50.npz": {
+   "writers": [
+    "scripts/kubo_conductivity.py:76"
+   ],
+   "readers": [
+    "scripts/export_tables.py:81",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/round2_sumrules.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/sigma_vac_ns50.pdf": {
+   "writers": [
+    "scripts/kubo_conductivity.py:75"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/export_tables.py",
+    "scripts/round2_sumrules.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/smearing_cartoon.pdf": {
+   "writers": [
+    "scripts/smearing_cartoon.py:68"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageA_gates_k-0.84.npz": {
+   "writers": [
+    "scripts/train_cgkA_packets.py:339"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageA_gates_k-1.26.npz": {
+   "writers": [
+    "scripts/train_cgkA_packets.py:339"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageA_gates_k0.84.npz": {
+   "writers": [
+    "scripts/train_cgkA_packets.py:339"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageA_gates_k1.26.npz": {
+   "writers": [
+    "scripts/train_cgkA_packets.py:339"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageA_summary.npz": {
+   "writers": [
+    "scripts/train_cgkA_packets.py:497"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageA_vacuum_gate.npz": {
+   "writers": [
+    "scripts/train_cgkA_packets.py:168"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j2L_chi256_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j2L_chi256_ns40.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_collision.py:67",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_ctrl_delay.py:72",
+    "scripts/stageB_delay_ns40.py:28"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j2R_chi256_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j2R_chi256_ns40.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_collision.py:67",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_ctrl_delay.py:73",
+    "scripts/stageB_delay_ns40.py:28"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j2_chi256_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j2_chi256_ns40.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_collision.py:67",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_ctrl_delay.py:71",
+    "scripts/stageB_delay_ns40.py:28"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j2_chi384_ns40.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_collision.py:176",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_ns40.py:28"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j2_chi512_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3L_chi256_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3L_chi256_ns40.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_collision.py:67",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_ns40.py:28"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3R_chi256_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3R_chi256_ns40.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_collision.py:67",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_ns40.py:28"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3_chi256_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3_chi256_ns40.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_collision.py:67",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_ns40.py:28"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3_chi384_ns40.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_collision.py:176",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_ns40.py:28"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3_chi512_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_colldens_j3_chi64_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_density.py:53"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/stageB_delay_extract.py:74"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_collision_j3_ns30.npz": {
+   "writers": [
+    "scripts/stageB_collision_cgkA.py:78"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_quench_cgkA_ns12.npz": {
+   "writers": [
+    "scripts/stageB_quench_cgkA.py:65"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/stageB_quench_cgkA_ns30.npz": {
+   "writers": [
+    "scripts/stageB_quench_cgkA.py:65"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthesis_merged.pdf": {
+   "writers": [
+    "scripts/synthesis_merged.py:184"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/synthesis_pilot_ns8.npz": {
+   "writers": [
+    "scripts/synthesis_pilot_ns8.py:114"
+   ],
+   "readers": [
+    "scripts/export_tables.py:146",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/synthesis_merged.py:96",
+    "scripts/synthesis_pilot_plot.py:26"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthesis_pilot_ns8.pdf": {
+   "writers": [
+    "scripts/synthesis_pilot_plot.py:63"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/export_tables.py",
+    "scripts/synthesis_merged.py",
+    "scripts/synthesis_pilot_ns8.py"
+   ]
+  },
+  "data/synthesis_pilot_ns8_gs.npz": {
+   "writers": [
+    "scripts/synthesis_pilot_ns8.py:114"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_clifford.npz": {
+   "writers": [
+    "scripts/clifford_endpoint_ns50.py:72",
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [
+    "scripts/export_tables.py:248"
+   ],
+   "other": [
+    "scripts/ladder_figure.py:65",
+    "scripts/synthesis_merged.py:92"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_exact.npz": {
+   "writers": [
+    "scripts/ladder_analysis.py:34",
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [
+    "scripts/ladder_figure.py:42",
+    "scripts/synthesis_merged.py:46"
+   ],
+   "other": [
+    "scripts/export_tables.py:238"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_roun_pi128_s0.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/ladder_figure.py:58",
+    "scripts/synthesis_merged.py:61"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_roun_pi16_s0_chi256.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:87"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_roun_pi32_s0.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/ladder_figure.py:58",
+    "scripts/synthesis_merged.py:61"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_roun_pi4_s0_chi128.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:88"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_roun_pi4_s0_chi256.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:87"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_roun_pi64_s0.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/ladder_figure.py:58",
+    "scripts/synthesis_merged.py:61"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_roun_pi8_s0_chi128.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:88"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_roun_pi8_s0_chi256.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:87"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi128.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi128_s2.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi128_s3.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi16.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi16_s2.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi16_s3.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi32.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi32_s2.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi32_s3.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi4_s1_chi128.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:78"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi4_s1_chi256.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:77"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi4_s1_chi64.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi64.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi64_s2.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi64_s3.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi8_s1_chi128.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:78"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi8_s1_chi256.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [
+    "scripts/synthesis_merged.py:77"
+   ],
+   "mentions": []
+  },
+  "data/synthladder_stoc_pi8_s1_chi64.npz": {
+   "writers": [
+    "scripts/synthesis_ladder_ns50.py:97"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_chiscanA_cap256.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_chiscanA_dt025_rest.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [
+    "scripts/round3_lit_bounds.py:184",
+    "scripts/round3_trotter_budget.py:94"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_chiscanA_tr1e6.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_chiscanB_anchor.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [
+    "scripts/round3_lit_bounds.py:183",
+    "scripts/round3_trotter_budget.py:93"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_chiscanB_cap64.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_chiscanB_tr1e10.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_warddt_dt025.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [
+    "scripts/round3_lit_bounds.py:234",
+    "scripts/round3_trotter_budget.py:105"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_warddt_dt025_tr10.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [
+    "scripts/round3_lit_bounds.py:259",
+    "scripts/round3_trotter_budget.py:82"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/sysscan_warddt_samp025.npz": {
+   "writers": [
+    "scripts/error_budget.py:36",
+    "scripts/lenore_batch.py:80"
+   ],
+   "readers": [
+    "scripts/round3_lit_bounds.py:259",
+    "scripts/round3_trotter_budget.py:85"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/test/vac_prod_test.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "tests/test_htq_hw_crosscheck.py:102"
+   ],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1000.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1001.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1002.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1003.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1004.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1005.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1006.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1007.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1008.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1009.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1010.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1011.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1012.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1013.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1014.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/tmp_t3traj_1015.npz": {
+   "writers": [
+    "scripts/hw_t3_dryrun.py:210"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/two_channel_fit.npz": {
+   "writers": [
+    "scripts/two_channel.py:182"
+   ],
+   "readers": [
+    "scripts/export_tables.py:185"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/vac_density_ns30.npz": {
+   "writers": [
+    "scripts/train_packets.py:614"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/vac_density_ns40.npz": {
+   "writers": [
+    "scripts/train_packets.py:614"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/vac_prod.npz": {
+   "writers": [
+    "scripts/train_packets.py:614"
+   ],
+   "readers": [
+    "scripts/round2_prep.py:137",
+    "scripts/round3_code_hygiene.py:91",
+    "scripts/round3_stateprep_theory.py:62"
+   ],
+   "other": [
+    "scripts/qpdf_card_refs.py:33",
+    "scripts/wing_surrogate.py:141",
+    "tests/test_m6_packets.py:24"
+   ],
+   "mentions": [
+    "scripts/round2_verify_numbers.py",
+    "tests/test_htq_hw_crosscheck.py"
+   ]
+  },
+  "data/vac_relA.npz": {
+   "writers": [
+    "scripts/train_packets.py:614"
+   ],
+   "readers": [
+    "tests/test_htq_hw_crosscheck.py:160"
+   ],
+   "other": [
+    "scripts/qpdf_card_refs.py:36",
+    "scripts/wing_surrogate.py:141"
+   ],
+   "mentions": []
+  },
+  "data/w00_vac_ns50.npz": {
+   "writers": [
+    "scripts/plot_w00_vacuum.py:24",
+    "scripts/run_w00_vacuum_ns50.py:27"
+   ],
+   "readers": [
+    "scripts/kubo_conductivity.py:25",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_sumrules.py:130",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/export_tables.py",
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/w00_vac_ns50.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/export_tables.py",
+    "scripts/kubo_conductivity.py",
+    "scripts/plot_w00_vacuum.py",
+    "scripts/round2_sumrules.py",
+    "scripts/round3_code_hygiene_provenance.py",
+    "scripts/run_w00_vacuum_ns50.py"
+   ]
+  },
+  "data/w00_vac_ns50_W.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [
+    "scripts/export_tables.py:63"
+   ],
+   "mentions": []
+  },
+  "data/w00_window_test.png": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_elastic_vs_prediction.pdf": {
+   "writers": [
+    "scripts/exact_me_prediction.py:151"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_headline_ns50.pdf": {
+   "writers": [
+    "scripts/headline_figure.py:125"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_j1_products.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_meson_j1_ns50_k0.00.npz": {
+   "writers": [
+    "scripts/run_w_j1_ns50.py:36"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_lit_bounds.py:254",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_trotter_budget.py:269"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_meson_j1_ns50_k1.26.npz": {
+   "writers": [
+    "scripts/run_w_j1_ns50.py:36"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_lit_bounds.py:254",
+    "scripts/round3_tmax_bound.py:49",
+    "scripts/round3_trotter_budget.py:269"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/analyze_w_tensor.py",
+    "scripts/hw_w_tensor.py"
+   ]
+  },
+  "data/w_meson_ns50_k0.00.npz": {
+   "writers": [
+    "scripts/run_w_meson_ns50.py:36"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/analyze_w_meson.py",
+    "scripts/axial_from_existing.py",
+    "scripts/exact_me_prediction.py",
+    "scripts/export_tables.py",
+    "scripts/final_ridge_overlay.py",
+    "scripts/headline_figure.py",
+    "scripts/hw_vacuum_cert.py",
+    "scripts/round3_lit_bounds.py"
+   ]
+  },
+  "data/w_meson_ns50_k0.00_v3.npz": {
+   "writers": [
+    "scripts/run_w_meson_ns50.py:36",
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/final_ridge_overlay.py:71",
+    "scripts/hw_fold_zne.py:114",
+    "scripts/hw_sigma_term.py:42",
+    "scripts/hw_t3_combined_fig.py:18",
+    "scripts/hw_t3_dryrun.py:219",
+    "scripts/hw_t3_figure.py:24",
+    "scripts/hw_t3_pubfigs.py:28",
+    "scripts/hw_w00_coarse.py:36",
+    "scripts/ibm_hardware.py:445",
+    "scripts/reanalysis_hwonly_corr.py:38",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_lit_bounds.py:182",
+    "scripts/round3_tmax_bound.py:233",
+    "scripts/round3_trotter_budget.py:76"
+   ],
+   "other": [
+    "scripts/axial_from_existing.py:23",
+    "scripts/hw_vacuum_cert.py:35"
+   ],
+   "mentions": [
+    "scripts/analyze_w_meson.py",
+    "scripts/exact_me_prediction.py",
+    "scripts/export_tables.py",
+    "scripts/headline_figure.py"
+   ]
+  },
+  "data/w_meson_ns50_k0.00_v3_W.npz": {
+   "writers": [
+    "scripts/run_w_meson_ns50.py:36",
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/exact_me_prediction.py:105",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [
+    "scripts/export_tables.py:66",
+    "scripts/headline_figure.py:73"
+   ],
+   "mentions": []
+  },
+  "data/w_meson_ns50_k0.00_v3_W.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/exact_me_prediction.py",
+    "scripts/export_tables.py",
+    "scripts/headline_figure.py"
+   ]
+  },
+  "data/w_meson_ns50_k0.00_v3_axial.npz": {
+   "writers": [
+    "scripts/run_w_meson_ns50.py:36",
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_meson_ns50_k1.26_v3.npz": {
+   "writers": [
+    "scripts/run_w_meson_ns50.py:36",
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/final_ridge_overlay.py:72",
+    "scripts/hw_cloud_figure.py:31",
+    "scripts/hw_fold_zne.py:114",
+    "scripts/hw_sigma_term.py:42",
+    "scripts/hw_t3_combined_fig.py:18",
+    "scripts/hw_t3_dryrun.py:219",
+    "scripts/hw_t3_figure.py:24",
+    "scripts/hw_t3_pubfigs.py:28",
+    "scripts/hw_w00_coarse.py:36",
+    "scripts/ibm_hardware.py:445",
+    "scripts/losch_t3_pool.py:121",
+    "scripts/quasipdf_analysis.py:33",
+    "scripts/reanalysis_hwonly_corr.py:38",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_lit_bounds.py:233",
+    "scripts/round3_tmax_bound.py:233",
+    "scripts/round3_trotter_budget.py:104",
+    "tests/test_postselect.py:50"
+   ],
+   "other": [],
+   "mentions": [
+    "scripts/analyze_w_tensor.py",
+    "scripts/exact_me_prediction.py",
+    "scripts/export_tables.py",
+    "scripts/headline_figure.py",
+    "scripts/hw_w_tensor.py"
+   ]
+  },
+  "data/w_meson_ns50_k1.26_v3_W.npz": {
+   "writers": [
+    "scripts/run_w_meson_ns50.py:36",
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/exact_me_prediction.py:106",
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [
+    "scripts/export_tables.py:72",
+    "scripts/headline_figure.py:74"
+   ],
+   "mentions": []
+  },
+  "data/w_meson_ns50_k1.26_v3_W.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/exact_me_prediction.py",
+    "scripts/export_tables.py",
+    "scripts/headline_figure.py"
+   ]
+  },
+  "data/w_meson_ns50_k1.26_v3_axial.npz": {
+   "writers": [
+    "scripts/run_w_meson_ns50.py:36",
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_prodR_ns50_j0_k1.26_s0.75.npz": {
+   "writers": [
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [
+    "scripts/project_campaign.py:40"
+   ],
+   "mentions": []
+  },
+  "data/w_prodR_ns50_j1_k1.26_s0.75.npz": {
+   "writers": [
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [
+    "scripts/project_campaign.py:41"
+   ],
+   "mentions": []
+  },
+  "data/w_relA_ns50_j0_k1.26_s0.75.npz": {
+   "writers": [
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_relA_ns50_j0_vac.npz": {
+   "writers": [
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_relA_ns50_j1_k1.26_s0.75.npz": {
+   "writers": [
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_ridge_final.pdf": {
+   "writers": [
+    "scripts/final_ridge_overlay.py:131"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": [
+    "scripts/round3_code_hygiene_provenance.py"
+   ]
+  },
+  "data/w_tensor_ns50_k0.00.pdf": {
+   "writers": [
+    "scripts/analyze_w_tensor.py:28"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_tensor_ns50_k0.00_W.npz": {
+   "writers": [
+    "scripts/analyze_w_tensor.py:28",
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_tensor_ns50_k1.26.pdf": {
+   "writers": [
+    "scripts/analyze_w_tensor.py:28"
+   ],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_tensor_ns50_k1.26_W.npz": {
+   "writers": [
+    "scripts/analyze_w_tensor.py:28",
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_tensor_prodR_ns50_k1.26.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_tensor_prodR_ns50_k1.26_W.npz": {
+   "writers": [
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_tensor_relA_ns50_k1.26.pdf": {
+   "writers": [],
+   "readers": [],
+   "other": [],
+   "mentions": []
+  },
+  "data/w_tensor_relA_ns50_k1.26_W.npz": {
+   "writers": [
+    "scripts/run_w_ns.py:55"
+   ],
+   "readers": [
+    "scripts/round2_ere.py:43",
+    "scripts/round2_verify_numbers.py:206",
+    "scripts/round3_code_hygiene.py:378",
+    "scripts/round3_tmax_bound.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wing_surrogate_prod.npz": {
+   "writers": [
+    "scripts/wing_surrogate.py:122"
+   ],
+   "readers": [
+    "htq_hw/tests/test_analyze.py:283"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wing_surrogate_relA.npz": {
+   "writers": [
+    "scripts/wing_surrogate.py:122"
+   ],
+   "readers": [
+    "htq_hw/tests/test_analyze.py:283"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wp10_params_k0.00_L3.npz": {
+   "writers": [
+    "scripts/train_and_certify_v2.py:53"
+   ],
+   "readers": [
+    "scripts/regularize_wp_params.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wp10_params_k1.26_L3.npz": {
+   "writers": [
+    "scripts/train_and_certify_v2.py:53"
+   ],
+   "readers": [
+    "scripts/regularize_wp_params.py:49"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wp10reg_params_k0.00_L3.npz": {
+   "writers": [
+    "scripts/regularize_wp_params.py:98"
+   ],
+   "readers": [
+    "scripts/clifford_endpoint_ns50.py:40",
+    "scripts/hw_fold_zne.py:48",
+    "scripts/hw_sq_2param.py:47",
+    "scripts/hw_sq_calib.py:48",
+    "scripts/hw_sq_submit.py:51",
+    "scripts/hw_structure_factor.py:63",
+    "scripts/hw_t3_dryrun.py:59",
+    "scripts/hw_vacuum_cert.py:52",
+    "scripts/ibm_hardware.py:77",
+    "scripts/lenore_batch.py:40",
+    "scripts/quasipdf_ns50.py:37",
+    "scripts/round3_code_hygiene.py:93",
+    "scripts/round3_lit_bounds.py:86",
+    "scripts/round3_trotter_budget.py:131",
+    "scripts/synthesis_ladder_ns50.py:38"
+   ],
+   "other": [
+    "scripts/round2_prep.py:234",
+    "scripts/round3_stateprep_theory.py:873",
+    "scripts/run_w_j1_ns50.py:49",
+    "scripts/run_w_meson_ns50.py:49"
+   ],
+   "mentions": []
+  },
+  "data/wp10reg_params_k1.26_L3.npz": {
+   "writers": [
+    "scripts/regularize_wp_params.py:98"
+   ],
+   "readers": [
+    "scripts/hw_fold_zne.py:48",
+    "scripts/hw_sq_2param.py:47",
+    "scripts/hw_sq_calib.py:48",
+    "scripts/hw_sq_submit.py:51",
+    "scripts/hw_structure_factor.py:63",
+    "scripts/hw_t3_dryrun.py:59",
+    "scripts/ibm_hardware.py:77",
+    "scripts/lenore_batch.py:40",
+    "scripts/quasipdf_ns50.py:37",
+    "scripts/round3_code_hygiene.py:94",
+    "scripts/round3_lit_bounds.py:86",
+    "scripts/round3_trotter_budget.py:131"
+   ],
+   "other": [
+    "scripts/qpdf_card_refs.py:33",
+    "scripts/round2_prep.py:235",
+    "scripts/round3_stateprep_theory.py:873",
+    "scripts/run_w_j1_ns50.py:49",
+    "scripts/run_w_meson_ns50.py:49"
+   ],
+   "mentions": [
+    "scripts/hw_cal_grids.py",
+    "scripts/hw_figure.py",
+    "scripts/prep_common.py",
+    "scripts/run_w_ns.py"
+   ]
+  },
+  "data/wpCGKA_params_k-0.84_L3.npz": {
+   "writers": [
+    "scripts/lenore_batch.py:118",
+    "scripts/train_cgkA_packets.py:405"
+   ],
+   "readers": [
+    "scripts/bench_mps_threads.py:42",
+    "scripts/round2_collision.py:78",
+    "scripts/stageB_collision_cgkA.py:46",
+    "scripts/stageB_collision_density.py:78"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wpCGKA_params_k-1.26_L3.npz": {
+   "writers": [
+    "scripts/lenore_batch.py:118",
+    "scripts/train_cgkA_packets.py:405"
+   ],
+   "readers": [
+    "scripts/bench_mps_threads.py:42",
+    "scripts/round2_collision.py:78",
+    "scripts/stageB_collision_cgkA.py:46",
+    "scripts/stageB_collision_density.py:78"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wpCGKA_params_k0.84_L3.npz": {
+   "writers": [
+    "scripts/lenore_batch.py:118",
+    "scripts/train_cgkA_packets.py:405"
+   ],
+   "readers": [
+    "scripts/bench_mps_threads.py:42",
+    "scripts/round2_collision.py:78",
+    "scripts/stageB_collision_cgkA.py:46",
+    "scripts/stageB_collision_density.py:78"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wpCGKA_params_k1.26_L3.npz": {
+   "writers": [
+    "scripts/lenore_batch.py:118",
+    "scripts/train_cgkA_packets.py:405"
+   ],
+   "readers": [
+    "scripts/bench_mps_threads.py:42",
+    "scripts/qpdf_h0_addendum.py:19",
+    "scripts/round2_collision.py:78",
+    "scripts/round2_resonance.py:583",
+    "scripts/round3_code_hygiene.py:752",
+    "scripts/stageB_collision_cgkA.py:46",
+    "scripts/stageB_collision_density.py:78"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wp_params_k0.00_L3.npz": {
+   "writers": [],
+   "readers": [
+    "scripts/certify_transfer_ns10.py:22"
+   ],
+   "other": [],
+   "mentions": []
+  },
+  "data/wp_prod_k+1.26_s0.75_L3_repro.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_prod_k+1.26_s1.00_L2.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_prod_k+1.26_s1.00_L3.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": [
+    "scripts/qpdf_card_refs.py"
+   ]
+  },
+  "data/wp_prod_k+1.26_s1.00_L3_long.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_prod_k+1.26_s1.00_L3_v2.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/qpdf_card_refs.py:34",
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_prod_k+1.26_s1.50_L3.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_prod_k+1.26_s1.50_L3_v2.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_prod_k+1.26_s1.50_L4_v2.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/qpdf_card_refs.py:35",
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_relA_k+0.00_s0.75_L3.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_relA_k+1.26_s0.75_L3.npz": {
+   "writers": [],
+   "readers": [
+    "tests/test_htq_hw_crosscheck.py:161"
+   ],
+   "other": [
+    "scripts/qpdf_card_refs.py:36",
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_relA_k+1.26_s1.00_L3.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": [
+    "scripts/qpdf_card_refs.py"
+   ]
+  },
+  "data/wp_relA_k+1.26_s1.00_L3_v2.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/qpdf_card_refs.py:37",
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_relA_k+1.26_s1.50_L3.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_relA_k+1.26_s1.50_L3_v2.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  },
+  "data/wp_relA_k+1.26_s1.50_L4_v2.npz": {
+   "writers": [],
+   "readers": [],
+   "other": [
+    "scripts/qpdf_card_refs.py:38",
+    "scripts/train_packets.py:132"
+   ],
+   "mentions": []
+  }
+ },
+ "closure": {
+  "fig cgkel_phase, phase_shift_collapse": {
+   "script": "scripts/round2_fixfigs.py",
+   "exists": true,
+   "n_scripts": 43,
+   "n_inputs": 189,
+   "inputs_without_writer": {
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_noise1.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0d_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0d_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75_cap1024.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns8.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkA_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkB_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkel_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_dhk_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quench_SE_curves.npz": "scripts/factorization.py",
+    "data/quench_seq_ns104_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns40_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns60_SE.npz": "scripts/round2_ere.py",
+    "data/w00_vac_ns50_W.npz": "scripts/round2_ere.py",
+    "data/wp_prod_k+1.26_s0.75_L3_repro.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_long.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+0.00_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py"
+   }
+  },
+  "fig rt_levels_luscher": {
+   "script": "scripts/round2_rtlevels.py",
+   "exists": true,
+   "n_scripts": 39,
+   "n_inputs": 183,
+   "inputs_without_writer": {
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_noise1.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0d_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0d_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75_cap1024.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns8.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkA_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkB_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkel_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_dhk_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quench_SE_curves.npz": "scripts/factorization.py",
+    "data/quench_seq_ns104_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns40_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns60_SE.npz": "scripts/round2_ere.py",
+    "data/w00_vac_ns50_W.npz": "scripts/round2_ere.py",
+    "data/wp_prod_k+1.26_s0.75_L3_repro.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_long.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+0.00_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py"
+   }
+  },
+  "fig factorization_cgkA": {
+   "script": "scripts/round2_resonance.py",
+   "exists": true,
+   "n_scripts": 9,
+   "n_inputs": 23,
+   "inputs_without_writer": {
+    "data/quench_SE_curves.npz": "scripts/round2_resonance.py"
+   }
+  },
+  "fig hw_certificates": {
+   "script": "scripts/hw_figure.py",
+   "exists": true,
+   "n_scripts": 1,
+   "n_inputs": 3,
+   "inputs_without_writer": {
+    "data/hw/job_tier1_d9610mqf47jc73a51pr0.npz": "scripts/hw_figure.py",
+    "data/hw/job_tier1_d96f12l2su3c739gsg0g.npz": "scripts/hw_figure.py",
+    "data/hw/losch_harvest_pooled.npz": "scripts/hw_figure.py"
+   }
+  },
+  "fig hwsf_figure": {
+   "script": "scripts/hw_structure_factor.py",
+   "exists": true,
+   "n_scripts": 3,
+   "n_inputs": 4,
+   "inputs_without_writer": {}
+  },
+  "fig hw_sigma_term": {
+   "script": "scripts/hw_sigma_term.py",
+   "exists": true,
+   "n_scripts": 5,
+   "n_inputs": 9,
+   "inputs_without_writer": {
+    "data/hw/job_tier1_d96f12l2su3c739gsg0g.npz": "scripts/hw_sigma_term.py",
+    "data/hw/losch_harvest_pooled.npz": "scripts/hw_sigma_term.py",
+    "data/hw/vaccert_fez_matched.npz": "scripts/hw_sigma_term.py"
+   }
+  },
+  "fig hw_t3_slices": {
+   "script": "scripts/hw_t3_figure.py",
+   "exists": true,
+   "n_scripts": 9,
+   "n_inputs": 26,
+   "inputs_without_writer": {
+    "data/hw/job_tier3a_d9d3emkinv1c73aoguc0.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3b_d9d45acinv1c73aohsj0.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3d_d9d518sjeosc73fh2prg.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3f_T20RZZ.npz": "scripts/hw_t3_figure.py",
+    "data/hw/job_tier3g_T30RZZ.npz": "scripts/hw_t3_figure.py",
+    "data/hw/job_tier3h_T15RZZ.npz": "scripts/hw_t3_figure.py",
+    "data/hw/job_tier3i_T10RZZ.npz": "scripts/hw_t3_figure.py",
+    "data/hw/job_tier3j_T05RZZ.npz": "scripts/losch_t3_pool.py"
+   }
+  },
+  "fig hw_t3_tensor": {
+   "script": "scripts/hw_t3_pubfigs.py",
+   "exists": true,
+   "n_scripts": 10,
+   "n_inputs": 29,
+   "inputs_without_writer": {
+    "data/hw/job_tier3a_d9d3emkinv1c73aoguc0.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3b_d9d45acinv1c73aohsj0.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3d_d9d518sjeosc73fh2prg.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3f_T20RZZ.npz": "scripts/hw_w00_coarse.py",
+    "data/hw/job_tier3g_T30RZZ.npz": "scripts/hw_w00_coarse.py",
+    "data/hw/job_tier3h_T15RZZ.npz": "scripts/hw_w00_coarse.py",
+    "data/hw/job_tier3i_T10RZZ.npz": "scripts/hw_t3_pubfigs.py",
+    "data/hw/job_tier3j_T05RZZ.npz": "scripts/losch_t3_pool.py",
+    "data/hw/sq_bits_kingston.npz": "scripts/hw_t3_pubfigs.py"
+   }
+  },
+  "fig postdictions": {
+   "script": "scripts/rt_wvac_fig10.py",
+   "exists": true,
+   "n_scripts": 5,
+   "n_inputs": 31,
+   "inputs_without_writer": {
+    "data/dhk_Rt_true.npz": "scripts/rt_wvac_fig10.py"
+   }
+  },
+  "fig sigma_vac_ns50": {
+   "script": "scripts/kubo_conductivity.py",
+   "exists": true,
+   "n_scripts": 3,
+   "n_inputs": 1,
+   "inputs_without_writer": {}
+  },
+  "fig synthesis_merged": {
+   "script": "scripts/synthesis_merged.py",
+   "exists": true,
+   "n_scripts": 7,
+   "n_inputs": 18,
+   "inputs_without_writer": {}
+  },
+  "fig w00_vac_ns50": {
+   "script": "scripts/plot_w00_vacuum.py",
+   "exists": true,
+   "n_scripts": 1,
+   "n_inputs": 0,
+   "inputs_without_writer": {}
+  },
+  "fig w_meson_ns50_k*_v3_W": {
+   "script": "scripts/analyze_w_meson.py",
+   "exists": true,
+   "n_scripts": 1,
+   "n_inputs": 0,
+   "inputs_without_writer": {}
+  },
+  "fig w_ridge_final": {
+   "script": "scripts/final_ridge_overlay.py",
+   "exists": true,
+   "n_scripts": 5,
+   "n_inputs": 6,
+   "inputs_without_writer": {}
+  },
+  "numbers ere": {
+   "script": "scripts/round2_ere.py",
+   "exists": true,
+   "n_scripts": 38,
+   "n_inputs": 182,
+   "inputs_without_writer": {
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_noise1.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0d_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0d_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75_cap1024.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns8.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkA_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkB_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkel_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_dhk_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quench_SE_curves.npz": "scripts/factorization.py",
+    "data/quench_seq_ns104_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns40_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns60_SE.npz": "scripts/round2_ere.py",
+    "data/w00_vac_ns50_W.npz": "scripts/round2_ere.py",
+    "data/wp_prod_k+1.26_s0.75_L3_repro.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_long.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+0.00_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py"
+   }
+  },
+  "numbers ptan": {
+   "script": "scripts/round2_ptan.py",
+   "exists": true,
+   "n_scripts": 40,
+   "n_inputs": 184,
+   "inputs_without_writer": {
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_noise1.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0d_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0d_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75_cap1024.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns8.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkA_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkB_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkel_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_dhk_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quench_SE_curves.npz": "scripts/factorization.py",
+    "data/quench_seq_ns104_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns40_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns60_SE.npz": "scripts/round2_ere.py",
+    "data/w00_vac_ns50_W.npz": "scripts/round2_ere.py",
+    "data/wp_prod_k+1.26_s0.75_L3_repro.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_long.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+0.00_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py"
+   }
+  },
+  "numbers mstar": {
+   "script": "scripts/round2_mstar.py",
+   "exists": true,
+   "n_scripts": 1,
+   "n_inputs": 0,
+   "inputs_without_writer": {}
+  },
+  "numbers resonance": {
+   "script": "scripts/round2_resonance.py",
+   "exists": true,
+   "n_scripts": 9,
+   "n_inputs": 23,
+   "inputs_without_writer": {
+    "data/quench_SE_curves.npz": "scripts/round2_resonance.py"
+   }
+  },
+  "numbers prep": {
+   "script": "scripts/round2_prep.py",
+   "exists": true,
+   "n_scripts": 6,
+   "n_inputs": 28,
+   "inputs_without_writer": {
+    "data/coupling_scan.npz": "scripts/round2_prep.py",
+    "data/wp_prod_k+1.26_s0.75_L3_repro.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_long.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+0.00_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py"
+   }
+  },
+  "numbers bands": {
+   "script": "scripts/round2_spectrum_bands.py",
+   "exists": true,
+   "n_scripts": 4,
+   "n_inputs": 35,
+   "inputs_without_writer": {}
+  },
+  "numbers sumrules": {
+   "script": "scripts/round2_sumrules.py",
+   "exists": true,
+   "n_scripts": 3,
+   "n_inputs": 1,
+   "inputs_without_writer": {}
+  },
+  "numbers hwonly_corr": {
+   "script": "scripts/round2_hwonly_corr_rerun.py",
+   "exists": true,
+   "n_scripts": 10,
+   "n_inputs": 29,
+   "inputs_without_writer": {
+    "data/hw/job_tier3a_d9d3emkinv1c73aoguc0.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3b_d9d45acinv1c73aohsj0.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3d_d9d518sjeosc73fh2prg.npz": "scripts/losch_t3_pool.py",
+    "data/hw/job_tier3f_T20RZZ.npz": "scripts/reanalysis_hwonly_corr.py",
+    "data/hw/job_tier3g_T30RZZ.npz": "scripts/reanalysis_hwonly_corr.py",
+    "data/hw/job_tier3h_T15RZZ.npz": "scripts/reanalysis_hwonly_corr.py",
+    "data/hw/job_tier3i_T10RZZ.npz": "scripts/reanalysis_hwonly_corr.py",
+    "data/hw/job_tier3j_T05RZZ.npz": "scripts/losch_t3_pool.py",
+    "data/hw/sq_bits_kingston.npz": "scripts/reanalysis_hwonly_corr.py",
+    "data/round2_hwonly_corr.json": "scripts/round2_hwonly_corr_rerun.py"
+   }
+  },
+  "numbers collision": {
+   "script": "scripts/round2_collision.py",
+   "exists": true,
+   "n_scripts": 9,
+   "n_inputs": 26,
+   "inputs_without_writer": {
+    "data/quench_SE_curves.npz": "scripts/factorization.py"
+   }
+  },
+  "numbers seam": {
+   "script": "scripts/round2_seam_bulk.py",
+   "exists": true,
+   "n_scripts": 2,
+   "n_inputs": 1,
+   "inputs_without_writer": {}
+  },
+  "numbers delays": {
+   "script": "scripts/round2_delays.py",
+   "exists": true,
+   "n_scripts": 40,
+   "n_inputs": 186,
+   "inputs_without_writer": {
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_noise1.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0d_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0d_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75_cap1024.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns8.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkA_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkB_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkel_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_dhk_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quench_SE_curves.npz": "scripts/round2_resonance.py",
+    "data/quench_seq_ns104_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns40_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns60_SE.npz": "scripts/round2_ere.py",
+    "data/w00_vac_ns50_W.npz": "scripts/round2_ere.py",
+    "data/wp_prod_k+1.26_s0.75_L3_repro.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_long.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+0.00_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py"
+   }
+  },
+  "numbers ridge A(k,k)": {
+   "script": "scripts/ridge_model.py",
+   "exists": true,
+   "n_scripts": 1,
+   "n_inputs": 0,
+   "inputs_without_writer": {}
+  },
+  "tables export": {
+   "script": "scripts/export_tables.py",
+   "exists": true,
+   "n_scripts": 45,
+   "n_inputs": 198,
+   "inputs_without_writer": {
+    "data/csv/duality_sumrules.csv": "scripts/export_tables.py",
+    "data/csv/factorization_cgkA.csv": "scripts/export_tables.py",
+    "data/csv/phase_shifts_6vol.csv": "scripts/export_tables.py",
+    "data/csv/sigma_vac_ns50.csv": "scripts/export_tables.py",
+    "data/csv/synthesis_ladder_ns50.csv": "scripts/export_tables.py",
+    "data/csv/synthesis_pilot_ns8.csv": "scripts/export_tables.py",
+    "data/csv/two_channel_odd.csv": "scripts/export_tables.py",
+    "data/csv/w00_vac_ns50_W.csv": "scripts/export_tables.py",
+    "data/csv/w_meson_ns50_k0.00_W.csv": "scripts/export_tables.py",
+    "data/csv/w_meson_ns50_k1.26_W.csv": "scripts/export_tables.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_noise1.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j0d_k1.26_s0.75_t8.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_prod_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0_vac.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j0d_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75_cap1024.npz": "scripts/round2_ere.py",
+    "data/hw_cal_relA_ns50_j1p2_k1.26_s0.75.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_el_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inA_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_CGK_inB_ns8.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns10.npz": "scripts/round2_ere.py",
+    "data/predict_DHK_ns8.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkA_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkB_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_cgkel_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quasipdf_dhk_ns30_k1.26.npz": "scripts/round2_ere.py",
+    "data/quench_SE_curves.npz": "scripts/factorization.py",
+    "data/quench_seq_ns104_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns40_SE.npz": "scripts/round2_ere.py",
+    "data/quench_seq_ns60_SE.npz": "scripts/round2_ere.py",
+    "data/w00_vac_ns50_W.npz": "scripts/export_tables.py",
+    "data/wp_prod_k+1.26_s0.75_L3_repro.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_long.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_prod_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+0.00_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s0.75_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.00_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L3_v2.npz": "scripts/train_packets.py",
+    "data/wp_relA_k+1.26_s1.50_L4_v2.npz": "scripts/train_packets.py"
+   }
+  }
+ },
+ "closure_union_without_writer": [
+  "data/coupling_scan.npz",
+  "data/csv/duality_sumrules.csv",
+  "data/csv/factorization_cgkA.csv",
+  "data/csv/phase_shifts_6vol.csv",
+  "data/csv/sigma_vac_ns50.csv",
+  "data/csv/synthesis_ladder_ns50.csv",
+  "data/csv/synthesis_pilot_ns8.csv",
+  "data/csv/two_channel_odd.csv",
+  "data/csv/w00_vac_ns50_W.csv",
+  "data/csv/w_meson_ns50_k0.00_W.csv",
+  "data/csv/w_meson_ns50_k1.26_W.csv",
+  "data/dhk_Rt_true.npz",
+  "data/hw/job_tier1_d9610mqf47jc73a51pr0.npz",
+  "data/hw/job_tier1_d96f12l2su3c739gsg0g.npz",
+  "data/hw/job_tier3a_d9d3emkinv1c73aoguc0.npz",
+  "data/hw/job_tier3b_d9d45acinv1c73aohsj0.npz",
+  "data/hw/job_tier3d_d9d518sjeosc73fh2prg.npz",
+  "data/hw/job_tier3f_T20RZZ.npz",
+  "data/hw/job_tier3g_T30RZZ.npz",
+  "data/hw/job_tier3h_T15RZZ.npz",
+  "data/hw/job_tier3i_T10RZZ.npz",
+  "data/hw/job_tier3j_T05RZZ.npz",
+  "data/hw/losch_harvest_pooled.npz",
+  "data/hw/sq_bits_kingston.npz",
+  "data/hw/vaccert_fez_matched.npz",
+  "data/hw_cal_prod_ns50_j0_k1.26_s0.75.npz",
+  "data/hw_cal_prod_ns50_j0_k1.26_s0.75_noise1.npz",
+  "data/hw_cal_prod_ns50_j0_k1.26_s0.75_t8.npz",
+  "data/hw_cal_prod_ns50_j0_vac.npz",
+  "data/hw_cal_prod_ns50_j0d_k1.26_s0.75_t8.npz",
+  "data/hw_cal_prod_ns50_j1p1_k1.26_s0.75.npz",
+  "data/hw_cal_prod_ns50_j1p2_k1.26_s0.75.npz",
+  "data/hw_cal_relA_ns50_j0_k1.26_s0.75.npz",
+  "data/hw_cal_relA_ns50_j0_vac.npz",
+  "data/hw_cal_relA_ns50_j0d_k1.26_s0.75.npz",
+  "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75.npz",
+  "data/hw_cal_relA_ns50_j1p1_k1.26_s0.75_cap1024.npz",
+  "data/hw_cal_relA_ns50_j1p2_k1.26_s0.75.npz",
+  "data/predict_CGK_el_ns10.npz",
+  "data/predict_CGK_el_ns8.npz",
+  "data/predict_CGK_inA_ns10.npz",
+  "data/predict_CGK_inA_ns8.npz",
+  "data/predict_CGK_inB_ns10.npz",
+  "data/predict_CGK_inB_ns8.npz",
+  "data/predict_DHK_ns10.npz",
+  "data/predict_DHK_ns8.npz",
+  "data/quasipdf_cgkA_ns30_k1.26.npz",
+  "data/quasipdf_cgkB_ns30_k1.26.npz",
+  "data/quasipdf_cgkel_ns30_k1.26.npz",
+  "data/quasipdf_dhk_ns30_k1.26.npz",
+  "data/quench_SE_curves.npz",
+  "data/quench_seq_ns104_SE.npz",
+  "data/quench_seq_ns40_SE.npz",
+  "data/quench_seq_ns60_SE.npz",
+  "data/round2_hwonly_corr.json",
+  "data/w00_vac_ns50_W.npz",
+  "data/wp_prod_k+1.26_s0.75_L3_repro.npz",
+  "data/wp_prod_k+1.26_s1.00_L2.npz",
+  "data/wp_prod_k+1.26_s1.00_L3.npz",
+  "data/wp_prod_k+1.26_s1.00_L3_long.npz",
+  "data/wp_prod_k+1.26_s1.00_L3_v2.npz",
+  "data/wp_prod_k+1.26_s1.50_L3.npz",
+  "data/wp_prod_k+1.26_s1.50_L3_v2.npz",
+  "data/wp_prod_k+1.26_s1.50_L4_v2.npz",
+  "data/wp_relA_k+0.00_s0.75_L3.npz",
+  "data/wp_relA_k+1.26_s0.75_L3.npz",
+  "data/wp_relA_k+1.26_s1.00_L3.npz",
+  "data/wp_relA_k+1.26_s1.00_L3_v2.npz",
+  "data/wp_relA_k+1.26_s1.50_L3.npz",
+  "data/wp_relA_k+1.26_s1.50_L3_v2.npz",
+  "data/wp_relA_k+1.26_s1.50_L4_v2.npz"
+ ]
+}

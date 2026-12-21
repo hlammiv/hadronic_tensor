@@ -1,0 +1,165 @@
+{
+ "shots": 30000,
+ "mean_G": 0.527132,
+ "single_check_pass_mean": 0.763566,
+ "single_check_pass_min_max": [
+  0.5125333333333333,
+  0.8450333333333333
+ ],
+ "all_50_pass": 0,
+ "failed_checks_per_shot_mean": 11.8217,
+ "failed_checks_per_shot_min": 1,
+ "patches": {
+  "1": {
+   "checks": 1,
+   "acceptance_mean_over_centres": 0.763566,
+   "acceptance_min": 0.5125333333333333,
+   "acceptance_max": 0.8450333333333333,
+   "independent_product_mean": 0.763566,
+   "ratio_to_independent": 1.0,
+   "w": 0,
+   "kept_at_centre_24": 22134,
+   "independent_product_at_centre_24": 0.7378
+  },
+  "2": {
+   "checks": 2,
+   "acceptance_mean_over_centres": 0.617132,
+   "acceptance_min": 0.3324,
+   "acceptance_max": 0.7446,
+   "independent_product_mean": 0.5858208461333334,
+   "ratio_to_independent": 1.0534483435905935
+  },
+  "3": {
+   "checks": 3,
+   "acceptance_mean_over_centres": 0.502476,
+   "acceptance_min": 0.2317,
+   "acceptance_max": 0.6482666666666667,
+   "independent_product_mean": 0.4499031708268133,
+   "ratio_to_independent": 1.1168536533685027,
+   "w": 1,
+   "kept_at_centre_24": 11653,
+   "independent_product_at_centre_24": 0.3449950168513333
+  },
+  "4": {
+   "checks": 4,
+   "acceptance_mean_over_centres": 0.40974199999999994,
+   "acceptance_min": 0.1882,
+   "acceptance_max": 0.5677333333333333,
+   "independent_product_mean": 0.34567753013423136,
+   "ratio_to_independent": 1.1853301539179926
+  },
+  "5": {
+   "checks": 5,
+   "acceptance_mean_over_centres": 0.3342033333333333,
+   "acceptance_min": 0.15616666666666668,
+   "acceptance_max": 0.475,
+   "independent_product_mean": 0.26556782650691196,
+   "ratio_to_independent": 1.258448125020276,
+   "w": 2,
+   "kept_at_centre_24": 6415,
+   "independent_product_at_centre_24": 0.16158747187818653
+  },
+  "6": {
+   "checks": 6,
+   "acceptance_mean_over_centres": 0.27279400000000004,
+   "acceptance_min": 0.1308,
+   "acceptance_max": 0.41213333333333335,
+   "independent_product_mean": 0.20407395197678022,
+   "ratio_to_independent": 1.3367409086635362
+  },
+  "7": {
+   "checks": 7,
+   "acceptance_mean_over_centres": 0.22311533333333333,
+   "acceptance_min": 0.1005,
+   "acceptance_max": 0.35863333333333336,
+   "independent_product_mean": 0.15704927724652137,
+   "ratio_to_independent": 1.4206708699659127,
+   "w": 3,
+   "kept_at_centre_24": 3613,
+   "independent_product_at_centre_24": 0.0837407280338813
+  },
+  "8": {
+   "checks": 8,
+   "acceptance_mean_over_centres": 0.18264999999999998,
+   "acceptance_min": 0.0685,
+   "acceptance_max": 0.31633333333333336,
+   "independent_product_mean": 0.12108342369242145,
+   "ratio_to_independent": 1.5084641186226382
+  },
+  "9": {
+   "checks": 9,
+   "acceptance_mean_over_centres": 0.149608,
+   "acceptance_min": 0.048133333333333334,
+   "acceptance_max": 0.2611,
+   "independent_product_mean": 0.09337426836231692,
+   "ratio_to_independent": 1.6022401312905743,
+   "w": 4,
+   "kept_at_centre_24": 2323,
+   "independent_product_at_centre_24": 0.04773596656392825
+  },
+  "10": {
+   "checks": 10,
+   "acceptance_mean_over_centres": 0.12237666666666666,
+   "acceptance_min": 0.03833333333333333,
+   "acceptance_max": 0.2294,
+   "independent_product_mean": 0.0719270697299583,
+   "ratio_to_independent": 1.7013993080229102
+  },
+  "11": {
+   "checks": 11,
+   "acceptance_mean_over_centres": 0.09992133333333333,
+   "acceptance_min": 0.028833333333333332,
+   "acceptance_max": 0.2016,
+   "independent_product_mean": 0.055354147432288926,
+   "ratio_to_independent": 1.8051282147477838,
+   "w": 5,
+   "kept_at_centre_24": 1337,
+   "independent_product_at_centre_24": 0.025040743800918416
+  },
+  "12": {
+   "checks": 12,
+   "acceptance_mean_over_centres": 0.08142866666666668,
+   "acceptance_min": 0.022,
+   "acceptance_max": 0.16696666666666668,
+   "independent_product_mean": 0.04255598141281408,
+   "ratio_to_independent": 1.9134482148765013
+  },
+  "13": {
+   "checks": 13,
+   "acceptance_mean_over_centres": 0.06621933333333335,
+   "acceptance_min": 0.015633333333333332,
+   "acceptance_max": 0.13516666666666666,
+   "independent_product_mean": 0.032654098736840505,
+   "ratio_to_independent": 2.027902649128221,
+   "w": 6,
+   "kept_at_centre_24": 917,
+   "independent_product_at_centre_24": 0.01479973754579768
+  },
+  "14": {
+   "checks": 14,
+   "acceptance_mean_over_centres": 0.053824000000000004,
+   "acceptance_min": 0.0124,
+   "acceptance_max": 0.1116,
+   "independent_product_mean": 0.025015830302784897,
+   "ratio_to_independent": 2.1515975823520046
+  },
+  "15": {
+   "checks": 15,
+   "acceptance_mean_over_centres": 0.043678666666666664,
+   "acceptance_min": 0.0082,
+   "acceptance_max": 0.09073333333333333,
+   "independent_product_mean": 0.019153613631729845,
+   "ratio_to_independent": 2.280439999808112,
+   "w": 7,
+   "kept_at_centre_24": 488,
+   "independent_product_at_centre_24": 0.007875894602307594
+  }
+ },
+ "fit_log_acceptance": {
+  "rate_per_check": 0.8161463842853673,
+  "prefactor": 0.9275410309649997,
+  "extrapolated_50_checks": 3.5953086315484694e-05
+ },
+ "connected_GG_distance_1": 0.12524461546666665,
+ "connected_GG_distance_2": 0.002984264444444446
+}

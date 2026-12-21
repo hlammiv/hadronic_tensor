@@ -1,0 +1,29 @@
+% Circuit-family schematic (fig:circuit).  Compile standalone:
+%   pdflatex circuit_schematic.tex
+% Gate colors follow the paper's Okabe-Ito palette.  Measurement bases
+% are drawn inside the D-meters (ancilla X,Y = Re/Im Hadamard test;
+% matter Z; links X).  Register names follow Eq. (1): matter \psi_n,
+% links \sigma_{n,n+1}.
+\documentclass[border=4pt]{standalone}
+\usepackage{tikz}
+\usetikzlibrary{quantikz}
+\usepackage{xcolor}
+\definecolor{oiblue}{HTML}{0072B2}
+\definecolor{oigreen}{HTML}{009E73}
+\definecolor{oiverm}{HTML}{D55E00}
+\definecolor{oiamber}{HTML}{E69F00}
+\begin{document}
+\begin{quantikz}[row sep={0.62cm,between origins}, column sep=0.5cm]
+\lstick{anc\, $\ket{+}$} & \qw & \qw & \ctrl{1} & \qw &
+    \meterD{X{,}Y} \\
+\lstick{$\psi_0\ \ket{0}$} &
+    \gate[5,style={fill=oiblue!18}][1.5cm]{U_{\rm vac}} &
+    \gate[5,style={fill=oigreen!18}][1.2cm]{B_\Phi} &
+    \gate[style={fill=oiverm!22}]{P_a} &
+    \gate[5,style={fill=oiamber!22}][1.7cm]{U(t)} & \meterD{Z} \\
+\lstick{$\sigma_{0,1}\ \ket{0}$} & & & \qw & & \meterD{X} \\
+\lstick{$\psi_1\ \ket{0}$} & & & \qw & & \meterD{Z} \\
+\lstick{$\vdots$\ \ \ \ \ } & & & \qw & & \push{\ \vdots\ } \\
+\lstick{$\psi_{N_s-1}\ \ket{0}$} & & & \qw & & \meterD{Z}
+\end{quantikz}
+\end{document}

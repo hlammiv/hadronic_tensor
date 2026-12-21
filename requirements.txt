@@ -1,9 +1,11 @@
-qiskit>=2.0
-qiskit-aer>=0.17
-numpy
-scipy
-matplotlib
-pandas
-quimb
-stim
-pytest
+# Versions used for the paper results (Python 3, Linux).
+qiskit==2.5.0
+qiskit-aer==0.17.2
+qiskit-ibm-runtime==0.47.0
+numpy==2.4.6
+scipy==1.18.0
+matplotlib==3.11.0
+pandas==3.0.3
+quimb==1.14.0
+stim==1.16.0
+pytest==9.1.1

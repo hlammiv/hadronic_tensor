@@ -23,9 +23,12 @@ PYTHONPATH=. .venv/bin/python -m pytest tests -q
 
 `data/` holds the published arrays and the figures rendered from them; see
 `data/README.md` for conventions and file groups, and `data/hw/README.md` for
-the hardware runs. Per-shot device data, the reduced slices and the
-primitive-level results retrieved from IBM are all there, with
-`data/hw/primitive/README.md` explaining what exists for which job and why.
+the hardware runs. The reduced slices and the primitive-level results
+retrieved from IBM are there, with `data/hw/primitive/README.md` explaining
+what exists for which job and why. Per-shot bits are kept for the
+December 2026 `ibm_kingston` vacuum runs behind the paper figures
+(`data/hw/runs/kingston/2026-12-20/raw/`); other runs keep only their
+reduced results. `FIGURES.md` gives the command behind each paper figure.
 
 `data/work/` is working state — preparation caches, trajectory ensembles,
 checkpoints — regenerable and not part of the release.
