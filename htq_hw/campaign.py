@@ -238,7 +238,7 @@ PRESET_NAMES = ("relA-core", "prod-bridge", "vac-w00", "qpdf-scan", "gauss-midci
                 "prod-im", "relA-im", "prod-quarter", "relA-quarter", "mirror-diag",
                 "kingston-vac20-x10", "kingston-vac20-x11", "kingston-vac50",
                 "kingston-vac20m-x10", "kingston-vac20m-x11", "kingston-j1vac20", "kingston-j1vac50",
-                "kingston-j1vac20-ext", "kingston-j1vac20-t35")
+                "kingston-j1vac20-ext", "kingston-j1vac20-t35", "kingston-j1vac50-t35")
 MIRROR_DIAG_TIMES = (2.0, 4.0, 6.0)
 QUARTER_TIMES = tuple(round(0.25 + 0.5 * k, 2) for k in range(12))     # 0.25 .. 5.75
 
@@ -341,6 +341,12 @@ def preset_specs(name: str) -> list[PubSpec]:
         return manifest(times=(3.5,), families=("j1p1", "j1p2"), readouts=("XYA", "XYB"),
                         mirror_families=("j1p1",), dither=False, dither_refs=False,
                         card="kgv_j1_ns20_x11_ext", preset=name, plain=False)
+    if name == "kingston-j1vac50-t35":
+        # 2026-12-21: the N_s = 50 vacuum J1J1 at t = 3.5, so both sizes share t_max = 3.5 (same window);
+        # card kgv_j1_ns50_x25_ext = kgv_j1_ns50_x25 with ideal rows appended at t = 3.5.
+        return manifest(times=(3.5,), families=("j1p1", "j1p2"), readouts=("XYA", "XYB"),
+                        mirror_families=("j1p1",), dither=False, dither_refs=False,
+                        card="kgv_j1_ns50_x25_ext", preset=name, plain=False)
     if name == "kingston-vac50":
         # the N_s = 50 vacuum at the times of the July ibm_kingston packet slices (t = 0.5, 1, 2),
         # insertion at site 24, real part, with mirrors and the plain one-point pubs
