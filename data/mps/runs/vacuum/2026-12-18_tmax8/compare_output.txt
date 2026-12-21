@@ -1,0 +1,21 @@
+id-term column repair, delta(t): [ 0.       0.0017   0.00363  0.00138 -0.00026  0.00254  0.00329  0.00086
+  0.00018  0.00266  0.00333  0.00026  0.00049]
+--- published rows as stored: 13 slices, t_max = 6.0, sigma_t = 2.000 (sigma_E = 0.500)
+  q1 = pi/2: peak q0 = 2.8640, window scan 2.8590..2.8710 (half range 0.0060)
+  q1 = pi: peak q0 = 3.0770, window scan 3.0750..3.0790 (half range 0.0020)
+  max|Im W| / max Re W = 5.3e-05
+  line FWHM at q1 = 3.02: 1.12
+  sum rule ratio at the three smallest q1: [1.00061 1.00069 1.00055]
+--- published rows, column repair: 13 slices, t_max = 6.0, sigma_t = 2.000 (sigma_E = 0.500)
+  q1 = pi/2: peak q0 = 2.8640, window scan 2.8590..2.8710 (half range 0.0060)
+  q1 = pi: peak q0 = 3.0770, window scan 3.0760..3.0790 (half range 0.0015)
+  max|Im W| / max Re W = 5.3e-05
+  line FWHM at q1 = 3.02: 1.12
+  sum rule ratio at the three smallest q1: [1.0007  1.00065 1.00056]
+--- extended: 17 slices, t_max = 8.0, sigma_t = 2.667 (sigma_E = 0.375)
+  q1 = pi/2: peak q0 = 2.8640, window scan 2.8590..2.8710 (half range 0.0060)
+  q1 = pi: peak q0 = 3.0770, window scan 3.0760..3.0790 (half range 0.0015)
+  max|Im W| / max Re W = 4.0e-05
+  line FWHM at q1 = 3.02: 0.88
+  sum rule ratio at the three smallest q1: [1.00074 1.00069 1.00061]
+wrote /tmp/claude-1000/-home-hlamm-Desktop-QC-hadronic-tensor/d0a1e36d-1ddb-43c6-970e-512a51078c1d/scratchpad/tmax8_check_merged.npz

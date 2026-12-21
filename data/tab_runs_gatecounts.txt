@@ -1,0 +1,139 @@
+== Vacuum runs, kingston 2026-12-20 (n2q of every pub; evolved and mirror)
+  ('J0J0', 20, 0, False, 'j0'): [231]
+  ('J0J0', 20, 0, False, 'plain'): [230]
+  ('J0J0', 20, 1, False, 'j0'): [451]
+  ('J0J0', 20, 1, False, 'plain'): [450]
+  ('J0J0', 20, 1, True, 'j0'): [451]
+  ('J0J0', 20, 1, True, 'plain'): [451]
+  ('J0J0', 20, 2, False, 'j0'): [631]
+  ('J0J0', 20, 2, False, 'plain'): [630]
+  ('J0J0', 20, 2, True, 'j0'): [631]
+  ('J0J0', 20, 2, True, 'plain'): [631]
+  ('J0J0', 20, 3, False, 'j0'): [811]
+  ('J0J0', 20, 3, False, 'plain'): [810]
+  ('J0J0', 20, 3, True, 'j0'): [811]
+  ('J0J0', 20, 3, True, 'plain'): [811]
+  ('J0J0', 20, 4, False, 'j0'): [991]
+  ('J0J0', 20, 4, False, 'plain'): [990]
+  ('J0J0', 20, 4, True, 'j0'): [991]
+  ('J0J0', 20, 4, True, 'plain'): [991]
+  ('J0J0', 50, 0, False, 'j0'): [576]
+  ('J0J0', 50, 0, False, 'plain'): [575]
+  ('J0J0', 50, 1, False, 'j0'): [1126]
+  ('J0J0', 50, 1, False, 'plain'): [1125]
+  ('J0J0', 50, 1, True, 'j0'): [1126]
+  ('J0J0', 50, 1, True, 'plain'): [1126]
+  ('J0J0', 50, 2, False, 'j0'): [1576]
+  ('J0J0', 50, 2, False, 'plain'): [1575]
+  ('J0J0', 50, 2, True, 'j0'): [1576]
+  ('J0J0', 50, 2, True, 'plain'): [1576]
+  ('J0J0', 50, 4, False, 'j0'): [2476]
+  ('J0J0', 50, 4, False, 'plain'): [2475]
+  ('J0J0', 50, 4, True, 'j0'): [2476]
+  ('J0J0', 50, 4, True, 'plain'): [2476]
+  ('J1J1', 20, 0, False, 'j1p1'): [235]
+  ('J1J1', 20, 0, False, 'j1p2'): [235]
+  ('J1J1', 20, 1, False, 'j1p1'): [455]
+  ('J1J1', 20, 1, False, 'j1p2'): [455]
+  ('J1J1', 20, 1, True, 'j1p1'): [455]
+  ('J1J1', 20, 2, False, 'j1p1'): [635]
+  ('J1J1', 20, 2, False, 'j1p2'): [635]
+  ('J1J1', 20, 2, True, 'j1p1'): [635]
+  ('J1J1', 20, 3, False, 'j1p1'): [815]
+  ('J1J1', 20, 3, False, 'j1p2'): [815]
+  ('J1J1', 20, 3, True, 'j1p1'): [815]
+  ('J1J1', 20, 4, False, 'j1p1'): [995]
+  ('J1J1', 20, 4, False, 'j1p2'): [995]
+  ('J1J1', 20, 4, True, 'j1p1'): [995]
+  ('J1J1', 20, 5, False, 'j1p1'): [1175]
+  ('J1J1', 20, 5, False, 'j1p2'): [1175]
+  ('J1J1', 20, 5, True, 'j1p1'): [1175]
+  ('J1J1', 20, 6, False, 'j1p1'): [1355]
+  ('J1J1', 20, 6, False, 'j1p2'): [1355]
+  ('J1J1', 20, 6, True, 'j1p1'): [1355]
+  ('J1J1', 50, 0, False, 'j1p1'): [580]
+  ('J1J1', 50, 0, False, 'j1p2'): [580]
+  ('J1J1', 50, 1, False, 'j1p1'): [1130]
+  ('J1J1', 50, 1, False, 'j1p2'): [1130]
+  ('J1J1', 50, 1, True, 'j1p1'): [1130]
+  ('J1J1', 50, 2, False, 'j1p1'): [1580]
+  ('J1J1', 50, 2, False, 'j1p2'): [1580]
+  ('J1J1', 50, 2, True, 'j1p1'): [1580]
+  ('J1J1', 50, 3, False, 'j1p1'): [2030]
+  ('J1J1', 50, 3, False, 'j1p2'): [2030]
+  ('J1J1', 50, 3, True, 'j1p1'): [2030]
+  ('J1J1', 50, 4, False, 'j1p1'): [2480]
+  ('J1J1', 50, 4, False, 'j1p2'): [2480]
+  ('J1J1', 50, 4, True, 'j1p1'): [2480]
+  ('J1J1', 50, 5, False, 'j1p1'): [2930]
+  ('J1J1', 50, 5, False, 'j1p2'): [2930]
+  ('J1J1', 50, 5, True, 'j1p1'): [2930]
+  ('J1J1', 50, 6, False, 'j1p1'): [3380]
+  ('J1J1', 50, 6, False, 'j1p2'): [3380]
+  ('J1J1', 50, 6, True, 'j1p1'): [3380]
+
+  Mirrors have the same count as the evolved circuit (+-1 gate in J0J0 'plain').
+  J1J1 Ns=20: steps [0, 1, 2, 3, 4, 5, 6], t = [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0]
+  J1J1 Ns=20, n>=1                             a=  180.0  b=  275.0  max|res|=  0.0 gates (0.00%)  pts=[(1, 455), (2, 635), (3, 815), (4, 995), (5, 1175), (6, 1355)]
+    n=0 (insertion only): 235, formula gives 275, offset -40
+  J1J1 Ns=50: steps [0, 1, 2, 3, 4, 5, 6], t = [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0]
+  J1J1 Ns=50, n>=1                             a=  450.0  b=  680.0  max|res|=  0.0 gates (0.00%)  pts=[(1, 1130), (2, 1580), (3, 2030), (4, 2480), (5, 2930), (6, 3380)]
+    n=0 (insertion only): 580, formula gives 680, offset -100
+  J0J0 Ns=20: steps [0, 1, 2, 3, 4], t = [0.0, 0.5, 1.0, 1.5, 2.0]
+  J0J0 Ns=20, n>=1                             a=  180.0  b=  271.0  max|res|=  0.0 gates (0.00%)  pts=[(1, 451), (2, 631), (3, 811), (4, 991)]
+    n=0 (insertion only): 231, formula gives 271, offset -40
+  J0J0 Ns=50: steps [0, 1, 2, 4], t = [0.0, 0.5, 1.0, 2.0]
+  J0J0 Ns=50, n>=1                             a=  450.0  b=  676.0  max|res|=  0.0 gates (0.00%)  pts=[(1, 1126), (2, 1576), (4, 2476)]
+    n=0 (insertion only): 576, formula gives 676, offset -100
+
+== Packet runs (data/hw/gate_audit.json): evolved circuits t*, unique per job
+  job_tier1_d96106otcv6s73dj7ka0   kingston  prep  shots=  8192 n2q= 1024 cz= 1024 rzz=    0 depth2q=149
+  job_tier1_d9610mqf47jc73a51pr0   marrakesh prep  shots=  8192 n2q= 1024 cz= 1024 rzz=    0 depth2q=149
+  job_tier1_d96f12l2su3c739gsg0g   fez       prep  shots=  8192 n2q= 1024 cz= 1024 rzz=    0 depth2q=149
+  job_tier3a_d9d3emkinv1c73aoguc0  kingston  t0.5  shots= 50000 n2q= 1964 cz= 1964 rzz=    0 depth2q=171
+  job_tier3a_d9d3emkinv1c73aoguc0  kingston  m0.5  shots= 50000 n2q= 1964 cz= 1964 rzz=    0 depth2q=171
+  job_tier3a_d9d84gsinv1c73aomlqg  kingston  t0.5  shots= 80000 n2q= 1964 cz= 1964 rzz=    0 depth2q=171
+  job_tier3a_d9d84gsinv1c73aomlqg  kingston  m0.5  shots= 80000 n2q= 1964 cz= 1964 rzz=    0 depth2q=171
+  job_tier3b_d9d45acinv1c73aohsj0  kingston  t1.0  shots=150000 n2q= 2714 cz= 2714 rzz=    0 depth2q=193
+  job_tier3b_d9d45acinv1c73aohsj0  kingston  m1.0  shots=150000 n2q= 2714 cz= 2714 rzz=    0 depth2q=193
+  job_tier3d_d9d518sjeosc73fh2prg  kingston  t2.0  shots=120000 n2q= 4232 cz= 4232 rzz=    0 depth2q=249
+  job_tier3d_d9d518sjeosc73fh2prg  kingston  m2.0  shots=120000 n2q= 4232 cz= 4232 rzz=    0 depth2q=249
+  losch_pass1                      kingston  t0.0  shots= 70000 n2q= 1064 cz= 1064 rzz=    0 depth2q=149
+  losch_pass1                      kingston  t0.5  shots= 70000 n2q= 1958 cz= 1958 rzz=    0 depth2q=171
+  losch_pass1                      kingston  l0.5  shots= 70000 n2q= 2664 cz= 2664 rzz=    0 depth2q=191
+  losch_pass1                      kingston  t1.0  shots= 70000 n2q= 2714 cz= 2714 rzz=    0 depth2q=193
+  losch_pass1                      kingston  l1.0  shots= 70000 n2q= 4182 cz= 4182 rzz=    0 depth2q=238
+  losch_pass1                      kingston  m1.0  shots= 70000 n2q= 2714 cz= 2714 rzz=    0 depth2q=193
+  losch_pass1                      kingston  vac   shots= 70000 n2q=  568 cz=  568 rzz=    0 depth2q=28
+  losch_pass10                     kingston  t0.5  shots=  7000 n2q= 1698 cz=  656 rzz= 1042 depth2q=127
+  losch_pass10                     kingston  m0.5  shots=  7000 n2q= 1698 cz=  656 rzz= 1042 depth2q=127
+  losch_pass2                      kingston  t0.0  shots= 70000 n2q= 1064 cz= 1064 rzz=    0 depth2q=149
+  losch_pass2                      kingston  t0.5  shots= 70000 n2q= 1958 cz= 1958 rzz=    0 depth2q=171
+  losch_pass2                      kingston  m0.5  shots= 70000 n2q= 1958 cz= 1958 rzz=    0 depth2q=171
+  losch_pass2                      kingston  t1.0  shots= 70000 n2q= 2714 cz= 2714 rzz=    0 depth2q=193
+  losch_pass2                      kingston  m1.0  shots= 70000 n2q= 2714 cz= 2714 rzz=    0 depth2q=193
+  losch_pass2                      kingston  vac   shots= 70000 n2q=  568 cz=  568 rzz=    0 depth2q=28
+  losch_pass3                      kingston  t1.5  shots= 70000 n2q= 3464 cz= 3464 rzz=    0 depth2q=215
+  losch_pass3                      kingston  m1.5  shots= 70000 n2q= 3464 cz= 3464 rzz=    0 depth2q=215
+  losch_pass5                      kingston  t2.0  shots= 70000 n2q= 3522 cz= 2054 rzz= 1468 depth2q=178
+  losch_pass5                      kingston  m2.0  shots= 70000 n2q= 3522 cz= 2054 rzz= 1468 depth2q=178
+  losch_pass5                      kingston  t3.0  shots= 70000 n2q= 4728 cz= 2960 rzz= 1768 depth2q=224
+  losch_pass5                      kingston  m3.0  shots= 70000 n2q= 4728 cz= 2960 rzz= 1768 depth2q=224
+  losch_pass7                      kingston  t1.5  shots= 70000 n2q= 2904 cz= 1586 rzz= 1318 depth2q=159
+  losch_pass7                      kingston  m1.5  shots= 70000 n2q= 2904 cz= 1586 rzz= 1318 depth2q=159
+  losch_pass8:v1.0                 kingston  v1.0  shots= 70000 n2q= 2298 cz= 2298 rzz=    0 depth2q=98
+  losch_pass8:v2.0+m2.0+t2.0       kingston  v1.0  shots= 70000 n2q= 3246 cz= 2123 rzz= 1123 depth2q=151
+  losch_pass8:v2.0+m2.0+t2.0       kingston  v2.0  shots= 70000 n2q= 3522 cz= 2030 rzz= 1492 depth2q=178
+  losch_pass8:v2.0+m2.0+t2.0       kingston  m2.0  shots= 70000 n2q= 3522 cz= 2030 rzz= 1492 depth2q=178
+  losch_pass8:v2.0+m2.0+t2.0       kingston  t2.0  shots= 70000 n2q= 3522 cz= 2030 rzz= 1492 depth2q=178
+  losch_pass9                      kingston  t1.0  shots= 20000 n2q= 2304 cz= 1112 rzz= 1192 depth2q=143
+  losch_pass9                      kingston  m1.0  shots= 20000 n2q= 2304 cz= 1112 rzz= 1192 depth2q=143
+
+== Fits gates = a n + b, n = t/0.5 (packet, evolved circuits, n >= 1)
+  packet CZ basis (E and S, all jobs)          a=  755.5  b= 1204.3  max|res|=  6.7 gates (0.21%)  pts=[(1, 1964), (1, 1964), (2, 2714), (4, 4232), (1, 1958), (2, 2714), (1, 1958), (2, 2714), (3, 3464)]
+  packet CZ basis, E jobs only (1964,2714,4232) a=  756.4  b= 1205.0  max|res|=  3.9 gates (0.14%)  pts=[(1, 1964), (2, 2714), (4, 4232)]
+  packet fractional basis, total 2q            a=  606.7  b= 1090.8  max|res|=  6.8 gates (0.23%)  pts=[(1, 1698), (4, 3522), (6, 4728), (3, 2904), (4, 3522), (2, 2304)]
+  packet fractional basis, RZZ only            a=  145.3  b=  895.7  max|res|= 15.1 gates (1.03%)  pts=[(1, 1042), (4, 1468), (6, 1768), (3, 1318), (4, 1492), (2, 1192)]
+  packet CZ at n=0 (prep + insertion gadget): 1064;  preparation alone: 1024
+
+Per-step slopes: vacuum 9 N_s exactly (180, 450); packet CZ ~15 N_s; fractional ~12 N_s.

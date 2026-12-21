@@ -1,0 +1,54 @@
+{
+ "ns": 10,
+ "insertion_site": 4,
+ "packet_bond": [
+  4,
+  5
+ ],
+ "rest_target": {
+  "about_site": 0.3107720100667157,
+  "about_bond_even": 1.4141085325288953,
+  "about_bond_odd": 4.9967341351047356e-14,
+  "C00_about_site_max": 0.12921030597331679,
+  "C00_about_bond_max": 5.547209287339041e-14,
+  "C00_about_other_bond_max": 0.3337161426640297
+ },
+ "rest_prepared": {
+  "about_site": 0.3134113727686851,
+  "about_bond_even": 1.4141761876009635,
+  "about_bond_odd": 0.002753280434865807,
+  "C00_about_site_max": 0.13428070518721066,
+  "C00_about_bond_max": 0.009331003162910158,
+  "C00_about_other_bond_max": 0.33243325751152425
+ },
+ "boosted_target": {
+  "about_site": 0.3055585129179007,
+  "about_bond_even": 1.4141048945343249,
+  "about_bond_odd": 6.496780691462713e-14,
+  "C00_about_site_max": 0.5382148869847897,
+  "C00_about_bond_max": 0.5679258939775736,
+  "C00_about_other_bond_max": 0.6286716703392581
+ },
+ "boosted_prepared": {
+  "about_site": 0.3048558588925661,
+  "about_bond_even": 1.4141710509114827,
+  "about_bond_odd": 0.005939799055460917,
+  "C00_about_site_max": 0.536703182249157,
+  "C00_about_bond_max": 0.5693485036755366,
+  "C00_about_other_bond_max": 0.6261501202750466
+ },
+ "data/w_meson_ns50_k0.00_v3.npz": {
+  "about_site": 0.3144327052430237,
+  "about_bond_even": 1.4142104321274833,
+  "about_bond_odd": 0.0029755103424397595,
+  "C00_about_site_max": 0.12979440316787344,
+  "insertion_site": 24
+ },
+ "data/w_meson_ns50_k1.26_v3.npz": {
+  "about_site": 0.3060646830597543,
+  "about_bond_even": 1.4141984454887313,
+  "about_bond_odd": 0.0065388666643666484,
+  "C00_about_site_max": 0.5381850051264309,
+  "insertion_site": 24
+ }
+}

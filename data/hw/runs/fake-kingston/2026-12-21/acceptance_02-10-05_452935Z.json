@@ -1,0 +1,629 @@
+{
+ "kind": "acceptance",
+ "status": "WARN",
+ "written": "2026-12-20T20:20:16",
+ "env": {
+  "htq_hw": "0.1.0",
+  "python": "3.12.12",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "modules": {
+   "qiskit": "2.5.0",
+   "qiskit_aer": "0.17.2",
+   "qiskit_ibm_runtime": "0.47.0",
+   "numpy": "2.4.6",
+   "scipy": "1.18.0"
+  },
+  "pinned": {
+   "qiskit": "2.5.0",
+   "qiskit_aer": "0.17.2",
+   "qiskit_ibm_runtime": "0.47.0",
+   "numpy": "2.4.6",
+   "scipy": "1.18.0"
+  },
+  "pinned_ok": true,
+  "pin_mismatches": []
+ },
+ "git": {
+  "commit": "8dae3f82f6fa90efea42d047de4259c160179bfb",
+  "tag": "htq_hw-0.1.0-112-g8dae3f8",
+  "branch": "tier3-calibration-checks",
+  "dirty": true,
+  "dirty_files": [
+   "M htq_hw/campaign.py",
+   "?? htq_hw/cards/kgv_j1_ns50_x25_ext/"
+  ]
+ },
+ "level": "full",
+ "target": {
+  "name": "fake_kingston",
+  "label": "fake_kingston",
+  "is_real": false,
+  "standin_for": null,
+  "twin_of": null,
+  "num_qubits": 156,
+  "n_edges": 176,
+  "basis_gates": [
+   "cz",
+   "delay",
+   "id",
+   "if_else",
+   "measure",
+   "measure_2",
+   "reset",
+   "rz",
+   "sx",
+   "x"
+  ],
+  "last_update_date": "2026-04-15 09:15:15+02:00"
+ },
+ "presets": [
+  "kingston-j1vac50-t35"
+ ],
+ "ns": 50,
+ "basis": "cz",
+ "seconds": 610.9,
+ "steps": [
+  {
+   "name": "env",
+   "status": "PASS",
+   "detail": "pinned"
+  },
+  {
+   "name": "git",
+   "status": "WARN",
+   "detail": "uncommitted changes under htq_hw: ['M htq_hw/campaign.py', '?? htq_hw/cards/kgv_j1_ns50_x25_ext/']"
+  },
+  {
+   "name": "target",
+   "status": "WARN",
+   "detail": "fake_kingston (offline stand-in: an embedding validated here is not the real device's)"
+  },
+  {
+   "name": "embedding",
+   "status": "PASS",
+   "detail": "ring, redundancy 64, spare 55, 0 dead qubit(s) and 7 coupler(s) excluded; core T2 centre q105 217 us, ancilla q104 417 us, core min 148 us (floor 100 us)",
+   "embedding": {
+    "kind": "ring",
+    "redundancy": 64,
+    "spare_qubits": 55,
+    "layout": [
+     31,
+     30,
+     29,
+     38,
+     49,
+     48,
+     47,
+     57,
+     67,
+     68,
+     69,
+     70,
+     71,
+     58,
+     51,
+     52,
+     53,
+     54,
+     55,
+     59,
+     75,
+     74,
+     73,
+     79,
+     93,
+     94,
+     95,
+     99,
+     115,
+     114,
+     113,
+     119,
+     133,
+     134,
+     135,
+     139,
+     155,
+     154,
+     153,
+     152,
+     151,
+     150,
+     149,
+     148,
+     147,
+     137,
+     127,
+     126,
+     125,
+     117,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110,
+     111,
+     98,
+     91,
+     90,
+     89,
+     88,
+     87,
+     86,
+     85,
+     84,
+     83,
+     82,
+     81,
+     76,
+     61,
+     62,
+     63,
+     56,
+     43,
+     44,
+     45,
+     37,
+     25,
+     24,
+     23,
+     16,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     19,
+     35,
+     34,
+     33,
+     32,
+     104
+    ],
+    "core_t2_us": {
+     "centre": [
+      105,
+      216.8210750674034
+     ],
+     "ancilla": [
+      104,
+      416.80119446044023
+     ],
+     "qubits": {
+      "105": 216.8210750674034,
+      "104": 416.80119446044023,
+      "125": 342.0176773402083,
+      "107": 352.673805713301,
+      "117": 148.27769331628,
+      "106": 187.71382249569956
+     },
+     "min": 148.27769331628
+    },
+    "packet": null
+   },
+   "operational": {
+    "n_qubits": 156,
+    "dropped_qubits": [],
+    "dropped_edges": [
+     [
+      83,
+      96
+     ],
+     [
+      96,
+      103
+     ],
+     [
+      112,
+      113
+     ],
+     [
+      120,
+      121
+     ],
+     [
+      130,
+      131
+     ],
+     [
+      145,
+      146
+     ],
+     [
+      146,
+      147
+     ]
+    ],
+    "reasons": {
+     "e(83, 96)": "cz error 1 (uncalibrated)",
+     "e(96, 103)": "cz error 1 (uncalibrated)",
+     "e(112, 113)": "cz error 1 (uncalibrated)",
+     "e(120, 121)": "cz error 1 (uncalibrated)",
+     "e(130, 131)": "cz error 1 (uncalibrated)",
+     "e(145, 146)": "cz error 1 (uncalibrated)",
+     "e(146, 147)": "cz error 1 (uncalibrated)"
+    },
+    "edges_before": 176,
+    "edges_after": 169,
+    "live_qubits": 156,
+    "properties": true
+   }
+  },
+  {
+   "name": "cards:kgv_j1_ns50_x25_ext",
+   "status": "PASS",
+   "detail": "3 family grid(s) cover every slice"
+  },
+  {
+   "name": "circuits",
+   "status": "PASS",
+   "detail": "10 pubs built, 2q 580-3830, skeletons asserted"
+  },
+  {
+   "name": "plan",
+   "status": "PASS",
+   "detail": "2 jobs, 6e+05 shots, 2.5 min at 250 us (budget 180)",
+   "jobs": 2,
+   "minutes": 2.5
+  },
+  {
+   "name": "runtime",
+   "status": "PASS",
+   "detail": "10 pubs in 2 jobs pass Runtime input checks",
+   "jobs": 2,
+   "pubs": 10
+  },
+  {
+   "name": "check",
+   "status": "PASS",
+   "detail": "15 circuits, worst 2.81e-04 (tol 0.005)",
+   "worst": 0.00028129275071857134
+  },
+  {
+   "name": "rehearse",
+   "status": "PASS",
+   "detail": "2 slices from 10 pubs at t=[0.0, 3.5] (8000 slice / 4000 qpdf / 8000 qpdf-vac shots), worst |kappa-1| 0.000",
+   "slices": 2,
+   "worst_kappa_dev": 6.750910719333092e-09,
+   "rehearsal": {
+    "kgv_j1_ns50_x25_ext": [
+     {
+      "slice": [
+       "11",
+       "0.0"
+      ],
+      "kappa_center": 1.0,
+      "masked": 0
+     },
+     {
+      "slice": [
+       "11",
+       "3.5"
+      ],
+      "kappa_center": 0.9999999932490893,
+      "masked": 0
+     }
+    ]
+   },
+   "real_companion_pubs": 0
+  }
+ ],
+ "failures": [],
+ "warnings": [
+  "git: uncommitted changes under htq_hw: ['M htq_hw/campaign.py', '?? htq_hw/cards/kgv_j1_ns50_x25_ext/']",
+  "target: fake_kingston (offline stand-in: an embedding validated here is not the real device's)"
+ ],
+ "cards": {
+  "kgv_j1_ns50_x25_ext": {
+   "families_needed": [
+    "j0",
+    "j1p1",
+    "j1p2"
+   ],
+   "times_needed": [
+    0.0,
+    3.5
+   ],
+   "plain_reference_needed": false,
+   "grids": {
+    "j0": {
+     "times": [
+      0.0,
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5
+     ],
+     "missing_rows": [],
+     "id_a": -0.5,
+     "c_a": -0.5
+    },
+    "j1p1": {
+     "times": [
+      0.0,
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5
+     ],
+     "missing_rows": [],
+     "id_a": 0.0,
+     "c_a": 0.325
+    },
+    "j1p2": {
+     "times": [
+      0.0,
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5
+     ],
+     "missing_rows": [],
+     "id_a": 0.0,
+     "c_a": -0.325
+    }
+   }
+  }
+ },
+ "files": {
+  "README.md": "e2d120dfb5ecc06913d4ed24854c50d8841568392d7eb11942dbafbced6eef3f",
+  "__init__.py": "75c3026120b4f9d575a164a6fbf7335508cb6fc11e073de8ccbff75dd8d0f5ee",
+  "__main__.py": "582abbeb44fc1efc8833536971d12bf6b42622710dde4c03567949d8e6aaa489",
+  "acceptance.py": "76adc7476b79ae016aa3a762fa5936f3bc6773d5102e960f163af7e6734ff111",
+  "analyze.py": "c7c0f23f84c37b57cce7da9145c00d728ba7bf34fe93980e909b5d70e6b9a116",
+  "campaign.py": "30a5f394ba29cbcc4b2caa8e44ef3fee730e7372533a997489d4441ae831fa23",
+  "cards/kgv_j1_ns20_x11/card.json": "8ab196f8f969e4cd22b2999da3dbd6039e491fa54c1108dc18ce01a2303df3ab",
+  "cards/kgv_j1_ns20_x11/ideal_j0.npz": "29a4e26912ce46865ca0abd19f104e747ca370162270cd81d958029e4ab393d7",
+  "cards/kgv_j1_ns20_x11/ideal_j1p1.npz": "e4fafe8fca921253ca2d5354a97ce8310523ee5176e78090ae97f79dbd7cd391",
+  "cards/kgv_j1_ns20_x11/ideal_j1p2.npz": "32f8dd48516bea7cd1db0827b0be3a679c87dbe3e0197f902a905c4890866ddb",
+  "cards/kgv_j1_ns20_x11_ext/card.json": "c5ee23ba496e5398def508bd10ec40f6df4fe6817fc6bf99688cc2bf6289e1f4",
+  "cards/kgv_j1_ns20_x11_ext/ideal_j0.npz": "66734b00abbe7a9feb130670bd6ca93b75b0cfc439e4b60301284482a4650dd9",
+  "cards/kgv_j1_ns20_x11_ext/ideal_j1p1.npz": "60e43562f5369a6a7bab96b3e48ec924ccda93850bbeafa11a06789ec89d6807",
+  "cards/kgv_j1_ns20_x11_ext/ideal_j1p2.npz": "9a26d9920e53110b4d69be515975f1b117d30d86c70b3b3d8a805787e2fed29b",
+  "cards/kgv_j1_ns50_x25/card.json": "7cd88df6aabd206f5d7482a27a2820f9f2b2a8dd8f780a5945fa9fa557d17ba6",
+  "cards/kgv_j1_ns50_x25/ideal_j0.npz": "73b0ed57175e1da03e825fa62f0550b655d06af39029257e850a89cc780ab273",
+  "cards/kgv_j1_ns50_x25/ideal_j1p1.npz": "21af976a46b3cfb3bc7b80b14610b4ba89c879700772043a4dffaf6d0ac53c73",
+  "cards/kgv_j1_ns50_x25/ideal_j1p2.npz": "74785fecc9a34d6813cf00aac336352728bad4882a7beee7fe12fcc1a6159b7b",
+  "cards/kgv_j1_ns50_x25_ext/card.json": "f3e1a6436c8434c97cdbb2e6f73d25802a33687a26cb11832d9089e68453516e",
+  "cards/kgv_j1_ns50_x25_ext/ideal_j0.npz": "528c97ce2fc36cebc82c5f9ba43ea58da98e1aa84ea2f241a7c2aff4de0c8a80",
+  "cards/kgv_j1_ns50_x25_ext/ideal_j1p1.npz": "98a9a20c1c3a482da432c45e763b994166e55175072212d2671f948dba883275",
+  "cards/kgv_j1_ns50_x25_ext/ideal_j1p2.npz": "e575488f0fd22b34d21035f904e22f3c102d62be86fa2bc2464b51e6fdfe98fd",
+  "cards/kgv_vac_ns20_x10/card.json": "e85958dded6cb1a6f0f4a8b161ab4473a95c6e0acf4007b0965105b38da2ec6f",
+  "cards/kgv_vac_ns20_x10/ideal_j0.npz": "f4ea617ae6c0778e61e1d1efa33a12297c7aae491b145fc81765dfef1301b611",
+  "cards/kgv_vac_ns20_x11/card.json": "2d984a4972c3b614f0d7e376f42cd5bd5f343394e6a2b7897e995547a2920b40",
+  "cards/kgv_vac_ns20_x11/ideal_j0.npz": "ba54edd043e3444980ea3c54366e968ab4600d9a8a0c648f34b00a0e4227c4a2",
+  "cards/kgv_vac_ns50_x24/card.json": "eabd78154a81bba620845b228eeb735310f67ff31be4bebe773036e65507c4ec",
+  "cards/kgv_vac_ns50_x24/grids_provenance.json": "b6386d3af134a1ff82992272fe910e03dfc4863cbd0f7766087f6fb826cd2b36",
+  "cards/kgv_vac_ns50_x24/ideal_j0.npz": "2bbe14291120ddf64f4dff11dffc46136e94aebc38d6f82049e98fcb504ae8af",
+  "cards/prod_k1.26_s0.75_ns50/card.json": "b98d612ba9232ac53cdd6285676dcf3b6ed2b9f978e5c4d4a77452979904732a",
+  "cards/prod_k1.26_s0.75_ns50/grids_provenance.json": "2778eea076341a08e0e64e6cfabd98a2932d013da360a9de372ce48cb14812ba",
+  "cards/prod_k1.26_s0.75_ns50/ideal_j0.npz": "475179935223d25bb1cf1c56202d2d15deb609cf8fb62049a37dcb2a94aae94e",
+  "cards/prod_k1.26_s0.75_ns50/ideal_j0d.npz": "6e81b6cf9fea27d78e57e67e1a7958bc832a6b7525d26fd2cd638ec8f0887431",
+  "cards/prod_k1.26_s0.75_ns50/ideal_j1p1.npz": "449d922edf1bceeea2e8862444fafbc5b26c8dc4ca624a9525feb9b8e4346a72",
+  "cards/prod_k1.26_s0.75_ns50/ideal_j1p2.npz": "f2b5a6aaf2ab1a63ecd54326bda7ef39e804394416eb383d03f6269fc0a48673",
+  "cards/prod_k1.26_s0.75_ns58/card.json": "fdddcb8d4ff631d2c0f88074209f579e0ebf6fd3e7121f983230a99a31c977e4",
+  "cards/prod_k1.26_s1.00_ns50/card.json": "4023273b4369eb81049a19b5cbbc1b4f5fdfefc58101632c588f2e86bd33a9d9",
+  "cards/prod_k1.26_s1.50_ns50/card.json": "3e1d8975484b1644eb2ae97b7b53c211c55b8284631159474b7083f3bf7c6605",
+  "cards/prod_vac_ns50/card.json": "c46957fc573e087d9dadf1bdeb59d44a89223991519b7a4b504564938f39fd3d",
+  "cards/prod_vac_ns50/grids_provenance.json": "b6386d3af134a1ff82992272fe910e03dfc4863cbd0f7766087f6fb826cd2b36",
+  "cards/prod_vac_ns50/ideal_j0.npz": "2bbe14291120ddf64f4dff11dffc46136e94aebc38d6f82049e98fcb504ae8af",
+  "cards/relA_k0.00_s0.75_ns50/card.json": "f449daeab2ceabf816513246f45a4a85b5d23e21440b50b3f7492a372e4786f0",
+  "cards/relA_k1.26_s0.75_ns50/card.json": "0e878b3292f0cf347190f77b51f80811c1d2b7253ae3368e2ed5d6f9dae62b52",
+  "cards/relA_k1.26_s0.75_ns50/grids_provenance.json": "ad9273253a180a38616f0391fb45b88799eb427130e40b071d809bc5766b4e53",
+  "cards/relA_k1.26_s0.75_ns50/ideal_j0.npz": "84ad90ae3ae5c6224ecd1f86195f0434efae771a115c1f9e2f1e02be38546fec",
+  "cards/relA_k1.26_s0.75_ns50/ideal_j0d.npz": "2a37cc075583fc035ba49ed2fdd39a9baeb848c1ea58b363dcaaf0bc68ed3fe2",
+  "cards/relA_k1.26_s0.75_ns50/ideal_j1p1.npz": "8bfb41da2ecc3ff44d217c64687c5fcc5239d25ab6a8577845131941d4e61bc1",
+  "cards/relA_k1.26_s0.75_ns50/ideal_j1p2.npz": "5bfca810a3906d181cd9ee466d54d26bd94fe9a13b14ab6fe87bbadb4f408727",
+  "cards/relA_k1.26_s0.75_ns58/card.json": "bdd55814f69f55a140e2e92c1c520c5dcce1f2c30b5848e9e0e4e5d1cd5984a8",
+  "cards/relA_k1.26_s1.00_ns50/card.json": "3c6925ddfc6b09d8a7bd20f6154e02a76db781a3540cae0716770f055f3799d8",
+  "cards/relA_k1.26_s1.50_ns50/card.json": "bc4896761c2ab889ad4c358f07af7ffa9be5d50af1bda9f8c223c2e17129566a",
+  "cards/relA_vac_ns50/card.json": "ba02750be366a508a53da7edc314267d29fe7b9214ed08327669c4e70764f98d",
+  "cards/relA_vac_ns50/grids_provenance.json": "9c2c5c8e32741489dd7b2c06199bda78725f36ff13d37da6f7182523a43f1c89",
+  "cards/relA_vac_ns50/ideal_j0.npz": "c941d55cb89d05d77e82020d7241a2e61756534a8805e55d6b817a318f7f1d2f",
+  "cards/sim_vac_ns6_x2/card.json": "57891950f9916386e19fb669396229f0b5e328c37194dccd2c9d3e5116dccd92",
+  "cards/sim_vac_ns6_x2/ideal_j0.npz": "874bfe94704b6a20697cd77a2b150faeeb13458d1298f51ff0f853e2837b0af6",
+  "cards/sim_vac_ns6_x2/ideal_j1p1.npz": "35dade88a75f09fafc5da33c807d9f50a8b9140cd294831d5a2f5b216df0aab3",
+  "cards/sim_vac_ns6_x2/ideal_j1p2.npz": "f178d209209dfa8f022e7f5959db46485eb314cecbd6d6f4da53efa1b9332c7a",
+  "cards/sim_vac_ns6_x3/card.json": "877e455c6d5103b2ae898ee01a0eabe1b8979c5ac2e46469a0b03e7eff16406b",
+  "cards/sim_vac_ns6_x3/ideal_j0.npz": "c307c43207b45980a99b1ece66885465a4ac22445a2da5947a56ad954371707c",
+  "cards/sim_vac_ns6_x3/ideal_j1p1.npz": "6747f6522fe89cce54ca114d7876ecf623f8c1e793f34b877309771b587c3c1e",
+  "cards/sim_vac_ns6_x3/ideal_j1p2.npz": "1457bab90bce8c15bc03bdb91418c8f38913eff5074198071281068ca475f03e",
+  "circuits.py": "14735183140f8fdab38200c532a3b5de70e2db990bee325d69491c2496132e2a",
+  "gauss.py": "7f867aa6a80b3e612becd435b3abf6fe07d7fd8d6e495d11c72c323e9b4dcf25",
+  "layout_check.py": "fc0180ee888c9a2238c7359d464c3ced92520226b439a30cf1ad514feb912219",
+  "model.py": "c8802c025871ff603e4f71fc3b84f484a4e58360580f45b431e00bcbe967f58e",
+  "record.py": "a72c64b1437232d0cb80fe432405757931d213a396948e5023177a9a5a02f767",
+  "refs/README.md": "07d69ce00897c9c56a068c595da715bd7a9c06c80a110b51adc031971df54031",
+  "refs/qpdf_card_refs.npz": "cab315c1662e481e99b86feebbdc6a9b05d2c1e846c6be0979b46732b052dfa9",
+  "refs/wing_surrogate_prod.npz": "f31bfa0327352b70e02e5beb7cbdcf77e262ab801ef7c54dd4bea2c256d8bdf7",
+  "refs/wing_surrogate_relA.npz": "a2da3fdc921628b9a54fb2d2ae7e10eb07f33587fe67544b1935b3b28b86bfb5",
+  "requirements.txt": "20685a3e7c08fece5b36f5e9855eb5c91d0d1db26ab73895915c1f404bce6b9f",
+  "sim.py": "e51b8ded1c1dc8bfbcf9ee33f089f564dd73e4cb0c29e4fbd376f6214d4b87ab",
+  "target.py": "0c1e5d4a1158011888bcbe619f477fc70a8ffed7b96ec2f651a04b31c504d887",
+  "tests/conftest.py": "113960c1012e0aa6e66932ac5b8983ad50b3299c908135d1eaed9e04fcab64c6",
+  "tests/test_acceptance.py": "9295cd89919ab630b90cb1dfc5cb6cdb2948fee761b3970fe17167ce68a8d337",
+  "tests/test_acceptance_im.py": "3a885307bd7b21b01fc94df5a291a93d8d1455a3d282bf8a9fec19bc24adf9f2",
+  "tests/test_analyze.py": "fafa854a1cb22dc632a811161d9f8b895d01223b47597376c2b4187d5f1e1a04",
+  "tests/test_calibration_policy.py": "002942e78c470ec67688e7c0b6976f7b868a66be8cb507e33736ff5e258e0b0d",
+  "tests/test_campaign.py": "e3353e37feec64695e18fc1bf8b0352a6b1dfd2cddf66d2883dafb4428f19d7f",
+  "tests/test_circuits.py": "c1f5579604d3aee5e53f8f7fc33d5cfa7112d94d59967648c03ca8ded736805f",
+  "tests/test_diagnostic_filters.py": "ef6593d050ee87fd9821c3c7832aca773469e5b524417c426168e05471ecd8b2",
+  "tests/test_gauss.py": "80db4c1199bd2974bd17091616118bdc85f6c1d8aa1d5cdb25941807aa738fd7",
+  "tests/test_gauss_layout_score.py": "9a31bcd1098c6052f74a1b42ff3a75d832b068e3d62f6c7ddaa9f283e9d5ed13",
+  "tests/test_gauss_search_diagnostics.py": "901405e8b369d3327a47643fad799379f3e58b82d6f7a55b54dd0717c69c045f",
+  "tests/test_layout_check.py": "91319b0d2c689a9a2a93d2722522ac6aff08fde58796365d176e008706ea2e60",
+  "tests/test_mirror_diag.py": "bbbaa489fc4fd63bf0e87c8c91d68b87e5cd6691bd8aefaa8e4340dde772bc87",
+  "tests/test_model.py": "71d65447913a687b1853704ed4dc95b4189eb3fda2876b68a8e02baa7f2fc8f0",
+  "tests/test_packet_policy.py": "ceaa86f03924c5eaa66403e7c356ed20148498bb03893242564a2330aa7927de",
+  "tests/test_presets.py": "bc72ec0f6ca835806ff4c179bd00d5c6aa622c288f7f8f61a753e696c60548c1",
+  "tests/test_rep_time.py": "844bea940ea2891ddfefe61479b3bfdaccd84edc229b6bfc76e5b2deb267047b",
+  "tests/test_runtime_preflight.py": "86a17256fe300d4c4abaff95bb9143267ee28ec72c6da41a1b1966645b4e1eea",
+  "tests/test_rzz_preparation.py": "219e6595e5eaa8e1063b60fce915f3ef0d02bb3c8b3df8a4cef1b306b86c3a24",
+  "tests/test_sim.py": "7d768dd8edf5bd2dfd81421544b36a4d2ba907a4abcf97cee8b88666d9b06c47",
+  "tests/test_target.py": "07894c8dc07534402859883db1e403f99e351873f7b5162c5862783f34d2d914",
+  "tests/test_twirl_packing.py": "3852dc1f29561037fe9c94788d1aaad3f3942bef99637ec18d12fc0e11d5bced"
+ },
+ "options": {
+  "mirror_eps": 1e-08,
+  "twirling_gates": true,
+  "twirling_measure": true,
+  "dd": "XY4",
+  "pre_twirl": 0
+ },
+ "embedding": {
+  "kind": "ring",
+  "redundancy": 64,
+  "spare_qubits": 55,
+  "layout": [
+   31,
+   30,
+   29,
+   38,
+   49,
+   48,
+   47,
+   57,
+   67,
+   68,
+   69,
+   70,
+   71,
+   58,
+   51,
+   52,
+   53,
+   54,
+   55,
+   59,
+   75,
+   74,
+   73,
+   79,
+   93,
+   94,
+   95,
+   99,
+   115,
+   114,
+   113,
+   119,
+   133,
+   134,
+   135,
+   139,
+   155,
+   154,
+   153,
+   152,
+   151,
+   150,
+   149,
+   148,
+   147,
+   137,
+   127,
+   126,
+   125,
+   117,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   98,
+   91,
+   90,
+   89,
+   88,
+   87,
+   86,
+   85,
+   84,
+   83,
+   82,
+   81,
+   76,
+   61,
+   62,
+   63,
+   56,
+   43,
+   44,
+   45,
+   37,
+   25,
+   24,
+   23,
+   16,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   19,
+   35,
+   34,
+   33,
+   32,
+   104
+  ],
+  "core_t2_us": {
+   "centre": [
+    105,
+    216.8210750674034
+   ],
+   "ancilla": [
+    104,
+    416.80119446044023
+   ],
+   "qubits": {
+    "105": 216.8210750674034,
+    "104": 416.80119446044023,
+    "125": 342.0176773402083,
+    "107": 352.673805713301,
+    "117": 148.27769331628,
+    "106": 187.71382249569956
+   },
+   "min": 148.27769331628
+  },
+  "packet": null,
+  "cuts": {
+   "max_readout_error": null,
+   "max_2q_error": null,
+   "min_core_t2_us": 100.0,
+   "basis": "cz",
+   "packet": null
+  }
+ }
+}

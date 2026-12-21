@@ -1,0 +1,6 @@
+none       A = 0.3501   corr(hw, MPS) over the stored grid = 0.7275   max W_hw 0.537
+uniform    A = 0.3445   corr(hw, MPS) over the stored grid = 0.7389   max W_hw 0.528
+weighted0  A = 0.8799   corr(hw, MPS) over the stored grid = 0.7813   max W_hw 0.528
+paper      A = 0.9705   corr(hw, MPS) over the stored grid = 0.7762   max W_hw 0.531
+uniform shift: A = 0.3445 +- 0.3517 (shot) +- 0.0994 (window, template fixed); W_err 0.0728 (published file 0.0728); max |W_ref - published W_ref| 5.6e-16
+wrote data/hw/analysis_2026-12-18/hw_w00_coarse_t3_uniform.npz

@@ -1,0 +1,21 @@
+side +1: ridge max 1.735 at q1=4.02, q0=-0.12, band half-width/peak 0.194
+side -1: ridge max 1.735 at q1=-4.02, q0=0.12, band half-width/peak 0.194
+q1=+0.75: ridge peak 0.110 at q0=-0.56, band half-width/peak 0.185
+q1=+1.26: ridge peak 0.252 at q0=-0.44, band half-width/peak 0.139
+q1=+2.26: ridge peak 0.737 at q0=-0.36, band half-width/peak 0.144
+q1=+3.02: ridge peak 1.254 at q0=-0.28, band half-width/peak 0.159
+q1=+3.52: ridge peak 1.574 at q0=-0.20, band half-width/peak 0.174
+q1=+4.02: ridge peak 1.735 at q0=-0.12, band half-width/peak 0.194
+q1=+5.03: ridge peak 1.233 at q0=+0.04, band half-width/peak 0.242
+q1=+6.28: ridge peak 0.012 at q0=+1.12, band half-width/peak 1.081
+q1=-6.28: ridge peak 0.012 at q0=+1.12, band half-width/peak 1.081
+q1=-5.03: ridge peak 1.233 at q0=-0.04, band half-width/peak 0.242
+q1=-4.02: ridge peak 1.735 at q0=+0.12, band half-width/peak 0.194
+q1=-3.52: ridge peak 1.574 at q0=+0.20, band half-width/peak 0.174
+q1=-3.02: ridge peak 1.254 at q0=+0.28, band half-width/peak 0.159
+q1=-2.26: ridge peak 0.737 at q0=+0.36, band half-width/peak 0.144
+q1=-1.26: ridge peak 0.252 at q0=+0.44, band half-width/peak 0.139
+q1=-0.75: ridge peak 0.110 at q0=+0.56, band half-width/peak 0.185
+at |q1|=2pi: 0.012, 0.012 = 0.007, 0.007 of max 1.735
+ridge q0 of peaks where peak > half max: -0.32 .. +0.32
+half-width/peak at each q1 ridge maximum, peak > half max: 0.144 .. 0.258

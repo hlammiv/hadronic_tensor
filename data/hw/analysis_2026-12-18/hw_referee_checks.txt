@@ -1,0 +1,132 @@
+== A. Gauss-law post-selection on data/hw/sq_bits_kingston.npz (30000 shots, preparation-only circuit)
+witness mean over the 50 sites: 0.5271; site-to-site standard deviation 0.138; single-check pass probability 0.7636
+  at the five checks of the w = 2 patch: 0.428, 0.448, 0.476, 0.292, 0.312
+patch                        checks   kept   depth  boot sd  boot68 module err
+observable-centred, w=0           0  30000   0.253    0.009   0.008      0.014
+observable-centred, w=1           3  11653   0.457    0.013   0.013      0.021
+observable-centred, w=2           5   6415   0.597    0.016   0.016      0.026
+observable-centred, w=3           7   3613   0.667    0.021   0.022      0.034
+displaced by -12 sites, w=2       5  12316   0.245    0.013   0.013        nan
+displaced by -10 sites, w=2       5  11276   0.254    0.014   0.014        nan
+displaced by +10 sites, w=2       5   6153   0.226    0.019   0.020        nan
+displaced by +12 sites, w=2       5  13884   0.245    0.012   0.013        nan
+depth(w=3) - depth(w=2) = +0.070 +- 0.015 (same resampled shots, so the correlation is kept)
+'module err' is htensor.postselect.cloud_amplitude: per-site errors in quadrature, sites independent.
+acceptance per added check, observable-centred patch:
+  w=1: kept 11653, factor per added check 0.730
+  w=2: kept 6415, factor per added check 0.742
+  w=3: kept 3613, factor per added check 0.750
+  w=4: kept 2323, factor per added check 0.802
+  ring average of the same factor (w=1 -> 3, all 50 centres): 0.809 (min 0.654, max 0.878)
+  shots passing all 50 checks: 0;  0.764^50 = 1.4e-06
+
+== B. Preparation table
+marrakesh  witness mean 0.2315, error of the mean (site errors in quadrature) 0.0061, site-to-site std 0.146
+           Q = -0.875 +- 0.745 (1.2 sigma); P_f = -0.336 +- 0.211; H = -21.495 +- 0.661
+           per-site J0 errors: median 0.0057; largest at sites [14, 7]: 0.743, 0.019; Q_err without the largest: 0.048 (quadrature of all sites 0.745)
+fez        witness mean 0.2818, error of the mean (site errors in quadrature) 0.0088, site-to-site std 0.111
+           Q = -0.534 +- 0.089 (6.0 sigma); P_f = +0.286 +- 0.148; H = -24.444 +- 0.163
+           per-site J0 errors: median 0.0055; largest at sites [38, 33]: 0.076, 0.016; Q_err without the largest: 0.046 (quadrature of all sites 0.089)
+kingston   witness mean (prep + gadget, passes 1 and 2, t0.0 pubs, 140000 shots) 0.3459, site-to-site std 0.105
+           recomputed from the bit strings: witness mean 0.3459 +- 0.0004 (per-shot spread of the site average), Q = +0.0580 +- 0.0072 (per-shot Q, covariance kept)
+kingston   witness mean of the S(q) job (preparation only): 0.5271 +- 0.0008
+
+== C. Hardware sigma term against the wing window W (estimator of scripts/hw_sigma_term.py)
+fez (rest packet)    raw staggered sum 5.48; by W = [8, 10, 12, 14, 16]: 1.88, 2.25, 2.12, 2.68, 2.89; mean 2.36, std 0.37
+                     floor per site by W: 0.072, 0.065, 0.067, 0.056, 0.052; floor x 50 at W=12: 3.36
+                     reference sum 1.86; five central sites: reference 1.65 (89% of its sum), hardware minus W=12 floor 1.18, ratio 0.71
+kingston (boosted)   raw staggered sum 4.77; by W = [8, 10, 12, 14, 16]: 2.45, 2.01, 1.65, 1.50, 1.41; mean 1.80, std 0.38
+                     floor per site by W: 0.046, 0.055, 0.062, 0.065, 0.067; floor x 50 at W=12: 3.12
+                     reference sum 1.80; five central sites: reference 1.60 (89% of its sum), hardware minus W=12 floor 1.15, ratio 0.72
+
+== D. Evolved slices in the repository: C(t, x0), stored error, kappa at the insertion, masked sites
+  t=0.5 job_tier3a_POOLED                shots  270000  C = 0.4614 +- 0.0041  kappa_c 0.627  masked  3  not used  jobs d9d3em,d9d84g,d9lsnd,d9not7
+  t=0.5 job_tier3a_d9d3emkinv1c73aoguc0  shots  130000  C = 0.4667 +- 0.0062  kappa_c 0.643  masked  3  not used  jobs d9d3em,d9d84g
+  t=0.5 job_tier3j_T05RZZ                shots    7000  C = 0.4762 +- 0.0179  kappa_c 0.674  masked  3  not used  jobs d9nrg0
+  t=0.5 job_tier3k_T05MERGED             shots  277000  C = 0.4618 +- 0.0029  kappa_c 0.651  masked  3  USED  jobs d9d3em,d9d84g,d9lsnd,d9not7,d9nrg0
+  t=1.0 job_tier3b_POOLED                shots  290000  C = 0.3537 +- 0.0113  kappa_c 0.542  masked  4  not used  jobs d9d45a,d9lsnd,d9not7
+  t=1.0 job_tier3b_d9d45acinv1c73aohsj0  shots  150000  C = 0.3577 +- 0.0139  kappa_c 0.554  masked  4  not used  jobs d9d45a
+  t=1.0 job_tier3i_T10RZZ                shots   20000  C = 0.3784 +- 0.0057  kappa_c 0.648  masked  2  USED  jobs d9nra4
+  t=1.5 job_tier3e_T15                   shots   70000  C = 0.3175 +- 0.0077  kappa_c 0.431  masked 46  not used  jobs d9npki
+  t=1.5 job_tier3h_T15RZZ                shots   70000  C = 0.3479 +- 0.0069  kappa_c 0.603  masked  1  USED  jobs d9nqeq
+  t=2.0 job_tier3d_BFIX                  shots  120000  C = 0.0105 +- 0.2562  kappa_c 0.370  masked 47  not used  jobs d9d518
+  t=2.0 job_tier3d_d9d518sjeosc73fh2prg  shots  120000  C = 0.3815 +- 0.0080  kappa_c 0.370  masked 47  not used  jobs d9d518
+  t=2.0 job_tier3f_T20RZZ                shots  140000  C = 0.3445 +- 0.0055  kappa_c 0.599  masked  1  USED  jobs d9nq7a
+  t=3.0 job_tier3g_T30RZZ                shots   70000  C = 0.3336 +- 0.0087  kappa_c 0.525  masked  3  USED  jobs d9nq7a
+  job_tier3i_T10RZZ vs job_tier3b_POOLED: difference +0.0246, 1.9 combined sigma, 7% of the used value
+  job_tier3h_T15RZZ vs job_tier3e_T15: difference +0.0304, 2.9 combined sigma, 9% of the used value
+  job_tier3f_T20RZZ vs job_tier3d_BFIX: difference +0.3340, 1.3 combined sigma, 97% of the used value
+  job_tier3k_T05MERGED vs job_tier3j_T05RZZ: difference -0.0144, 0.8 combined sigma, 3% of the used value
+
+== E. Run table.  Counts and depths are those of the submitted circuits (data/hw/gate_audit.json);
+   dates exist only for the jobs retrieved into data/hw/primitive/ (creation_date in the file's meta).
+   Options are those set by the submission scripts; the archived job records do not store them.
+  record                         job                    date       circuit    shots    2q   rzz depth  options
+  job_tier1_d96106otcv6s73dj7ka0 d96106otcv6s73dj7ka0              prep        8192  1024     0   149  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier1_d9610mqf47jc73a51pr0 d9610mqf47jc73a51pr0   2026-07-06 prep        8192  1024     0   149  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier1_d96f12l2su3c739gsg0g d96f12l2su3c739gsg0g   2026-07-07 prep        8192  1024     0   149  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier3a_d9d3emkinv1c73aoguc d9d3emkinv1c73aoguc0   2026-07-17 t0.5       50000  1964     0   171  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier3a_d9d3emkinv1c73aoguc d9d3emkinv1c73aoguc0   2026-07-17 m0.5       50000  1964     0   171  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier3a_d9d84gsinv1c73aomlq d9d84gsinv1c73aomlqg   2026-07-17 t0.5       80000  1964     0   171  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier3a_d9d84gsinv1c73aomlq d9d84gsinv1c73aomlqg   2026-07-17 m0.5       80000  1964     0   171  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier3b_d9d45acinv1c73aohsj d9d45acinv1c73aohsj0   2026-07-17 t1.0      150000  2714     0   193  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier3b_d9d45acinv1c73aohsj d9d45acinv1c73aohsj0   2026-07-17 m1.0      150000  2714     0   193  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier3d_d9d518sjeosc73fh2pr d9d518sjeosc73fh2prg   2026-07-17 t2.0      120000  4232     0   249  Estimator; gate+meas. twirl, readout mitig., XY4
+  job_tier3d_d9d518sjeosc73fh2pr d9d518sjeosc73fh2prg   2026-07-17 m2.0      120000  4232     0   249  Estimator; gate+meas. twirl, readout mitig., XY4
+  losch_pass1                    d9lsndnbupns73e7uobg              t0.0       70000  1064     0   149  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass1                    d9lsndnbupns73e7uobg              t0.5       70000  1958     0   171  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass1                    d9lsndnbupns73e7uobg              l0.5       70000  2664     0   191  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass1                    d9lsndnbupns73e7uobg              t1.0       70000  2714     0   193  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass1                    d9lsndnbupns73e7uobg              l1.0       70000  4182     0   238  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass1                    d9lsndnbupns73e7uobg              m1.0       70000  2714     0   193  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass1                    d9lsndnbupns73e7uobg              vac        70000   568     0    28  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass10                   d9nrg0mij12s73fu81fg              t0.5        7000  1698  1042   127  Sampler; meas. twirl, XY4
+  losch_pass10                   d9nrg0mij12s73fu81fg              m0.5        7000  1698  1042   127  Sampler; meas. twirl, XY4
+  losch_pass2                    d9not7csfqic73ara4m0              t0.0       70000  1064     0   149  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass2                    d9not7csfqic73ara4m0              t0.5       70000  1958     0   171  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass2                    d9not7csfqic73ara4m0              m0.5       70000  1958     0   171  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass2                    d9not7csfqic73ara4m0              t1.0       70000  2714     0   193  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass2                    d9not7csfqic73ara4m0              m1.0       70000  2714     0   193  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass2                    d9not7csfqic73ara4m0              vac        70000   568     0    28  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass3                    d9npki460llc73cacsig              t1.5       70000  3464     0   215  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass3                    d9npki460llc73cacsig              m1.5       70000  3464     0   215  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass5                    d9nq7as60llc73cadh2g              t2.0       70000  3522  1468   178  Sampler; meas. twirl, XY4
+  losch_pass5                    d9nq7as60llc73cadh2g              m2.0       70000  3522  1468   178  Sampler; meas. twirl, XY4
+  losch_pass5                    d9nq7as60llc73cadh2g              t3.0       70000  4728  1768   224  Sampler; meas. twirl, XY4
+  losch_pass5                    d9nq7as60llc73cadh2g              m3.0       70000  4728  1768   224  Sampler; meas. twirl, XY4
+  losch_pass7                    d9nqeq8qs0bc73e3od9g              t1.5       70000  2904  1318   159  Sampler; meas. twirl, XY4
+  losch_pass7                    d9nqeq8qs0bc73e3od9g              m1.5       70000  2904  1318   159  Sampler; meas. twirl, XY4
+  losch_pass8:v1.0               d9nqt4mij12s73fu7f00              ['v1.0']   70000  2298     0    98  Sampler; meas. twirl, XY4, gate twirl
+  losch_pass8:v2.0+m2.0+t2.0     d9nqtfeij12s73fu7fbg              ['v1.0']   70000  3246  1123   151  Sampler; meas. twirl, XY4
+  losch_pass8:v2.0+m2.0+t2.0     d9nqtfeij12s73fu7fbg              ['v2.0',   70000  3522  1492   178  Sampler; meas. twirl, XY4
+  losch_pass8:v2.0+m2.0+t2.0     d9nqtfeij12s73fu7fbg              None       70000  3522  1492   178  Sampler; meas. twirl, XY4
+  losch_pass9                    d9nra4ssfqic73arckc0              t1.0       20000  2304  1192   143  Sampler; meas. twirl, XY4
+  losch_pass9                    d9nra4ssfqic73arckc0              m1.0       20000  2304  1192   143  Sampler; meas. twirl, XY4
+  sq_job_d974uo2f47jc73a6ahig    d974uo2f47jc73a6ahig              None       30000  1024     0   149  Sampler; meas. twirl, XY4
+  zne_job_d9d71gkinv1c73aolcf0   d9d71gkinv1c73aolcf0   2026-07-17 None       50000  1024     0   149  Sampler
+
+== F. Two-qubit gates and depth, fractional basis against CZ basis, submitted circuits of the same time
+  t=0.5: CZ 1958 gates, depth 171; fractional 1698, depth 127; reduction 13.3% in count, 25.7% in depth
+  t=1.0: CZ 2714 gates, depth 193; fractional 2304, depth 143; reduction 15.1% in count, 25.9% in depth
+  t=1.5: CZ 3464 gates, depth 215; fractional 2904, depth 159; reduction 16.2% in count, 26.0% in depth
+  t=2.0: CZ 4232 gates, depth 249; fractional 3522, depth 178; reduction 16.8% in count, 28.5% in depth
+  t=3.0: fractional 4728 two-qubit gates (2960 CZ + 1768 rzz), depth 224; no CZ-basis circuit was submitted.
+         The 5738 of the text is a compile-only count (scripts/rzz_audit.py) whose output is not archived;
+         1 - 4728/5738 = 17.6%.
+  CZ gates added per Trotter step in the submitted CZ circuits (preparation + gadget = 1064):
+   894, 756, 750, 768  (first step, then each further step)
+   1064 + 900 + 5 x 750 = 5714;  1024 + 6 x 900 = 6424
+
+== G. S(q) noise model (data/hwsq_2param_k1.26.npz, scripts/hw_sq_2param.py)
+  gate-error scale (x 0.5% two-qubit depolarizing): 0.7, 1.0, 1.3
+  damping f of the simulated S(q):                  0.625, 0.665, 0.568
+  correlation of the simulated with the ideal curve: 0.902, 0.989, 0.786
+  selected scale g* = 1.0 (largest correlation with the IDEAL curve, not with the hardware curve); direct fit of the hardware curve to the ideal one gives f = 0.642
+
+== H. Shots behind the five slices of the published tensor
+  job_tier3f_T20RZZ: 140000
+  job_tier3g_T30RZZ: 70000
+  job_tier3h_T15RZZ: 70000
+  job_tier3i_T10RZZ: 20000
+  job_tier3k_T05MERGED: 277000
+  total evolved-circuit shots 577000; with the mirror circuits 1154000

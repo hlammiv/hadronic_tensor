@@ -1,0 +1,90 @@
+Two-band ridge model (main_v4 eq:twoband) through the HARDWARE tensor pipeline.
+
+Follow-up of restructure card RS2-08.  The hardware tensor of sec:hwtensor
+(scripts/hw_w00_coarse.py 3 -> data/hw_w00_coarse_t3.npz) is re-run here
+in-process with runpy, so the hardware rows, mask, charge-conservation
+projection, windows and the MPS reference are the published code path, not a
+re-implementation.  The two-band model correlator G_2b(x,t) (inputs fixed at
+N_s = 10 by ED, exactly as scripts/final_ridge_overlay_v2.py) is evaluated at
+the hardware times t = 0, 0.5, 1, 1.5, 2, 3, embedded at the hardware sites
+around the insertion (zero beyond its ten sites), real part taken, the
+hardware site mask applied, and transformed with the hardware windows
+(sigma_t = 1.5, sigma_x' = N_x/2, equal-weight nonuniform samples, DT = DX = 1/2).
+
+Two spatial windows:
+  hw     : sigma_x' = N_x/2 = 12.5, the window of fig:hwtensor.  It reaches
+           sites where the N_s = 10 model is volume dependent (|x| > 1) and
+           sites the model does not have (|x| > 2.5).
+  five   : sigma_x' = 0.83, the paper's model window (five sites nearest the
+           insertion), same times, sigma_t, mask, projection.
+
+Hardware data (all ibm_kingston): data/hw/job_tier3{k,i,h,f,g}_*.npz and
+data/hw/sq_bits_kingston.npz (job d974uo2f47jc73a6ahig), read through
+hw_w00_coarse.py.  Nothing from phoenix or chicago.
+
+  PYTHONPATH=. OMP_NUM_THREADS=4 nice .venv/bin/python scripts/ridge_twoband_hw.py
+      [--recompute-ed]
+
+The N_s = 10 ED inputs are cached in data/ridge_twoband_hw_ed.npz.
+
+[ED] loaded data/ridge_twoband_hw_ed.npz
+[ED] 10 one-meson states, gaps [2.745, 2.819, 2.819, 2.989, 2.989, 3.155, 3.155, 3.255, 3.255, 3.285], packet weight in the ten states 1.0000
+[check] model vs fig:ridge cache (sigma_t=8/3, t<=8): max rel dev 2.5e-02
+[hw] running scripts/hw_w00_coarse.py 3 in-process (outputs to a temp dir)
+[check] re-run vs published data/hw_w00_coarse_t3.npz: max|dW_hw| = 5.6e-16, max|dW_ref| = 5.6e-16, A = 0.970 (published 0.970)
+[hw] times [0.0, 0.5, 1.0, 1.5, 2.0, 3.0], sigma_t 1.5, sigma_x' 12.5, masked site-slices 10
+
+==============================================================================
+[hw] sigma_t = 1.5, sigma_x' = 12.50, ridge range q0 in [-0.6, 1.6], analytic coherent shot bound W_err = 0.0728
+  rms over the ridge range in units of the MPS ridge peak (same pipeline);
+  rms(m-hw)/hw-peak in brackets.  chi2d/N: diagonal, per q0 point (points
+  strongly correlated, indicative only); 'shot' = MC shot sd through the
+  projection, 'band' = paper band W_err + window band/2; s_fit = model scale
+       q1  pk hw pk MPS pk mod       rms(m-hw) rms(m-MPS) rms(hw-MPS) chi2d/N shot chi2d/N band  s_fit chi2d/N shot,sfit
+   +2pi/5  0.456  0.212  0.213   1.069 [0.498]      0.025       1.064         20.9         3.15   2.29              10.3
+   -2pi/5  0.456  0.212  0.213   0.950 [0.442]      0.004       0.952         16.5         1.81   1.78               9.4
+   +4pi/5  0.485  0.526  0.530   0.151 [0.164]      0.007       0.146          3.0         0.56   0.84               1.1
+   -4pi/5  0.485  0.526  0.530   0.162 [0.176]      0.008       0.162          3.4         0.83   0.93               3.0
+  peaks +2pi/5/-2pi/5:  hw -0.041 / +0.041 (split +0.081)  model -0.553 / +0.553 (split +1.106)  MPS -0.554 / +0.554 (split +1.107)
+     hw shot sd: peak(+) 0.052, peak(-) 0.052, split 0.104
+  peaks +4pi/5/-4pi/5:  hw -0.371 / +0.371 (split +0.742)  model -0.121 / +0.121 (split +0.243)  MPS -0.121 / +0.121 (split +0.242)
+     hw shot sd: peak(+) 0.072, peak(-) 0.073, split 0.145
+  matched-filter A (MPS template, wedge (0.0, 2.5)): model 1.058, hw 0.970, MPS 1
+  +2pi/5: MPS from model's 10 sites only: rms dev 0.008; |x|<=1 only: MPS-vs-model rms 0.019
+  -2pi/5: MPS from model's 10 sites only: rms dev 0.008; |x|<=1 only: MPS-vs-model rms 0.012
+  +4pi/5: MPS from model's 10 sites only: rms dev 0.004; |x|<=1 only: MPS-vs-model rms 0.006
+  -4pi/5: MPS from model's 10 sites only: rms dev 0.004; |x|<=1 only: MPS-vs-model rms 0.007
+
+[five] sigma_t = 1.5, sigma_x' = 0.83, ridge range q0 in [-0.6, 1.6], analytic coherent shot bound W_err = 0.0359
+  rms over the ridge range in units of the MPS ridge peak (same pipeline);
+  rms(m-hw)/hw-peak in brackets.  chi2d/N: diagonal, per q0 point (points
+  strongly correlated, indicative only); 'shot' = MC shot sd through the
+  projection, 'band' = paper band W_err + window band/2; s_fit = model scale
+       q1  pk hw pk MPS pk mod       rms(m-hw) rms(m-MPS) rms(hw-MPS) chi2d/N shot chi2d/N band  s_fit chi2d/N shot,sfit
+   +2pi/5  0.365  0.221  0.223   0.495 [0.299]      0.011       0.500         26.8         1.97   1.68               1.2
+   -2pi/5  0.365  0.221  0.223   0.492 [0.298]      0.008       0.500         29.0         1.80   1.57               1.7
+   +4pi/5  0.400  0.428  0.432   0.057 [0.061]      0.006       0.053          4.9         0.11   0.93               0.4
+   -4pi/5  0.400  0.428  0.432   0.083 [0.089]      0.007       0.083          6.0         0.41   0.94               2.8
+  peaks +2pi/5/-2pi/5:  hw -0.139 / +0.139 (split +0.279)  model -0.279 / +0.279 (split +0.559)  MPS -0.279 / +0.279 (split +0.558)
+     hw shot sd: peak(+) 0.033, peak(-) 0.033, split 0.065
+  peaks +4pi/5/-4pi/5:  hw -0.219 / +0.219 (split +0.437)  model -0.143 / +0.143 (split +0.287)  MPS -0.138 / +0.138 (split +0.276)
+     hw shot sd: peak(+) 0.052, peak(-) 0.052, split 0.103
+  matched-filter A (MPS template, wedge (0.0, 2.5)): model 1.053, hw 1.318, MPS 1
+  +2pi/5: MPS from model's 10 sites only: rms dev 0.000; |x|<=1 only: MPS-vs-model rms 0.011
+  -2pi/5: MPS from model's 10 sites only: rms dev 0.000; |x|<=1 only: MPS-vs-model rms 0.008
+  +4pi/5: MPS from model's 10 sites only: rms dev 0.000; |x|<=1 only: MPS-vs-model rms 0.007
+  -4pi/5: MPS from model's 10 sites only: rms dev 0.000; |x|<=1 only: MPS-vs-model rms 0.008
+
+F-domain chi2 (full shot covariance; F_t(q1) = sum_x w_x m_tx e^{-i q1 x} G(t,x),
+  q1 = 2pi/5, 4pi/5, Re and Im, t = 0..3; the +-q1 cuts are both functions of it)
+  [hw] ndof 24: chi2(hw vs model) = 288, chi2(hw vs MPS) = 250, scale fit s = 0.80 -> chi2 = 250
+  [five] ndof 24: chi2(hw vs model) = 6339, chi2(hw vs MPS) = 4487, scale fit s = 0.60 -> chi2 = 3089
+
+time domain, model vs MPS at the model's ten sites (hardware times):
+  |x| = 0.0: max|G_2b - G_MPS| = 0.0633 (max|G_MPS| there 0.2496)
+  |x| = 0.5: max|G_2b - G_MPS| = 0.0364 (max|G_MPS| there 0.1207)
+  |x| = 1.0: max|G_2b - G_MPS| = 0.0142 (max|G_MPS| there 0.1277)
+  |x| = 1.5: max|G_2b - G_MPS| = 0.0081 (max|G_MPS| there 0.0900)
+  |x| = 2.0: max|G_2b - G_MPS| = 0.0069 (max|G_MPS| there 0.0322)
+  |x| = 2.5: max|G_2b - G_MPS| = 0.0094 (max|G_MPS| there 0.0009)
+  MPS weight outside the model's ten sites: sum_t sum_x |G| = 0.021 vs inside 3.326
