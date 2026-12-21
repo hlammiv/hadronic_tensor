@@ -1,0 +1,13 @@
+site 10 t=0: pull rms 1.16, mean err 0.028, q1=0 value +0.100
+site 10 t=0.5: pull rms 1.18, mean err 0.019, q1=0 value +0.046
+site 10 t=1: pull rms 1.71, mean err 0.030, q1=0 value +0.009
+site 10 t=1.5: pull rms 1.03, mean err 0.029, q1=0 value -0.003
+site 10 t=2: pull rms 1.48, mean err 0.026, q1=0 value -0.065
+site 11 t=0: pull rms 1.37, mean err 0.028, q1=0 value +0.051
+site 11 t=0.5: pull rms 1.12, mean err 0.020, q1=0 value +0.048
+site 11 t=1: pull rms 0.85, mean err 0.035, q1=0 value +0.178
+site 11 t=2: pull rms 1.19, mean err 0.037, q1=0 value +0.189
+even-odd t=0: pull rms 1.75, mean err 0.020; site10 - site11 data rms 0.016 (ideal 0.000)
+even-odd t=0.5: pull rms 1.06, mean err 0.014; site10 - site11 data rms 0.034 (ideal 0.000)
+even-odd t=1: pull rms 1.64, mean err 0.023; site10 - site11 data rms 0.035 (ideal 0.000)
+even-odd t=2: pull rms 1.52, mean err 0.023; site10 - site11 data rms 0.046 (ideal 0.000)
