@@ -237,7 +237,8 @@ STRETCH_TIMES = (6.5, 7.0, 7.5, 8.0)
 PRESET_NAMES = ("relA-core", "prod-bridge", "vac-w00", "qpdf-scan", "gauss-midcircuit",
                 "prod-im", "relA-im", "prod-quarter", "relA-quarter", "mirror-diag",
                 "kingston-vac20-x10", "kingston-vac20-x11", "kingston-vac50",
-                "kingston-vac20m-x10", "kingston-vac20m-x11", "kingston-j1vac20", "kingston-j1vac50")
+                "kingston-vac20m-x10", "kingston-vac20m-x11", "kingston-j1vac20", "kingston-j1vac50",
+                "kingston-j1vac20-ext", "kingston-j1vac20-t35")
 MIRROR_DIAG_TIMES = (2.0, 4.0, 6.0)
 QUARTER_TIMES = tuple(round(0.25 + 0.5 * k, 2) for k in range(12))     # 0.25 .. 5.75
 
@@ -327,6 +328,19 @@ def preset_specs(name: str) -> list[PubSpec]:
         return manifest(times=(0.5, 1.0, 1.5, 2.0, 2.5, 3.0), families=("j1p1", "j1p2"),
                         readouts=("XYA", "XYB"), mirror_families=("j1p1",), dither=False,
                         dither_refs=False, card=card, preset=name, plain=False)
+    if name == "kingston-j1vac20-ext":
+        # offline rehearsal 2026-12-20: extend the N_s = 20 vacuum J1J1 run to t = 3.5 .. 6 (sigma(omega)
+        # resolution needs t_max 5-6), same layout rules as kingston-j1vac20, t = 0 references included.
+        # Card kgv_j1_ns20_x11_ext: copy of kgv_j1_ns20_x11; ideal rows added at t = 3.5 (j1p1, j1p2) and 3.5, 4.0 (j0).
+        return manifest(times=(3.5, 4.0, 4.5, 5.0, 5.5, 6.0), families=("j1p1", "j1p2"),
+                        readouts=("XYA", "XYB"), mirror_families=("j1p1",), dither=False,
+                        dither_refs=False, card="kgv_j1_ns20_x11_ext", preset=name, plain=False)
+    if name == "kingston-j1vac20-t35":
+        # 2026-12-21: one extra N_s = 20 vacuum J1J1 time, t = 3.5 (rehearsal cal/ideal 0.47, the edge;
+        # t = 4 fails in rehearsal), same card, layout and mirror rules as kingston-j1vac20-ext.
+        return manifest(times=(3.5,), families=("j1p1", "j1p2"), readouts=("XYA", "XYB"),
+                        mirror_families=("j1p1",), dither=False, dither_refs=False,
+                        card="kgv_j1_ns20_x11_ext", preset=name, plain=False)
     if name == "kingston-vac50":
         # the N_s = 50 vacuum at the times of the July ibm_kingston packet slices (t = 0.5, 1, 2),
         # insertion at site 24, real part, with mirrors and the plain one-point pubs
